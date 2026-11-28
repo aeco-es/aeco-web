@@ -1,0 +1,67 @@
+/* Fullscreen carousel */
+.container {
+  position: fixed;
+  inset: 0; /* top:0; right:0; bottom:0; left:0 */
+  width: 100vw;
+  height: 100svh; /* use small viewport to avoid mobile UI gaps */
+  height: 100dvh; /* fallback for browsers supporting dvh */
+  min-height: 100vh; /* legacy fallback */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000; /* black background */
+  padding: 0;
+  margin: 0;
+  z-index: 9999;
+  overflow: hidden; /* avoid any gaps showing page background */
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slide {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; /* ensure full image visible */
+  opacity: 0;
+  z-index: 1;
+  backface-visibility: hidden;
+  will-change: opacity;
+  image-rendering: auto;
+}
+
+/* White overlay */
+.white {
+  position: absolute;
+  inset: -2px; /* bleed to cover subpixel seams */
+  background: #fff;
+  opacity: 0;
+  z-index: 3; /* ensure on top so no seams */
+  pointer-events: none;
+  will-change: opacity;
+}
+
+@media (max-width: 640px) {
+  .carousel {
+    max-width: 100%;
+    aspect-ratio: auto;
+    height: 100%;
+  }
+  .slide {
+    object-fit: contain;
+  }
+}

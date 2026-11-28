@@ -1,0 +1,64 @@
+/* Fuentes gestionadas por next/font (variables: --font-corbel, --font-georgia) */
+
+html, body {
+  overflow-x: hidden;
+  font-family: var(--font-corbel, sans-serif);
+  font-weight: 300;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.sectionTitle {
+  font-size: 3em;
+  font-weight: bold;
+  margin-bottom: 25px;
+  font-family: var(--font-georgia, serif);
+
+  border-bottom: 3px solid black;
+  /* width: 100%; */
+  padding-left: 50px;
+}
+
+.sectionContainer {
+  margin: 50px 0;
+}
+
+.bm-burger-button {
+  display: none;
+}
+
+.bm-menu {
+  background: #161616;
+  color: white;
+}
+
+.bm-item-list {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+strong {
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .sectionTitle {
+    padding-left: 20px;
+  }
+}

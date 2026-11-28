@@ -1,0 +1,81 @@
+.proyectosContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  margin-bottom: 25px;
+  margin: 50px 50px;
+}
+
+.carouselContainer {
+  /* margin: 0 50px; */
+}
+
+.proyecto {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.leftImage {
+  flex-direction: row;
+}
+
+.rightImage {
+  flex-direction: row-reverse;
+}
+
+.imageWrapper {
+  position: relative; /* necesario para Image fill */
+  width: 60vw;
+  aspect-ratio: 1.618 / 1;
+  max-height: 75vh;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.textWrapper {
+  width: 100%;
+  max-width: 40vw;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 3em;
+  margin-bottom: 0.5rem;
+  font-family: "Georgia";
+}
+
+.text {
+  font-size: 1.5em;
+  line-height: 1.5;
+}
+
+.button {
+  display: inline-block;
+  padding: 1em 0;
+  color: gray;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .proyectosContainer {
+    margin: 50px 20px;
+  }
+
+  .proyecto {
+    flex-direction: column !important;
+    gap: 1.5rem;
+  }
+
+  .imageWrapper {
+    width: 100%;
+    aspect-ratio: 1.618 / 1;
+  }
+
+  .textWrapper {
+    max-width: 100%;
+  }
+}

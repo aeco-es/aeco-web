@@ -1,0 +1,36 @@
+{
+  "name": "aeco",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "eslint": "^9.12.0",
+    "eslint-config-next": "^15.5.4",
+    "react-fast-marquee": "^1.6.5"
+  },
+  "dependencies": {
+    "@measured/puck": "^0.20.1",
+    "@netlify/plugin-nextjs": "^5.13.0",
+    "@strapi/blocks-react-renderer": "^1.0.2",
+    "framer-motion": "^12.23.12",
+    "gray-matter": "^4.0.3",
+    "hamburger-react": "^2.5.2",
+    "husky": "^9.1.7",
+    "next": "^15.5.2",
+    "react-burger-menu": "^3.1.0",
+    "react-countup": "^6.5.3",
+    "react-icons": "^5.5.0",
+    "react-intersection-observer": "^9.16.0",
+    "react-markdown": "^10.1.0",
+    "react-slick": "^0.31.0",
+    "remark-breaks": "^4.0.0",
+    "slick-carousel": "^1.8.1"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}
