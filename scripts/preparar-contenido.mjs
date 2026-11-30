@@ -33,7 +33,7 @@ const visibles = (dir) =>
 
 async function imagen(src, destSinExt) {
   fs.mkdirSync(path.dirname(destSinExt), { recursive: true });
-  const base = sharp(src, { limitInputPixels: false }).rotate();
+  const base = sharp(src, { limitInputPixels: false }).rotate().flatten({ background: "#ffffff" }); // las transparencias (croquis en PNG) sobre blanco, no sobre negro
   const meta = await base.metadata();
   const grande = `${destSinExt}.jpg`, media = `${destSinExt}-m.jpg`;
   const necesita = (f) => !fs.existsSync(f) || fs.statSync(f).mtimeMs < fs.statSync(src).mtimeMs;
