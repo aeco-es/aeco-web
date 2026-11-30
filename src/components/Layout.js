@@ -85,7 +85,7 @@ export default function Layout({ titulo, descripcion, imagen, children, sobreIma
           ))}
           <p className="menu__pie">
             {["EDUCATION", "WORK", "CIVIC", "CARE"].map((x) => (
-              <Link key={x} href={`/territorios/${T.territorios[x].slug}/`}>{x}</Link>
+              <Link key={x} href={`/territorios/${T.territorios[x].slug}/`} className="menu__terr" style={{ "--c": T.territorios[x].color }}>{x}</Link>
             ))}
             <a href={alt} hrefLang={lang === "en" ? "es" : "en"} className="menu__idioma">{U.otraLengua}</a>
           </p>
