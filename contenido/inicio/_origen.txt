@@ -1,0 +1,8 @@
+PORTADA DE LA WEB · pase de fotos y vídeos en el orden de los números (01, 02, 03...)
+Cambia, añade o quita archivos: la web los pasa uno tras otro. Fotos 6 s; vídeos, su duración.
+01.mp4  <-  G:\Unidades compartidas\01-REPO-colaborador-todos\comunicación-brand-plantillas docs\Λ E C O\DOC GRAFICA Y ESCRITA\CUL-CCBETERA\VIDEOS DRON\dji_fly_20260718_180156_0121_1784391606877_video.mp4  (segundos 3-11, 1920 px, sin sonido)
+02.jpg  <-  G:\Unidades compartidas\01-REPO-colaborador-todos\comunicación-brand-plantillas docs\Λ E C O\DOC GRAFICA Y ESCRITA\DOC-CEIPGILET\ceipgilet-web\07.jpg
+03.mp4  <-  G:\Unidades compartidas\01-REPO-colaborador-todos\comunicación-brand-plantillas docs\Λ E C O\DOC GRAFICA Y ESCRITA\TER-ARANCO\aranco-web\sel\TIME-LAPSE ARANCO.mp4  (segundos 6-13)
+04.jpg  <-  G:\Unidades compartidas\01-REPO-colaborador-todos\comunicación-brand-plantillas docs\Λ E C O\DOC GRAFICA Y ESCRITA\TER-SPAYTO\spayto-web\Enscape_2024-09-24-21-22-46.png
+05.mp4  <-  G:\Unidades compartidas\01-REPO-colaborador-todos\comunicación-brand-plantillas docs\Λ E C O\DOC GRAFICA Y ESCRITA\CUL-CCBETERA\VIDEOS DRON\dji_fly_20260718_180010_0119_1784391619065_video.mp4  (segundos 2-10)
+06.jpg  <-  G:\Unidades compartidas\01-REPO-colaborador-todos\comunicación-brand-plantillas docs\Λ E C O\DOC GRAFICA Y ESCRITA\DOC-CEGUADA-primaria\ceguada-web\sel\Jabali_Studio_AECO_Guadalaviar17-2.tif

@@ -1,0 +1,13 @@
+PORTADA DE LA WEB
+
+Solo sale en la portada lo que hay en esta carpeta, en el orden de los numeros (01, 02, 03...).
+Fotos (.jpg, .png) 6 segundos; videos (.mp4), su duracion. Mejor videos cortos, de 5 a 12 segundos, sin sonido.
+Cambia, anade o quita archivos aqui y pideme que actualice la web.
+
+Seleccion provisional (30/11/2026):
+01.jpg  <-  proyectos\CIVIC\01-ccbetera\03.png
+02.mp4  <-  proyectos\CIVIC\01-ccbetera\HISTORICO\54.mp4
+03.jpg  <-  proyectos\WORK\08-aranco\01.jpg
+04.mp4  <-  time-lapse de Aranco (antigua carpeta inicio\03.mp4)
+05.jpg  <-  proyectos\CIVIC\11-ccpaiporta\02.tif
+06.jpg  <-  proyectos\CIVIC\pisbeni\Fachada de piedra y madera al campo.png

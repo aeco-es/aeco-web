@@ -1,40 +1,14 @@
-import { useEffect, useState } from "react";
-import styles from "./qrproyectos.module.css";
-
-// List of images in public/images-qr
-const images = [
-  "/images-qr/avt.png",
-  "/images-qr/betera.png",
-  "/images-qr/esic.png",
-  "/images-qr/gilet.png",
-  "/images-qr/gualdalaviar.png",
-  "/images-qr/ombetera.png",
-  "/images-qr/spayto.png",
-];
-
-export default function QRProyectos() {
-  const [index, setIndex] = useState(0);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setIndex((i) => (i + 1) % images.length);
-    }, 7000); // 7000ms = 7s per image
-    return () => clearInterval(interval);
-  }, []);
-
+// Página interna: enlaces a las pantallas del escaparate (carrusel y QR) de cada proyecto.
+import Head from "next/head";
+import { proyectos } from "@/lib/datos";
+export default function QrProyectos() {
   return (
-    <main className={styles.container}>
-      <div className={styles.carousel}>
-        {images.map((src, i) => (
-          <img
-            key={src}
-            src={src}
-            alt={`proyecto-${i}`}
-            className={`${styles.slide} ${i === index ? styles.active : ""}`}
-            style={{ zIndex: i === index ? 2 : 1 }}
-          />
-        ))}
-      </div>
+    <main className="bloque">
+      <Head><title>Pantallas · Λ E C O</title><meta name="robots" content="noindex" /></Head>
+      <h1>Pantallas del escaparate</h1>
+      <ul className="lista">{proyectos.map((p) => (
+        <li key={p.slug}>{p.titulo} — <a href={`/proyectos/${p.slug}/carousel/`}>carrusel</a> · <a href={`/proyectos/${p.slug}/qr/`}>QR</a></li>
+      ))}</ul>
     </main>
   );
 }

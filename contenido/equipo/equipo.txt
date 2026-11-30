@@ -1,0 +1,15 @@
+# EQUIPO · una línea por persona, en el orden en que salen en la web
+# foto | nombre | puesto | grupo
+# Para cambiar una foto, sustituye el archivo con el mismo nombre.
+
+01-enrique-romero-paya.jpg | Enrique Romero Payá | Arquitecto · CEO | Dirección
+02-carolina-arango-aguirre.jpg | Carolina Arango Aguirre | Arquitecta · Planificación y gestión | Dirección
+03-juan-obon-garcia.jpg | Juan Fernando Obón García | Arquitecto técnico · Dirección de obra | Obra
+04-hector-gonzalez-cordellat.jpg | Héctor González Cordellat | Arquitecto técnico · Dirección de obra | Obra
+05-rodrigo-cano-garcia.jpg | Rodrigo Cano García | Arquitecto técnico · Dirección de obra | Obra
+06-lola-miranda-caballero.jpg | Lola Miranda Caballero | Arquitecta | Equipo técnico
+07-aitana-avella-jimenez.jpg | Aitana Avellá Jiménez | Arquitecta | Equipo técnico
+08-sergio-palacio-herrero.jpg | Sergio Palacio Herrero | Arquitecto | Equipo técnico
+09-harold-salas.jpg | Harold Salas | Equipo técnico | Equipo técnico
+10-mateo-vidal-puyuelo.jpg | Mateo Vidal Puyuelo | Equipo técnico | Equipo técnico
+11-elena-garnes-ovejero.jpg | Elena Garnes Ovejero | Equipo técnico | Equipo técnico

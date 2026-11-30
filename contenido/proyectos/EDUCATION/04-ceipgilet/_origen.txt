@@ -1,0 +1,16 @@
+Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos\EDUCATION\04-ceipgilet)
+
+01.jpg  <-  03.jpg
+02.jpg  <-  06.jpg
+03.jpg  <-  P1.jpg
+04.mp4  <-  tmpl22xju2o.mp4
+05.jpg  <-  05 (1).jpg
+06.jpg  <-  02.jpg
+07.png  <-  enhanced-image.png
+08.mp4  <-  tmpb9qt99do.mp4
+
+No publicados:
+   _origen.txt
+   03.png
+   04.jpg
+   calor aules.mp4

@@ -1,12 +1,8 @@
-# Web de A E C O · www.aeco.es
+# Web de Λ E C O · www.aeco.es
 
-Código propio de la web de A E C O estudio partners, s.l. (Next.js, exportación estática).
+Código propio de la web de A E C O estudio partners, s.l. (Next.js, exportación estática, español e inglés).
 
-- `contenido/proyectos.json` · proyectos de la web (`"publicado": true` para mostrarlos)
-- `contenido/noticias.json` · cinta de noticias (vacía = no se muestra)
-- `public/proyectos/<slug>/` · imágenes de cada proyecto (JPG, ~2000 px)
-- `npm ci && npm run build` · genera la web publicable en la carpeta `out/`
-- `.github/workflows/deploy.yml` · publica sola en GitHub Pages al subir cambios a `main`
-
-No depende de ningún servidor externo: todo el contenido está en esta carpeta.
-Instrucciones completas: `../20261128-LEEME CONTROL TOTAL WEB-aeco.es.md`.
+- La copia maestra está en `G:\Unidades compartidas\00-WEB\AECO-WEB\03-NUEVA WEB-borrador`, con las fotos y vídeos originales de cada proyecto.
+- `contenido/` · textos de la web (`textos-web.json`, `textos-web.en.json`) y fichas de proyecto (`ficha.md`, `ficha.en.md`). Ver `contenido/LEEME-CONTENIDO.txt`.
+- `public/media/` y `src/datos/contenido.json` · fotos, vídeos y datos ya preparados por `npm run build` en el ordenador del estudio.
+- `.github/workflows/deploy.yml` · cada cambio subido a `main` publica la web en GitHub Pages.

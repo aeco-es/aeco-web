@@ -1,0 +1,18 @@
+Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos\CIVIC\11-ccpaiporta)
+
+01.tif  <-  02.tif
+02.jpg  <-  01.jpg
+03.jpg  <-  04.jpg
+04.png  <-  05.png
+05.png  <-  06.png
+06.png  <-  07.png
+07.jpg  <-  08.jpg
+08.tif  <-  09.tif
+09.jpg  <-  10.jpg
+10.jpg  <-  11.jpg
+11.png  <-  12.png
+12.mp4  <-  20230202 - 2023 02 02 09.12.24.mp4
+
+No publicados:
+   _origen.txt
+   03.tif

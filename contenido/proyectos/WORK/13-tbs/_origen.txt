@@ -1,0 +1,9 @@
+Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos\WORK\13-tbs)
+
+01.jpg  <-  01.jpg
+02.jpg  <-  02.jpg
+03.jpg  <-  03.jpg
+04.jpg  <-  04.jpg
+
+No publicados:
+   _origen.txt

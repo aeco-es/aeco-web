@@ -1,21 +1,19 @@
 import { Html, Head, Main, NextScript } from "next/document";
-import { corbel, georgia } from "@/styles/fonts";
-
-export default function Document() {
+export default function Document(props) {
+  const pagina = props.__NEXT_DATA__?.page || "";
   return (
-  <Html lang="es" className={`${corbel.variable} ${georgia.variable}`}>
+    <Html lang={pagina === "/en" || pagina.startsWith("/en/") ? "en" : "es"}>
       <Head>
-        <meta
-          name="viewport"
-          content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1"
-        />
-        <link rel="icon" href="/aeco.ico" />
-        <title>AECO</title>
-        <meta name="description" content="AECO. Arquitectura e interiorismo" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <link rel="preload" href="/fonts/fira-sans-latin-300-normal.woff2" as="font" type="font/woff2" crossOrigin="" />
+        <link rel="preload" href="/fonts/fira-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossOrigin="" />
+        <meta name="theme-color" content="#F7F7F5" />
       </Head>
       <body>
         <Main />
         <NextScript />
+        <script src="/js/marca.js" defer />
       </body>
     </Html>
   );

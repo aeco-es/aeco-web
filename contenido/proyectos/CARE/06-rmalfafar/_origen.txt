@@ -1,0 +1,8 @@
+Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos\CARE\06-rmalfafar)
+
+01.jpg  <-  01.jpg
+02.jpg  <-  02.jpg
+03.jpg  <-  03.jpg
+
+No publicados:
+   _origen.txt

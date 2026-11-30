@@ -1,0 +1,391 @@
+{
+  "contacto": {
+    "email": "hola@aeco.es",
+    "rrhh": "rrhh@aeco.es",
+    "telefono": "+34 689 111 464",
+    "direccion": "C/ Vilaragut, 4 · 46002 Valencia",
+    "mapa": "https://maps.app.goo.gl/2TkCUqo9fAqP4Avw5",
+    "instagram": "https://www.instagram.com/aeco.es/",
+    "linkedin": "https://www.linkedin.com/company/aecoestudio-partners-s-l/",
+    "razonSocial": "A E C O estudio partners, s.l."
+  },
+  "pregunta": "¿Esto mejora realmente la vida de quien va a usar el espacio?",
+  "lemaCierre": [
+    "Arquitectura que se usa.",
+    "Arquitectura que acompaña.",
+    "Arquitectura pensada para las personas."
+  ],
+  "inicio": {
+    "titular": "",
+    "intro": "Pensamos en quien va a aprender, trabajar, utilizar o cuidar en ese espacio, y cada decisión del proyecto se mide por lo que mejora su día a día",
+    "porque": [
+      {
+        "titulo": "A medida, no de catálogo",
+        "texto": "Como en la sastrería, primero tomamos medidas: a la persona, al lugar, al uso y al tiempo. Después proyectamos."
+      },
+      {
+        "titulo": "Un criterio que se puede explicar",
+        "texto": "Ninguna decisión se toma por inercia. Si no mejora la vida de quien usa el espacio, se revisa."
+      },
+      {
+        "titulo": "Rigor técnico desde el primer día",
+        "texto": "Desde 2003 trabajamos con BIM: coordinación, mediciones y control documental al servicio de costes y plazos reales."
+      },
+      {
+        "titulo": "Siempre sabes quién lleva tu proyecto",
+        "texto": "Te acompañamos del primer encargo a la obra terminada, con una persona de referencia y respuestas claras."
+      }
+    ],
+    "declaracion": [
+      "Hay lugares que te cambian el día: un aula en la que apetece aprender, una oficina en la que se trabaja mejor, una plaza que vuelve a llenarse de vida",
+      "En Λ E C O proyectamos desde 1996",
+      "Escuchamos a quien va a habitar cada espacio, dirigimos cada obra con nuestro propio equipo y no damos por buena ninguna decisión que no mejore la vida de las personas"
+    ]
+  },
+  "territorios": {
+    "EDUCATION": {
+      "color": "#A7ADA1",
+      "slug": "education",
+      "paraQuien": "Para quien aprende",
+      "ambito": "Centros docentes y equipamientos educativos",
+      "intro": "Colegios, institutos, escuelas infantiles y universidades. Es nuestro territorio insignia: espacios donde se aprende mejor cuando la arquitectura acompaña a la pedagogía.",
+      "retos": [
+        "Aulas que no se adaptan a las nuevas metodologías",
+        "Calor en las aulas y patios sin sombra",
+        "Ampliar o reformar sin parar el curso",
+        "Normativa de espacios docentes y accesibilidad",
+        "Planificar inversiones a varios años"
+      ],
+      "ayuda": [
+        "Plan director del centro",
+        "Proyecto y dirección de obra",
+        "Adaptación climática de aulas y patios",
+        "Tramitación ante administración y Conselleria"
+      ]
+    },
+    "WORK": {
+      "color": "#BEC6CA",
+      "slug": "work",
+      "paraQuien": "Para quien trabaja",
+      "ambito": "Espacios de trabajo, instalaciones productivas y logísticas",
+      "intro": "Oficinas, sedes, naves e infraestructura logística. Lugares donde se pasa la mayor parte del día y que deben funcionar para la empresa y para las personas.",
+      "retos": [
+        "Oficinas que ya no responden a cómo se trabaja",
+        "Implantar una actividad con todas sus licencias",
+        "Crecer sin detener la producción",
+        "Dar una imagen coherente con la empresa"
+      ],
+      "ayuda": [
+        "Implantación y licencias de actividad",
+        "Proyecto de oficinas y sedes a medida",
+        "Naves e instalaciones industriales y portuarias",
+        "Dirección de obra y coordinación BIM"
+      ]
+    },
+    "CIVIC": {
+      "color": "#D4CBB8",
+      "slug": "civic",
+      "paraQuien": "Para la ciudadanía",
+      "ambito": "Equipamientos cívicos, espacio público y obra municipal",
+      "intro": "Centros cívicos, bibliotecas, ayuntamientos, plazas y parques. Arquitectura pública que se mide por cómo la usan los vecinos.",
+      "retos": [
+        "Edificios municipales obsoletos o poco eficientes",
+        "Espacios públicos sin vida",
+        "Proyectos ligados a subvenciones y plazos",
+        "Licitación y control de la obra pública"
+      ],
+      "ayuda": [
+        "Rehabilitación energética y Passivhaus",
+        "Equipamientos y espacio público",
+        "Proyectos para convocatorias y fondos",
+        "Dirección de obra pública"
+      ]
+    },
+    "CARE": {
+      "color": "#CDB49F",
+      "slug": "care",
+      "paraQuien": "Para quien cuida y es cuidado",
+      "ambito": "Sanitario, asistencial y de cuidados",
+      "intro": "Residencias, centros de día y espacios sanitarios. Lugares donde la luz, el recorrido corto o un buen sitio para esperar cambian la experiencia de usuarios, familias y profesionales.",
+      "retos": [
+        "Recorridos largos y espacios poco legibles",
+        "Confort térmico y acústico real",
+        "Accesibilidad y normativa asistencial",
+        "Edificios preparados frente al clima"
+      ],
+      "ayuda": [
+        "Residencias y centros de día",
+        "Clínicas y espacios sanitarios",
+        "Resiliencia y adaptación climática",
+        "Dirección de obra"
+      ]
+    }
+  },
+  "humanIa": {
+    "intro": "HUMAN IA (Human Interaction Architecture) no es un estilo ni una estética. Es el criterio con el que decidimos: la interacción humana es la variable principal del proyecto, por encima de la forma, la imagen o la tecnología.",
+    "principios": [
+      {
+        "titulo": "Personas antes que formas",
+        "texto": "La unidad de medida no es el metro cuadrado: es la experiencia de uso. Cada decisión parte de quien habita, trabaja, aprende, espera o cuida."
+      },
+      {
+        "titulo": "Interacción como origen",
+        "texto": "La arquitectura no se contempla: se usa. Proyectamos recorridos, encuentros, pausas y transiciones."
+      },
+      {
+        "titulo": "Simplicidad inteligente",
+        "texto": "Sistemas claros y espacios legibles. La buena arquitectura se entiende sin explicarla, funciona sin esfuerzo y se mantiene sin sobrecostes."
+      },
+      {
+        "titulo": "El tiempo como materia de proyecto",
+        "texto": "Un edificio no se diseña para el día de la inauguración, sino para envejecer bien y admitir cambios de uso."
+      },
+      {
+        "titulo": "Confort real, no solo normativo",
+        "texto": "Luz, acústica, temperatura y ventilación se evalúan por cómo se viven, no solo por cómo se calculan."
+      },
+      {
+        "titulo": "Tecnología al servicio de la vida",
+        "texto": "BIM, eficiencia y automatización simplifican; nunca imponen. Desconfiamos del edificio que necesita manual de instrucciones."
+      },
+      {
+        "titulo": "Responsabilidad social",
+        "texto": "En lo público, lo educativo, lo asistencial y lo comunitario proyectamos con rigor, dignidad y conciencia social."
+      }
+    ],
+    "noEsSiEs": [
+      [
+        "Arquitectura emocional",
+        "Arquitectura consciente"
+      ],
+      [
+        "Arquitectura social como eslogan",
+        "Arquitectura social como método"
+      ],
+      [
+        "Diseño centrado en el usuario, superficial",
+        "Diseño centrado en la vida cotidiana"
+      ],
+      [
+        "Sostenibilidad como etiqueta",
+        "Sostenibilidad como economía de medios"
+      ],
+      [
+        "Formalismo",
+        "Rigor"
+      ]
+    ],
+    "territorios": "Una misma esencia, diversos contextos. Aplicamos el mismo criterio a cuatro ámbitos —EDUCATION, WORK, CIVIC y CARE— porque cada uno tiene usuarios, normas y ritmos distintos. Organizar el trabajo así nos permite acumular conocimiento específico sin perder la unidad de método.",
+    "definicion": "Traducir necesidades colectivas en espacios compartidos, sumando al programa técnico ese valor intangible: la interacción humana",
+    "antesDespues": "Cada proyecto parte de un lugar que no funcionaba para quien lo usaba. Por eso enseñamos también el estado previo: es la mejor forma de medir lo que la arquitectura ha cambiado"
+  },
+  "estudio": {
+    "perfil": [
+      "Proyectamos desde 1996, y desde 2003 trabajamos con BIM, cuando todavía no había llegado a la mayoría de los estudios. Desde entonces la metodología, el control documental y la coordinación técnica forman parte de nuestra manera de hacer.",
+      "La idea de Λ E C O nació hace veinte años como algo sencillo y poderoso: reunir a un equipo técnico de personas que no se conocían y que, proyecto a proyecto, aprendieron a colaborar, a escucharse y a construir juntas. Encargos pequeños y grandes, normativas y tipologías muy diversas nos han permitido crecer con criterio, método y sensibilidad.",
+      "Λ E C O nació como acrónimo de Architecture, Engineering, Construction & Operations: la cadena completa del edificio, que se proyecta, se calcula, se construye y se usa.",
+      "Hoy Λ E C O es una marca de arquitectura que pone a la persona en el centro, y sus letras se leen también como Arquitectura, Empatía, Conexión y Optimización: diseñamos comprendiendo, para conectar, optimizando. No somos una fábrica: somos personas que ayudan a personas."
+    ],
+    "valores": [
+      {
+        "titulo": "Escucha",
+        "texto": "Antes de proyectar se entiende a quien va a usar el espacio."
+      },
+      {
+        "titulo": "Cercanía",
+        "texto": "Trato directo. El cliente sabe siempre quién lleva su proyecto y en qué punto está."
+      },
+      {
+        "titulo": "Honestidad",
+        "texto": "Lo que se puede y lo que no, con costes y plazos reales desde el primer día."
+      },
+      {
+        "titulo": "Cuidado",
+        "texto": "Del usuario, del presupuesto del cliente, del entorno y del propio equipo."
+      },
+      {
+        "titulo": "Rigor",
+        "texto": "La exigencia técnica y normativa es la forma más seria de respeto hacia las personas."
+      },
+      {
+        "titulo": "Compromiso",
+        "texto": "Edificios que se mantienen sin sobrecostes y admiten evolución."
+      },
+      {
+        "titulo": "Responsabilidad",
+        "texto": "Los errores se asumen y se corrigen. Cada decisión responde a un criterio explicable."
+      }
+    ],
+    "workStore": "Nuestra sede en la calle Vilaragut es también Work-Store: un espacio abierto a la calle donde trabajamos a la vista, recibimos a clientes y colaboradores y mostramos materiales de las marcas con las que trabajamos. En 2026 abrió sus puertas en Open House València.",
+    "marcas": [
+      {
+        "nombre": "Orac Decor",
+        "logo": "/images/orac.svg",
+        "url": "https://www.oracdecor.com"
+      },
+      {
+        "nombre": "Tarimatec",
+        "logo": "/images/tarimatec.svg",
+        "url": "https://tarimatec.com"
+      },
+      {
+        "nombre": "Blasco Vila",
+        "logo": "/images/blascovila.svg",
+        "url": "https://blascovila.com/"
+      },
+      {
+        "nombre": "emco",
+        "logo": "/images/emco.svg",
+        "url": "https://www.emco-bau.com/es/",
+        "que": "Sistemas de alfombras de entrada"
+      },
+      {
+        "nombre": "HER Lighting",
+        "logo": "/images/her-lighting.png",
+        "url": "https://www.herlighting.com/",
+        "que": "Iluminación arquitectónica"
+      }
+    ],
+    "significado": [
+      {
+        "letra": "Λ",
+        "palabra": "Arquitectura",
+        "texto": "Somos arquitectos. La arquitectura es la disciplina que une el arte y la técnica: la parte creativa y expresiva de cada proyecto, la que da forma, luz y carácter a los espacios"
+      },
+      {
+        "letra": "E",
+        "palabra": "Empatía",
+        "texto": "Escuchamos al cliente y a quienes van a usar el espacio antes de dibujar. Entendemos cómo viven, trabajan, aprenden o cuidan, y qué necesitan de verdad"
+      },
+      {
+        "letra": "C",
+        "palabra": "Conexión",
+        "texto": "Conectamos espacios y escenas, y con ellos a las personas que los viven. Sabemos aprovechar los espacios intersticiales —pasillos, umbrales, rellanos, patios— para que, sin dejar de ser funcionales, en ellos ocurra la interacción y la magia de la arquitectura"
+      },
+      {
+        "letra": "O",
+        "palabra": "Optimización",
+        "texto": "La metodología de nuestro equipo: criterio en cada decisión, BIM desde el primer día y optimización de recursos, plazos y costes, para que el edificio funcione y envejezca bien"
+      }
+    ],
+    "equipo": {
+      "intro": "Detrás de Λ E C O hay un equipo dimensionado para cada trabajo, con gran determinación, que proyecta y dirige sus propias obras con procesos técnicos muy precisos y una estructura ligera. El cliente sabe siempre quién lleva su proyecto y en qué punto está.",
+      "areas": [
+        {
+          "titulo": "Dirección",
+          "texto": "Define el criterio de cada proyecto y acompaña al cliente desde el primer encuentro hasta la obra terminada."
+        },
+        {
+          "titulo": "Planificación y gestión",
+          "texto": "Ordena plazos, recursos y documentación para que cada encargo avance con previsión."
+        },
+        {
+          "titulo": "Dirección de obra",
+          "texto": "Arquitectos técnicos que llevan el proyecto a la obra, controlan la calidad, los costes y la seguridad."
+        },
+        {
+          "titulo": "Equipo técnico",
+          "texto": "Arquitectos y técnicos de proyecto que desarrollan en BIM cada solución, del anteproyecto a la ejecución."
+        }
+      ]
+    },
+    "idea": {
+      "titulo": "La arquitectura empieza a mano",
+      "textos": [
+        "Antes del modelo, del cálculo y de la obra hay una mano que dibuja. En el croquis la idea se piensa, se discute y se corrige: es el lugar donde el proyecto aprende a expresarse",
+        "Somos arquitectos. Unimos la imaginación del diseñador con la precisión del técnico, y por eso cada proyecto nace de una línea trazada sobre el papel y termina en un edificio que se puede medir, construir y habitar",
+        "La mano no desaparece cuando llega la tecnología: la acompaña. El croquis fija la intención; el BIM, la metodología y el control de la obra se encargan de que llegue intacta hasta el último detalle"
+      ]
+    },
+    "filosofia": {
+      "cita": "El futuro será bueno en la medida en que los seres humanos sean capaces de encontrar y preservar su felicidad como sociedad y como comunidad",
+      "textos": [
+        "Nuestra arquitectura surge de escuchar al lugar y a las personas. En cada proyecto añadimos un punto más de interacción humana: un gesto que conecta, que abre el espacio al diálogo y lo convierte en experiencia compartida",
+        "Ese punto más nace también de nuestra forma de trabajar, colaborativa, rigurosa y cercana, apoyada en la confianza entre clientes, técnicos, instituciones y usuarios",
+        "Cada edificio es una oportunidad de transformar la necesidad en bienestar y de hacer de la arquitectura un lenguaje de convivencia"
+      ]
+    },
+    "escenas": {
+      "titulo": "Somos arquitectos especialistas en la interacción humana",
+      "textos": [
+        "Trabajamos en entornos donde confluyen grupos, relaciones y aprendizajes. Hablamos de una arquitectura de las escenas: pequeños momentos cotidianos —llegar, conversar, estudiar, mirar, esperar— que, al armonizarse, dan coherencia y emoción al conjunto",
+        "Esas escenas son las que pasan al recuerdo colectivo. En ellas la luz, el material, la escala y la proporción se alinean para generar conexión humana, plenitud y bienestar"
+      ],
+      "momentos": [
+        "Llegar",
+        "Conversar",
+        "Estudiar",
+        "Mirar",
+        "Esperar"
+      ]
+    },
+    "manifiesto": [
+      "La arquitectura es legado",
+      "Las personas son el centro",
+      "Desarrollar la interacción humana",
+      "Técnica y sensibilidad en equilibrio",
+      "El futuro será humano"
+    ],
+    "personalidad": {
+      "lema": "No buscamos monumentalidad, sino relevancia humana",
+      "texto": "Una marca creativa, inspiradora y cercana. Nuestra metodología es rigurosa y flexible: procesos técnicos desarrollados, coordinación BIM y control normativo que nos permiten alcanzar la escala de los grandes estudios con la agilidad de un equipo compacto",
+      "atributos": [
+        "Equilibrio entre técnica y sensibilidad",
+        "Escucha activa",
+        "Honestidad formal",
+        "Energía creativa",
+        "Optimismo",
+        "Pasión por el proceso"
+      ]
+    },
+    "legado": {
+      "lema": "Arquitectura pública contemporánea y humana, que une técnica, cultura y propósito social",
+      "oportunidad": "Unir rigor técnico y sensibilidad humana en equipamientos que dejan legado",
+      "ambicion": "Ser un agente relevante para entidades públicas y privadas, con una arquitectura que deja legado a través de proyectos retadores que fomentan la interacción humana"
+    },
+    "experiencia": {
+      "lineas": [
+        "Un equipo que escucha",
+        "Un proceso inspirador",
+        "Un espacio confortable"
+      ],
+      "texto": "Λ E C O pretende siempre elevar el reto: que el proyecto cumpla la necesidad y amplíe la mirada hacia un nivel superior e inesperado, con las personas y la sostenibilidad en el centro",
+      "cierre": "Escuchamos, inspiramos, redefinimos"
+    }
+  },
+  "metodo": {
+    "intro": "Lo que hace Λ E C O en cada proceso se lee en sus cuatro letras",
+    "pasos": [
+      {
+        "letra": "Λ",
+        "palabra": "Arquitectura",
+        "texto": "Somos arquitectos. La arquitectura es la disciplina que une el arte y la técnica: la parte creativa y expresiva de cada proyecto, la que da forma, luz y carácter a los espacios"
+      },
+      {
+        "letra": "E",
+        "palabra": "Empatía",
+        "texto": "Escuchamos al cliente y a quienes van a usar el espacio antes de dibujar. Entendemos cómo viven, trabajan, aprenden o cuidan, y qué necesitan de verdad"
+      },
+      {
+        "letra": "C",
+        "palabra": "Conexión",
+        "texto": "Conectamos espacios y escenas, y con ellos a las personas que los viven. Sabemos aprovechar los espacios intersticiales —pasillos, umbrales, rellanos, patios— para que, sin dejar de ser funcionales, en ellos ocurra la interacción y la magia de la arquitectura"
+      },
+      {
+        "letra": "O",
+        "palabra": "Optimización",
+        "texto": "La metodología de nuestro equipo: criterio en cada decisión, BIM desde el primer día y optimización de recursos, plazos y costes, para que el edificio funcione y envejezca bien"
+      }
+    ]
+  },
+  "mosaico": {
+    "frases": [
+      "Conectando a través de la arquitectura",
+      "Creciendo a través de la arquitectura",
+      "Aprendiendo a través de la arquitectura",
+      "Cuidando a través de la arquitectura",
+      "Conviviendo a través de la arquitectura",
+      "Escuchando a través de la arquitectura"
+    ]
+  }
+}

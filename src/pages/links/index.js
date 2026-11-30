@@ -1,38 +1,16 @@
-import LogoAeco from "@/components/LogoAeco/logo";
-import styles from "./links.module.css";
+import Head from "next/head";
+import { Logotipo, DescriptorCorto } from "@/components/Marca";
+import { T } from "@/lib/datos";
 
 export default function Links() {
-  const web = "https://aeco.es";
-  const proyectos = "https://aeco.es#proyectos";
-  const instagram = "https://www.instagram.com/aeco.es/";
-  const linkedin = "https://www.linkedin.com/company/aecoestudio-partners-s-l/";
-
-  const items = [
-    { label: "Web", href: web },
-    { label: "Proyectos", href: proyectos },
-    { label: "Instagram", href: instagram },
-    { label: "LinkedIn", href: linkedin },
-  ];
-
+  const c = T.contacto;
+  const items = [["Web", "/"], ["Proyectos", "/proyectos/"], ["Cuéntanos tu caso", "/contacto/"], ["Instagram", c.instagram], ["LinkedIn", c.linkedin]];
   return (
-    <main className={styles.container}>
-      <header className={styles.header}>
-        <LogoAeco className={styles.logo} colorMain="#000" colorSecondary="#666" />
-      </header>
-    
-      <ul className={styles.list}>
-        {items.map((it) => (
-          <li key={it.label} className={styles.item}>
-            <a
-              href={it.href}
-              target={it.href.startsWith("/") ? "_self" : "_blank"}
-              rel={it.href.startsWith("/") ? undefined : "noopener noreferrer"}
-            >
-              {it.label}
-            </a>
-          </li>
-        ))}
-      </ul>
+    <main className="enlaces">
+      <Head><title>Λ E C O · enlaces</title><meta name="viewport" content="width=device-width, initial-scale=1" /></Head>
+      <Logotipo className="enlaces__logo" />
+      <DescriptorCorto className="enlaces__desc" />
+      <ul>{items.map(([l, h]) => <li key={l}><a href={h} {...(h.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}>{l}</a></li>)}</ul>
     </main>
   );
 }

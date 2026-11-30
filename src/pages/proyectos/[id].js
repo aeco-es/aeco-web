@@ -1,90 +1,162 @@
-import React, { useEffect, useState } from "react";
-import Head from "next/head";
-import { useRouter } from "next/router";
-import Contact from "@/components/contacto/contacto";
-import BurgerMenu from "@/components/burgerMenu/burgerMenu";
-import TopBar from "@/components/topBar/topBar";
-import CarouselProyectos from "@/components/carouselProyectos/carouselProyectos";
-import LoadingScreen from "@/components/loadingScreen/loadingScreen";
-import Proyecto from "./proyecto";
+import Link from "@/components/L";
+import Layout, { Cuadro } from "@/components/Layout";
+import { Tarjeta } from "@/components/Proyectos";
+import { proyectos, getProyecto, fechaCorta } from "@/lib/datos";
+import { useI18n, enIdioma } from "@/lib/i18n";
+import { TituloXL, Aparece } from "@/components/Animado";
 
-import { contenido, proyectos as todosLosProyectos } from "@/lib/contenido";
-
-// Una página estática por proyecto (www.aeco.es/proyectos/<slug>)
 export async function getStaticPaths() {
-  return { paths: todosLosProyectos.map((p) => ({ params: { id: p.slug } })), fallback: false };
+  return { paths: proyectos.map((p) => ({ params: { id: p.slug } })), fallback: false };
 }
-export async function getStaticProps() {
-  return { props: {} };
+export async function getStaticProps({ params }) {
+  return { props: { slug: params.id } };
 }
 
-export default function ProyectoDetallePage() {
-  const router = useRouter();
-  const { id: slug } = router.query;
-
-  const [proyecto, setProyecto] = useState(null);
-  const [otrosProyectos, setOtrosProyectos] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-
-  useEffect(() => {
-    if (!slug) return;
-
-    const fetchData = async () => {
-      try {
-        // Traemos el proyecto por slug
-        const resProyecto = await contenido(`/api/proyectos?filters[slug][$eq]=${slug}`);
-        const proyecto = await resProyecto.json();
-        const proyectoData = proyecto.data[0];
-        setProyecto(proyectoData);
-
-        // Traemos todos los demás proyectos
-        const resTodos = await contenido("/api/proyectos");
-        const todosData = await resTodos.json();
-
-        const otrosProyectosFormatted = todosData.data
-          .map((p) => ({
-            id: p.id,
-            title: p.titulo,
-            text: p.lema,
-            image:
-              (p.portada?.formats?.medium?.url || p.portada?.url),
-            slug: p.slug,
-            prioridad: p.prioridad ?? -1,
-          }))
-          .sort((a, b) => a.prioridad - b.prioridad);
-
-        setOtrosProyectos(otrosProyectosFormatted);
-      } catch (err) {
-        console.error(err);
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    fetchData();
-  }, [slug]);
-
-  if (loading) return <LoadingScreen />;
-  if (!proyecto) return <div>Proyecto no encontrado</div>;
-
-  const { titulo } = proyecto;
+function Foto({ f, titulo, prioridad, className = "" }) {
+  if (!f) return null;
+  if (f.tipo === "video") {
+    return (
+      <figure className={`foto ${className}`}>
+        {/* Solo para ver: arranca solo, en bucle, sin controles ni pantalla completa */}
+        <video className="video-fijo" src={f.src} autoPlay muted loop playsInline preload="auto" disablePictureInPicture controlsList="nodownload nofullscreen noremoteplayback" tabIndex={-1} aria-hidden="true" onContextMenu={(e) => e.preventDefault()} />
+      </figure>
+    );
+  }
   return (
-    <>
-      <Head>
-        <title>AECO - {titulo}</title>
-      </Head>
-      <div id="outer-container">
-        <BurgerMenu isOpen={isMenuOpen} setIsOpen={setIsMenuOpen} />
-        <TopBar isMenuOpen={isMenuOpen} setIsMenuOpen={setIsMenuOpen} />
-      </div>
+    <figure className={`foto ${f.h > f.w ? "foto--vertical" : ""} ${className}`}>
+      <img src={f.src} srcSet={`${f.m} 1400w, ${f.src} 2000w`} sizes="(max-width: 900px) 100vw, 80vw" alt={f.alt || titulo} width={f.w} height={f.h} loading={prioridad ? "eager" : "lazy"} decoding="async" />
+    </figure>
+  );
+}
 
-      <div id="page-wrap">
-        <Proyecto proyecto={proyecto} />
-        <div className="sectionTitle">Otros proyectos</div>
-        <CarouselProyectos proyectos={otrosProyectos} />
-        <Contact />
-      </div>
-    </>
+export default function Proyecto({ slug }) {
+  const { lang, T, U } = useI18n();
+  const p = enIdioma(getProyecto(slug), lang);
+  const x = T.territorios[p.territorio];
+  const i = proyectos.findIndex((q) => q.slug === slug);
+  const siguiente = enIdioma(proyectos[(i + 1) % proyectos.length], lang);
+  const mismos = proyectos.filter((q) => q.territorio === p.territorio && q.slug !== slug).slice(0, 3);
+  // Orden de la carpeta: el 01 (foto o vídeo) abre la ficha, luego el texto y después el resto
+  const primero = p.galeria[0];
+  const resto = p.galeria.slice(1);
+  const portada = p.fotos[0];
+  const antes = p.antes || [];
+  const croquis = p.croquis || [];
+  const conAntes = antes.length > 0;
+  // Con imágenes del estado previo, el reto y lo que cambió se cuentan en «Antes y después»
+  const caso = [[U.paraQuien, p.caso.paraQuien], ...(conAntes ? [] : [[U.reto, p.caso.reto], [U.queCambio, p.caso.queCambio]])].filter(([, v]) => v);
+  const despues = p.fotos.find((f, n) => n > 0 && f.w >= f.h) || portada;
+
+  const grandes = [[U.anyo, p.anyo || fechaCorta(p, lang)], [U.superficie, p.superficie]].filter(([, v]) => v);
+  const otros = [[U.lugar, p.lugar], [U.estado, p.estado], [U.intervencion, p.tipo], [U.cliente, p.cliente]].filter(([, v]) => v);
+
+  return (
+    <Layout titulo={p.titulo} descripcion={p.entradilla.slice(0, 155)} imagen={portada?.src}>
+      <article className="ficha" style={{ "--c": x.color }}>
+        {primero && (
+          <div className="ficha__portada">
+            {primero.tipo === "video" ? (
+              <video className="video-fijo" src={primero.src} autoPlay muted loop playsInline preload="auto" disablePictureInPicture controlsList="nodownload nofullscreen noremoteplayback" tabIndex={-1} aria-hidden="true" />
+            ) : (
+              <img src={primero.src} srcSet={`${primero.m} 1400w, ${primero.src} 2000w`} sizes="100vw" alt={primero.alt || p.titulo} loading="eager" />
+            )}
+          </div>
+        )}
+
+        <header className="ficha__cab">
+          <p className="ficha__terr"><Link href={`/territorios/${x.slug}/`}><Cuadro t={p.territorio} /> {p.territorio} · {x.paraQuien}</Link></p>
+          <TituloXL texto={p.titulo} as="h1" />
+          <p className="ficha__linea">{p.lugar} · {fechaCorta(p, lang)}</p>
+        </header>
+
+        <section id="info" className="ficha__info">
+          <Aparece className="bloque bloque--estrecho">
+            {p.lema && <h2 className="ficha__lema">{p.lema}</h2>}
+            {p.entradilla && <p className="declaracion__fuerte">{p.entradilla}</p>}
+          </Aparece>
+
+          {caso.length > 0 && (
+            <div className="bloque">
+              <dl className="ficha__caso">
+                {caso.map(([k, v], n) => (<Aparece key={k} style={{ "--i": n }}><dt>{k}</dt><dd>{v}</dd></Aparece>))}
+              </dl>
+            </div>
+          )}
+
+          <Aparece className="bloque bloque--estrecho ficha__cifras">
+            {grandes.map(([k, v]) => (<div key={k} className="cifra"><p className="cifra__k">{k}</p><p className="cifra__v">{v}</p></div>))}
+          </Aparece>
+          <dl className="bloque bloque--estrecho ficha__datos">
+            {otros.map(([k, v]) => (<div key={k}><dt>{k}</dt><dd>{v}</dd></div>))}
+          </dl>
+        </section>
+
+        {croquis.length > 0 && (
+          <section className="bloque croquis" aria-labelledby="croquis-t">
+            <div className="croquis__cab">
+              <h2 id="croquis-t" className="etiqueta">{U.croquis}</h2>
+              <p className="croquis__texto">{U.croquisTexto}</p>
+            </div>
+            <div className={`croquis__hojas croquis__hojas--${Math.min(croquis.length, 3)}`}>
+              {croquis.map((f) => (
+                <Aparece key={f.src} as="figure" className={`croquis__hoja ${croquis.length > 1 && f.w > f.h * 1.25 ? "croquis__hoja--ancha" : ""}`}>
+                  <img src={f.src} srcSet={`${f.m} 1400w, ${f.src} 2000w`} sizes="(max-width: 900px) 100vw, 60vw" alt={`${U.croquis.toLowerCase()} · ${p.titulo}`} width={f.w} height={f.h} loading="lazy" decoding="async" />
+                </Aparece>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {conAntes && (
+          <section className="bloque antes-despues" aria-labelledby="ad-t">
+            <TituloXL texto={U.antesDespues} className="titulo-xl--seccion" />
+            <div className="ad">
+              <Aparece className="ad__col ad__col--antes">
+                <h3 id="ad-t" className="etiqueta">{U.antes}</h3>
+                {p.caso.reto && <p className="ad__texto">{p.caso.reto}</p>}
+                <div className={`ad__fotos ad__fotos--${Math.min(antes.length, 4)}`}>
+                  {antes.map((f) => <img key={f.src} src={f.m} alt={`${U.antes} · ${p.titulo}`} width={f.w} height={f.h} loading="lazy" decoding="async" />)}
+                </div>
+              </Aparece>
+              <Aparece className="ad__col ad__col--despues" style={{ "--i": 1 }}>
+                <h3 className="etiqueta">{U.despues}</h3>
+                {p.caso.queCambio && <p className="ad__texto">{p.caso.queCambio}</p>}
+                {despues && <div className="ad__fotos ad__fotos--1"><img src={despues.m} srcSet={`${despues.m} 1400w, ${despues.src} 2000w`} sizes="(max-width: 900px) 100vw, 50vw" alt={p.titulo} width={despues.w} height={despues.h} loading="lazy" decoding="async" /></div>}
+              </Aparece>
+            </div>
+          </section>
+        )}
+
+        {p.bloques.length > 0 && (
+          <div className="ficha__bloques bloque bloque--estrecho">
+            {p.bloques.map((b) => (
+              <section key={b.titulo}>
+                <h2>{b.titulo}</h2>
+                {b.texto.split(/\n\s*\n/).map((t, k) => <p key={k}>{t}</p>)}
+              </section>
+            ))}
+          </div>
+        )}
+
+        {resto.length > 0 && (
+          <div id="imagenes" className="ficha__galeria">
+            {resto.map((f) => <Aparece key={f.src}><Foto f={f} titulo={p.titulo} /></Aparece>)}
+          </div>
+        )}
+
+        <nav className="ficha__nav bloque" aria-label={U.masProyectos}>
+          {mismos.length > 0 && (
+            <>
+              <h2 className="etiqueta">{U.masEn} {p.territorio}</h2>
+              <div className="rejilla">{mismos.map((q) => <Tarjeta key={q.slug} p={q} />)}</div>
+            </>
+          )}
+          <p className="ficha__sig">
+            <Link className="enlace" href="/proyectos/">{U.todosProyectos}</Link>
+            <Link className="enlace" href={`/proyectos/${siguiente.slug}/`}>{U.siguiente}: {siguiente.titulo}</Link>
+          </p>
+        </nav>
+      </article>
+    </Layout>
   );
 }

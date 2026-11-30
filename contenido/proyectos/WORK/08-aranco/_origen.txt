@@ -1,0 +1,26 @@
+Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos\WORK\08-aranco)
+
+01.jpg  <-  01.jpg
+02.jpg  <-  03.jpg
+03.jpg  <-  04.jpg
+04.jpg  <-  05.jpg
+05.png  <-  ARA.png
+06.jpg  <-  PV5A3803.jpg
+07.mp4  <-  tmp4b0dtbnq.mp4
+08.jpg  <-  PV5A4217.jpg
+09.jpg  <-  PV5A4220.jpg
+10.mp4  <-  tmpbrdc_4mc.mp4
+11.jpg  <-  PV5A4237.jpg
+12.jpg  <-  PV5A4295.jpg
+13.jpg  <-  1745425772544.jpeg
+14.jpg  <-  1745425773692.jpeg
+15.mp4  <-  tmpawff2d6g.mp4
+16.jpg  <-  1-Large-1024x682.jpg
+17.mp4  <-  tmp289rkrvf.mp4
+18.mp4  <-  video.mp4
+19-croquis.png  <-  (presentación) image25.png
+
+No publicados:
+   _origen.txt
+   02.jpg
+   Captura de pantalla 2025-08-26 013350.png

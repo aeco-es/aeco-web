@@ -1,0 +1,3232 @@
+{
+ "proyectos": [
+  {
+   "slug": "ccbetera",
+   "orden": 1,
+   "territorio": "CIVIC",
+   "titulo": "Centro Cívico y Administrativo Zona Sur",
+   "lugar": "Bétera (Valencia)",
+   "anyo": "2020–2024",
+   "estado": "Construido",
+   "tipo": "Obra nueva",
+   "superficie": "3.307 m²",
+   "cliente": "Ayuntamiento de Bétera",
+   "lema": "DE «NO LUGAR» A PUNTO DE ENCUENTRO",
+   "destacado": true,
+   "entradilla": "Centro Cívico y Administrativo para la zona sur de Bétera, un entorno sin identidad ni relación con el pueblo. Cuatro volúmenes —servicios, administración y policía, salón polivalente, y biblioteca y salas de estudio— se abren a plazas y bulevares que cualquiera puede atravesar",
+   "caso": {
+    "paraQuien": "Vecinos de la zona sur de Bétera y el personal municipal y de la policía local",
+    "reto": "Un «no lugar»: un solar vacío entre vallados y edificaciones sin identidad, sin relación con el pueblo y olvidadas por sus habitantes",
+    "queCambio": "Un lugar habitado y con equipamientos: plazas y bulevares que se cruzan a diario, biblioteca y salas de estudio, salón de actos y atención municipal en un mismo conjunto abierto"
+   },
+   "bloques": [
+    {
+     "titulo": "LINK, LEAN & LEARN",
+     "texto": "Enlazar, sin desperdiciar y aprendiendo del lugar. El antropólogo Marc Augé llamó «no lugar» al espacio que no es de identidad, ni de relación, ni de historia: el proyecto convierte ese vacío en un lugar donde la arquitectura facilita el encuentro"
+    },
+    {
+     "titulo": "SIN UNA ÚNICA PUERTA",
+     "texto": "Como una plaza, el conjunto se puede cruzar desde el parque, desde la calle o desde el futuro centro de salud. Cada recorrido es una ocasión de encuentro"
+    },
+    {
+     "titulo": "ECONOMÍA DE MEDIOS",
+     "texto": "Pavimentos de alto albedo, zonas verdes de bajo consumo de agua, energía renovable en cubierta y materiales de baja huella de carbono"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/01.jpg",
+     "m": "/media/proyectos/ccbetera/01-m.jpg",
+     "w": 1536,
+     "h": 1024,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/02.jpg",
+     "m": "/media/proyectos/ccbetera/02-m.jpg",
+     "w": 2000,
+     "h": 1333,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/03.jpg",
+     "m": "/media/proyectos/ccbetera/03-m.jpg",
+     "w": 1980,
+     "h": 1320,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/04.jpg",
+     "m": "/media/proyectos/ccbetera/04-m.jpg",
+     "w": 1980,
+     "h": 1320,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/05.jpg",
+     "m": "/media/proyectos/ccbetera/05-m.jpg",
+     "w": 2000,
+     "h": 1333,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/06.jpg",
+     "m": "/media/proyectos/ccbetera/06-m.jpg",
+     "w": 1980,
+     "h": 1320,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/07.jpg",
+     "m": "/media/proyectos/ccbetera/07-m.jpg",
+     "w": 1897,
+     "h": 887,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/ccbetera/video-1.mp4",
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/01.jpg",
+     "m": "/media/proyectos/ccbetera/01-m.jpg",
+     "w": 1536,
+     "h": 1024,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/02.jpg",
+     "m": "/media/proyectos/ccbetera/02-m.jpg",
+     "w": 2000,
+     "h": 1333,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/ccbetera/video-2.mp4",
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/03.jpg",
+     "m": "/media/proyectos/ccbetera/03-m.jpg",
+     "w": 1980,
+     "h": 1320,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/04.jpg",
+     "m": "/media/proyectos/ccbetera/04-m.jpg",
+     "w": 1980,
+     "h": 1320,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/ccbetera/video-3.mp4",
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/05.jpg",
+     "m": "/media/proyectos/ccbetera/05-m.jpg",
+     "w": 2000,
+     "h": 1333,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/06.jpg",
+     "m": "/media/proyectos/ccbetera/06-m.jpg",
+     "w": 1980,
+     "h": 1320,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/ccbetera/video-4.mp4",
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/ccbetera/video-5.mp4",
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/07.jpg",
+     "m": "/media/proyectos/ccbetera/07-m.jpg",
+     "w": 1897,
+     "h": 887,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/ccbetera/video-6.mp4",
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/antes-01.jpg",
+     "m": "/media/proyectos/ccbetera/antes-01-m.jpg",
+     "w": 2880,
+     "h": 2160,
+     "alt": "antes"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/antes-02.jpg",
+     "m": "/media/proyectos/ccbetera/antes-02-m.jpg",
+     "w": 2880,
+     "h": 2160,
+     "alt": "antes"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccbetera/antes-03.jpg",
+     "m": "/media/proyectos/ccbetera/antes-03-m.jpg",
+     "w": 2880,
+     "h": 2160,
+     "alt": "antes"
+    }
+   ],
+   "en": {
+    "titulo": "Civic and Administrative Centre, South District",
+    "lugar": "Bétera (Valencia)",
+    "anyo": "",
+    "estado": "Built",
+    "tipo": "New build",
+    "superficie": "3,307 m²",
+    "cliente": "Bétera City Council",
+    "lema": "FROM «NON-PLACE» TO MEETING POINT",
+    "destacado": false,
+    "entradilla": "A civic and administrative centre for the south of Bétera, an area with no identity and no relationship with the rest of the town. Four volumes —services, administration and local police, a multipurpose hall, and a library with study rooms— open onto squares and boulevards that anyone can walk through",
+    "caso": {
+     "paraQuien": "Residents of the south of Bétera and the municipal and local police staff",
+     "reto": "A «non-place»: an empty plot between fences and buildings with no identity, cut off from the town and forgotten by its residents",
+     "queCambio": "A lively place with real amenities: squares and boulevards crossed every day, a library and study rooms, an assembly hall and municipal services, all in one open complex"
+    },
+    "bloques": [
+     {
+      "titulo": "LINK, LEAN & LEARN",
+      "texto": "Connecting, wasting nothing and learning from the place. The anthropologist Marc Augé called a «non-place» any space that is not one of identity, relationship or history: the project turns that void into a place where architecture makes encounters happen"
+     },
+     {
+      "titulo": "NOT JUST ONE DOOR",
+      "texto": "Like a square, the complex can be crossed from the park, from the street or from the future health centre. Every route is a chance to meet"
+     },
+     {
+      "titulo": "ECONOMY OF MEANS",
+      "texto": "High-albedo paving, low-water planting, renewable energy on the roof and low-carbon materials"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "esic",
+   "orden": 2,
+   "territorio": "EDUCATION",
+   "titulo": "ESIC University · ampliación",
+   "lugar": "Valencia",
+   "anyo": "2024–2026",
+   "estado": "Construido",
+   "tipo": "Reforma integral",
+   "superficie": "1.302 m²",
+   "cliente": "ESIC University",
+   "lema": "UNA UNIVERSIDAD QUE SE RENUEVA POR FASES",
+   "destacado": true,
+   "entradilla": "Integración completa de la planta cuarta en el uso universitario —aulas de grado y posgrado, biblioteca, zonas docentes y aseos— y adaptación de los accesos de planta baja a la normativa de accesibilidad. Es una de las actuaciones de la hoja de ruta con la que ESIC renueva progresivamente su sede en Valencia",
+   "caso": {
+    "paraQuien": "Estudiantes de grado y posgrado, profesorado y personal de ESIC University en Valencia",
+    "reto": "Una planta desordenada y poco aprovechada, con alturas libres muy justas para alojar las instalaciones que exige el confort",
+    "queCambio": "Aulas de grandes dimensiones, luminosas y confortables según el CTE, con las instalaciones resueltas dentro de las alturas mínimas. Los pasillos dejan de ser solo pasillos y se convierten en lugares de reunión y tutoría, transparentes y con mucha más luz que antes"
+   },
+   "bloques": [
+    {
+     "titulo": "ACCESIBLE DESDE LA PUERTA",
+     "texto": "La intervención empieza en la calle: accesos, rampas y comunicaciones verticales se resuelven para que cualquier persona llegue al aula sin obstáculos"
+    },
+    {
+     "titulo": "AULAS AMPLIAS Y LUMINOSAS",
+     "texto": "Los nuevos espacios docentes ganan amplitud, luz y confort acústico y térmico, con materiales duraderos y una imagen coherente con la institución"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/esic/01.jpg",
+     "m": "/media/proyectos/esic/01-m.jpg",
+     "w": 1671,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/esic/02.jpg",
+     "m": "/media/proyectos/esic/02-m.jpg",
+     "w": 1672,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/esic/03.jpg",
+     "m": "/media/proyectos/esic/03-m.jpg",
+     "w": 1672,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/esic/04.jpg",
+     "m": "/media/proyectos/esic/04-m.jpg",
+     "w": 900,
+     "h": 1600,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/esic/05.jpg",
+     "m": "/media/proyectos/esic/05-m.jpg",
+     "w": 1537,
+     "h": 1023,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/esic/01.jpg",
+     "m": "/media/proyectos/esic/01-m.jpg",
+     "w": 1671,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/esic/02.jpg",
+     "m": "/media/proyectos/esic/02-m.jpg",
+     "w": 1672,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/esic/03.jpg",
+     "m": "/media/proyectos/esic/03-m.jpg",
+     "w": 1672,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/esic/04.jpg",
+     "m": "/media/proyectos/esic/04-m.jpg",
+     "w": 900,
+     "h": 1600,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/esic/05.jpg",
+     "m": "/media/proyectos/esic/05-m.jpg",
+     "w": 1537,
+     "h": 1023,
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [],
+   "en": {
+    "titulo": "ESIC University · extension",
+    "lugar": "Valencia",
+    "anyo": "",
+    "estado": "Built",
+    "tipo": "Comprehensive refurbishment",
+    "superficie": "1,302 m²",
+    "cliente": "ESIC University",
+    "lema": "A UNIVERSITY RENEWED PHASE BY PHASE",
+    "destacado": false,
+    "entradilla": "The fourth floor fully converted to university use —undergraduate and postgraduate classrooms, library, teaching areas and toilets— and the ground-floor entrances brought up to accessibility standards. It is one of the steps in the roadmap through which ESIC is gradually renewing its Valencia campus",
+    "caso": {
+     "paraQuien": "Undergraduate and postgraduate students, lecturers and staff at ESIC University in Valencia",
+     "reto": "A disorganised, underused floor with very tight ceiling heights for the building services that comfort requires",
+     "queCambio": "Large, bright and comfortable classrooms that meet the Spanish Building Code, with all services fitted within the minimum heights. Corridors are no longer just corridors: they have become transparent meeting and tutorial spaces, with far more light than before"
+    },
+    "bloques": [
+     {
+      "titulo": "ACCESSIBLE FROM THE FRONT DOOR",
+      "texto": "The work starts on the street: entrances, ramps and vertical circulation are designed so that anyone can reach the classroom without obstacles"
+     },
+     {
+      "titulo": "SPACIOUS, BRIGHT CLASSROOMS",
+      "texto": "The new teaching spaces gain size, daylight and acoustic and thermal comfort, with durable materials and an image consistent with the institution"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "guadalaviar",
+   "orden": 3,
+   "territorio": "EDUCATION",
+   "titulo": "Colegio Guadalaviar",
+   "lugar": "Valencia",
+   "anyo": "2020–2022",
+   "estado": "Construido",
+   "tipo": "Adecuación integral",
+   "superficie": "1.485 m²",
+   "cliente": "Colegio Guadalaviar",
+   "lema": "PASILLOS QUE SE CONVIERTEN EN AULA",
+   "destacado": true,
+   "entradilla": "Adecuación integral de un colegio en funcionamiento. Los pasillos, antes solo espacio de paso, se transforman en áreas docentes polivalentes, y las aulas contiguas se conectan con tabiques transparentes para poder unir grupos del mismo o de distintos cursos",
+   "caso": {
+    "paraQuien": "Alumnas y profesorado de un colegio en pleno funcionamiento en Valencia",
+    "reto": "Espacios oscuros y pasillos que solo servían para pasar. La distribución no permitía aplicar las nuevas pedagogías",
+    "queCambio": "Donde antes solo se pasaba, ahora hay vida: tutorías, actividades y encuentro. Aulas comunicadas, más luz, mejor acústica y una envolvente y unas instalaciones de ventilación y climatización renovadas y organizadas según la orientación. Espacios seguros, cálidos y humanos"
+   },
+   "bloques": [
+    {
+     "titulo": "FLEXIBILIDAD PARA ENSEÑAR DE OTRA MANERA",
+     "texto": "La planta se reorganiza para que el espacio acompañe a la pedagogía y no al revés: aulas que se abren entre sí, rincones de trabajo en grupo y recorridos que también sirven para aprender"
+    },
+    {
+     "titulo": "CONFORT QUE SE NOTA",
+     "texto": "Madera, luz natural y un control cuidado de la acústica y la temperatura crean un ambiente tranquilo para el día a día de alumnas y profesorado"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/01.jpg",
+     "m": "/media/proyectos/guadalaviar/01-m.jpg",
+     "w": 2724,
+     "h": 1816,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/02.jpg",
+     "m": "/media/proyectos/guadalaviar/02-m.jpg",
+     "w": 2390,
+     "h": 1792,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/03.jpg",
+     "m": "/media/proyectos/guadalaviar/03-m.jpg",
+     "w": 4000,
+     "h": 3000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/04.jpg",
+     "m": "/media/proyectos/guadalaviar/04-m.jpg",
+     "w": 1850,
+     "h": 2258,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/05.jpg",
+     "m": "/media/proyectos/guadalaviar/05-m.jpg",
+     "w": 2528,
+     "h": 1686,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/06.jpg",
+     "m": "/media/proyectos/guadalaviar/06-m.jpg",
+     "w": 3000,
+     "h": 4000,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/01.jpg",
+     "m": "/media/proyectos/guadalaviar/01-m.jpg",
+     "w": 2724,
+     "h": 1816,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/02.jpg",
+     "m": "/media/proyectos/guadalaviar/02-m.jpg",
+     "w": 2390,
+     "h": 1792,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/03.jpg",
+     "m": "/media/proyectos/guadalaviar/03-m.jpg",
+     "w": 4000,
+     "h": 3000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/04.jpg",
+     "m": "/media/proyectos/guadalaviar/04-m.jpg",
+     "w": 1850,
+     "h": 2258,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/05.jpg",
+     "m": "/media/proyectos/guadalaviar/05-m.jpg",
+     "w": 2528,
+     "h": 1686,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/06.jpg",
+     "m": "/media/proyectos/guadalaviar/06-m.jpg",
+     "w": 3000,
+     "h": 4000,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/guadalaviar/video-1.mp4",
+     "alt": ""
+    }
+   ],
+   "croquis": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/guadalaviar/croquis-01.jpg",
+     "m": "/media/proyectos/guadalaviar/croquis-01-m.jpg",
+     "w": 1803,
+     "h": 1179,
+     "alt": "croquis"
+    }
+   ],
+   "antes": [],
+   "en": {
+    "titulo": "Guadalaviar School",
+    "lugar": "Valencia",
+    "anyo": "",
+    "estado": "Built",
+    "tipo": "Comprehensive refurbishment",
+    "superficie": "1,485 m²",
+    "cliente": "Colegio Guadalaviar",
+    "lema": "CORRIDORS THAT BECOME CLASSROOMS",
+    "destacado": false,
+    "entradilla": "A comprehensive refurbishment of a school in full operation. Corridors, once just for passing through, become multipurpose teaching areas, and neighbouring classrooms are linked by glazed partitions so that groups from the same or different years can come together",
+    "caso": {
+     "paraQuien": "Pupils and teachers of a school in full operation in Valencia",
+     "reto": "Dark spaces and corridors used only for getting from one place to another. The layout made it impossible to apply new teaching methods",
+     "queCambio": "Where people once only walked past, there is now life: tutorials, activities and gatherings. Connected classrooms, more daylight, better acoustics, and a renewed envelope and ventilation and air-conditioning systems organised by orientation. Safe, warm and human spaces"
+    },
+    "bloques": [
+     {
+      "titulo": "FLEXIBILITY TO TEACH IN NEW WAYS",
+      "texto": "The floor plan is reorganised so that the space supports the teaching, not the other way round: classrooms that open onto each other, group-work corners and routes that are also places to learn"
+     },
+     {
+      "titulo": "COMFORT YOU CAN FEEL",
+      "texto": "Timber, daylight and careful control of acoustics and temperature create a calm atmosphere for the daily life of pupils and teachers"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "ceipgilet",
+   "orden": 4,
+   "territorio": "EDUCATION",
+   "titulo": "CEIP Sierra Calderona",
+   "lugar": "Gilet (Valencia)",
+   "anyo": "2018–2024",
+   "estado": "Construido",
+   "tipo": "Obra nueva",
+   "superficie": "3.962 m²",
+   "cliente": "Generalitat Valenciana · Conselleria de Educación",
+   "lema": "UN COLEGIO ADAPTADO AL CLIMA",
+   "destacado": true,
+   "entradilla": "Nuevo colegio de infantil y primaria a los pies de la Sierra Calderona. Los edificios se organizan alrededor de patios arbolados y multifuncionales, y las aulas se abren al exterior para que el contacto con la naturaleza forme parte de la jornada escolar",
+   "caso": {
+    "paraQuien": "Alumnado de infantil y primaria de Gilet y sus familias, a los pies de la Sierra Calderona",
+    "reto": "El colegio funcionaba en un edificio antiguo, oscuro y urbano, de espaldas a la montaña que tenía al lado",
+    "queCambio": "Un colegio que acerca la sierra a los niños: patio coeducativo que recrea la naturaleza del entorno (a propuesta de Λ E C O se pasó de dos pistas a una), cubiertas usadas como espacio docente y toldos para dar clase al aire libre en el patio de primaria. Fue el primer centro de la Comunitat Valenciana con placas fotovoltaicas y climatización en las aulas. Enseñar la naturaleza en la naturaleza, no en la página de un libro"
+   },
+   "bloques": [
+    {
+     "titulo": "ESTRATEGIAS PASIVAS PRIMERO",
+     "texto": "Orientación cuidada, protección solar y ventilación natural cruzada, apoyadas por una ventilación mecánica alimentada con energía fotovoltaica para mantener el confort en cualquier estación"
+    },
+    {
+     "titulo": "EL PATIO COMO AULA",
+     "texto": "Sombra, vegetación y pavimentos pensados para el juego y la docencia al aire libre convierten el patio en el corazón de la vida del centro"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceipgilet/01.jpg",
+     "m": "/media/proyectos/ceipgilet/01-m.jpg",
+     "w": 3674,
+     "h": 1842,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceipgilet/02.jpg",
+     "m": "/media/proyectos/ceipgilet/02-m.jpg",
+     "w": 4000,
+     "h": 3000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceipgilet/03.jpg",
+     "m": "/media/proyectos/ceipgilet/03-m.jpg",
+     "w": 4000,
+     "h": 3000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceipgilet/04.jpg",
+     "m": "/media/proyectos/ceipgilet/04-m.jpg",
+     "w": 2000,
+     "h": 1500,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceipgilet/05.jpg",
+     "m": "/media/proyectos/ceipgilet/05-m.jpg",
+     "w": 3000,
+     "h": 4000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceipgilet/06.jpg",
+     "m": "/media/proyectos/ceipgilet/06-m.jpg",
+     "w": 4096,
+     "h": 2096,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceipgilet/01.jpg",
+     "m": "/media/proyectos/ceipgilet/01-m.jpg",
+     "w": 3674,
+     "h": 1842,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceipgilet/02.jpg",
+     "m": "/media/proyectos/ceipgilet/02-m.jpg",
+     "w": 4000,
+     "h": 3000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceipgilet/03.jpg",
+     "m": "/media/proyectos/ceipgilet/03-m.jpg",
+     "w": 4000,
+     "h": 3000,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/ceipgilet/video-1.mp4",
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceipgilet/04.jpg",
+     "m": "/media/proyectos/ceipgilet/04-m.jpg",
+     "w": 2000,
+     "h": 1500,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceipgilet/05.jpg",
+     "m": "/media/proyectos/ceipgilet/05-m.jpg",
+     "w": 3000,
+     "h": 4000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceipgilet/06.jpg",
+     "m": "/media/proyectos/ceipgilet/06-m.jpg",
+     "w": 4096,
+     "h": 2096,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/ceipgilet/video-2.mp4",
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [],
+   "en": {
+    "titulo": "Sierra Calderona Primary School",
+    "lugar": "Gilet (Valencia)",
+    "anyo": "",
+    "estado": "Built",
+    "tipo": "New build",
+    "superficie": "3,962 m²",
+    "cliente": "Generalitat Valenciana · Regional Ministry of Education",
+    "lema": "A SCHOOL ADAPTED TO THE CLIMATE",
+    "destacado": false,
+    "entradilla": "A new nursery and primary school at the foot of the Sierra Calderona. The buildings are arranged around tree-lined, multifunctional playgrounds, and the classrooms open to the outdoors so that contact with nature becomes part of the school day",
+    "caso": {
+     "paraQuien": "Nursery and primary pupils in Gilet and their families, at the foot of the Sierra Calderona",
+     "reto": "The school was housed in an old, dark, urban building that turned its back on the mountain right next to it",
+     "queCambio": "A school that brings the mountains closer to the children: a co-educational playground that recreates the surrounding landscape (at Λ E C O's suggestion, two sports courts became one), roofs used as teaching space and awnings for outdoor lessons in the primary playground. It was the first school in the Valencia region with solar panels and air conditioning in its classrooms. Teaching nature in nature, not on the page of a book"
+    },
+    "bloques": [
+     {
+      "titulo": "PASSIVE STRATEGIES FIRST",
+      "texto": "Careful orientation, solar protection and natural cross-ventilation, backed by mechanical ventilation powered by solar energy to keep the school comfortable in every season"
+     },
+     {
+      "titulo": "THE PLAYGROUND AS A CLASSROOM",
+      "texto": "Shade, planting and paving designed for play and outdoor teaching make the playground the heart of school life"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "spayto",
+   "orden": 5,
+   "territorio": "WORK",
+   "titulo": "Ayuntamiento de Santa Pola · rehabilitación Passivhaus",
+   "lugar": "Santa Pola (Alicante)",
+   "anyo": "2022–2026",
+   "estado": "En obra",
+   "tipo": "Rehabilitación energética Passivhaus EnerPHit",
+   "superficie": "2.734 m²",
+   "cliente": "Ayuntamiento de Santa Pola",
+   "lema": "UN AYUNTAMIENTO PASSIVHAUS FRENTE AL MAR",
+   "destacado": true,
+   "entradilla": "Rehabilitación energética del Ayuntamiento de Santa Pola con el estándar Passivhaus para edificios existentes, EnerPHit, del Passive House Institute. Una nueva envolvente continua, aislada y hermética, carpinterías de altas prestaciones, voladizos que protegen del sol, cubiertas verdes y ventilación con recuperación de calor apoyada en energía fotovoltaica",
+   "caso": {
+    "paraQuien": "Personal municipal y vecinos que acuden cada día al Ayuntamiento de Santa Pola",
+    "reto": "Un edificio de los años setenta en el que no se podía estar por el calor y que, teniendo el mar delante, no lo veía: fachadas sin aislamiento, ventanas pequeñas y persianas siempre bajadas",
+    "queCambio": "Un edificio Passivhaus con grandes ventanas protegidas por voladizos estructurales que abren vistas al mar sin dejar pasar el calor. Confort real en el puesto de trabajo y en la atención a la ciudadanía, con una demanda de energía mínima"
+   },
+   "bloques": [
+    {
+     "titulo": "PASSIVHAUS, PASO A PASO",
+     "texto": "Aislamiento continuo sin puentes térmicos, hermeticidad comprobada con ensayo de presión (Blower Door), carpinterías de altas prestaciones, protección solar fija y ventilación mecánica con recuperación de calor. Los cinco principios del estándar aplicados a un edificio público"
+    },
+    {
+     "titulo": "OBRA CON EL EDIFICIO VIVO",
+     "texto": "La rehabilitación se ha ejecutado por fases para que el Ayuntamiento siguiera atendiendo a los vecinos durante la obra"
+    },
+    {
+     "titulo": "ABIERTO A LA CIUDAD",
+     "texto": "Terrazas transitables y cubiertas verdes ofrecen nuevos espacios de encuentro conectados con el paseo marítimo"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/01.jpg",
+     "m": "/media/proyectos/spayto/01-m.jpg",
+     "w": 4000,
+     "h": 2252,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/02.jpg",
+     "m": "/media/proyectos/spayto/02-m.jpg",
+     "w": 3840,
+     "h": 2160,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/03.jpg",
+     "m": "/media/proyectos/spayto/03-m.jpg",
+     "w": 4000,
+     "h": 2252,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/04.jpg",
+     "m": "/media/proyectos/spayto/04-m.jpg",
+     "w": 2040,
+     "h": 1148,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/05.jpg",
+     "m": "/media/proyectos/spayto/05-m.jpg",
+     "w": 2252,
+     "h": 4000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/06.jpg",
+     "m": "/media/proyectos/spayto/06-m.jpg",
+     "w": 1715,
+     "h": 807,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/07.jpg",
+     "m": "/media/proyectos/spayto/07-m.jpg",
+     "w": 2252,
+     "h": 4000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/08.jpg",
+     "m": "/media/proyectos/spayto/08-m.jpg",
+     "w": 2000,
+     "h": 934,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/01.jpg",
+     "m": "/media/proyectos/spayto/01-m.jpg",
+     "w": 4000,
+     "h": 2252,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/02.jpg",
+     "m": "/media/proyectos/spayto/02-m.jpg",
+     "w": 3840,
+     "h": 2160,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/03.jpg",
+     "m": "/media/proyectos/spayto/03-m.jpg",
+     "w": 4000,
+     "h": 2252,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/04.jpg",
+     "m": "/media/proyectos/spayto/04-m.jpg",
+     "w": 2040,
+     "h": 1148,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/05.jpg",
+     "m": "/media/proyectos/spayto/05-m.jpg",
+     "w": 2252,
+     "h": 4000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/06.jpg",
+     "m": "/media/proyectos/spayto/06-m.jpg",
+     "w": 1715,
+     "h": 807,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/07.jpg",
+     "m": "/media/proyectos/spayto/07-m.jpg",
+     "w": 2252,
+     "h": 4000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/08.jpg",
+     "m": "/media/proyectos/spayto/08-m.jpg",
+     "w": 2000,
+     "h": 934,
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/antes-01.jpg",
+     "m": "/media/proyectos/spayto/antes-01-m.jpg",
+     "w": 4000,
+     "h": 3000,
+     "alt": "antes"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/spayto/antes-02.jpg",
+     "m": "/media/proyectos/spayto/antes-02-m.jpg",
+     "w": 3000,
+     "h": 4000,
+     "alt": "antes"
+    }
+   ],
+   "en": {
+    "titulo": "Santa Pola Town Hall · Passivhaus retrofit",
+    "lugar": "Santa Pola (Alicante)",
+    "anyo": "",
+    "estado": "Under construction",
+    "tipo": "Passivhaus EnerPHit energy retrofit",
+    "superficie": "2,734 m²",
+    "cliente": "Santa Pola City Council",
+    "lema": "A PASSIVHAUS TOWN HALL FACING THE SEA",
+    "destacado": false,
+    "entradilla": "An energy retrofit of Santa Pola Town Hall to EnerPHit, the Passivhaus standard for existing buildings set by the Passive House Institute. A new continuous, insulated and airtight envelope, high-performance windows, overhangs that keep out the sun, green roofs and heat-recovery ventilation backed by solar power",
+    "caso": {
+     "paraQuien": "Council staff and the residents who come to Santa Pola Town Hall every day",
+     "reto": "A 1970s building that was unbearably hot and that, despite facing the sea, could not see it: uninsulated façades, small windows and blinds always down",
+     "queCambio": "A Passivhaus building with large windows sheltered by structural overhangs that open up views of the sea without letting the heat in. Real comfort at every workstation and at the public service desk, with minimal energy demand"
+    },
+    "bloques": [
+     {
+      "titulo": "PASSIVHAUS, STEP BY STEP",
+      "texto": "Continuous insulation with no thermal bridges, airtightness verified by a pressure test (Blower Door), high-performance windows, fixed solar shading and mechanical ventilation with heat recovery. The five principles of the standard applied to a public building"
+     },
+     {
+      "titulo": "WORKS WITH THE BUILDING IN USE",
+      "texto": "The retrofit has been carried out in phases so that the Town Hall could keep serving residents throughout the works"
+     },
+     {
+      "titulo": "OPEN TO THE TOWN",
+      "texto": "Walkable terraces and green roofs offer new meeting places connected to the seafront promenade"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "rmalfafar",
+   "orden": 6,
+   "territorio": "CARE",
+   "titulo": "Residencia y centro de día para personas mayores",
+   "lugar": "Alfafar (Valencia)",
+   "anyo": "2024–",
+   "estado": "En desarrollo",
+   "tipo": "Obra nueva",
+   "superficie": "10.918 m²",
+   "cliente": "Ayuntamiento de Alfafar",
+   "lema": "CUIDAR TAMBIÉN DESDE LA ARQUITECTURA",
+   "destacado": true,
+   "entradilla": "Residencia y centro de día para personas mayores dependientes. El edificio se organiza alrededor de un jardín interior y, tras la DANA de 2024, el proyecto se revisó para incorporar medidas de resiliencia frente a inundaciones",
+   "caso": {
+    "paraQuien": "90 personas mayores dependientes en residencia y 50 en centro de día, sus familias y los profesionales que las cuidan",
+    "reto": "El proyecto estaba en obra cuando llegó la DANA del 29 de octubre de 2024: el sótano de la residencia quedó inundado. No se podía seguir construyendo como si no hubiera pasado",
+    "queCambio": "El proyecto se revisó con el Ayuntamiento: la planta baja se eleva 0,50 m con acceso por rampa, el aparcamiento pasa a superficie, los servicios esenciales y las habitaciones UCI suben a planta primera y se crea un recorrido de evacuación a zona segura. Nuevas terrazas de convivencia y un jardín como lugar de encuentro hacen del edificio un refugio climático"
+   },
+   "bloques": [
+    {
+     "titulo": "LA PERSONA MAYOR COMO MEDIDA",
+     "texto": "Recorridos cortos y legibles, luz natural, lugares para esperar y para estar acompañado: el proyecto parte de cómo se vive el día a día en una residencia"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/rmalfafar/01.jpg",
+     "m": "/media/proyectos/rmalfafar/01-m.jpg",
+     "w": 744,
+     "h": 379,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/rmalfafar/02.jpg",
+     "m": "/media/proyectos/rmalfafar/02-m.jpg",
+     "w": 744,
+     "h": 379,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/rmalfafar/03.jpg",
+     "m": "/media/proyectos/rmalfafar/03-m.jpg",
+     "w": 1097,
+     "h": 732,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/rmalfafar/01.jpg",
+     "m": "/media/proyectos/rmalfafar/01-m.jpg",
+     "w": 744,
+     "h": 379,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/rmalfafar/02.jpg",
+     "m": "/media/proyectos/rmalfafar/02-m.jpg",
+     "w": 744,
+     "h": 379,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/rmalfafar/03.jpg",
+     "m": "/media/proyectos/rmalfafar/03-m.jpg",
+     "w": 1097,
+     "h": 732,
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [],
+   "en": {
+    "titulo": "Residential and day care centre for older people",
+    "lugar": "Alfafar (Valencia)",
+    "anyo": "",
+    "estado": "In development",
+    "tipo": "New build",
+    "superficie": "10,918 m²",
+    "cliente": "Alfafar City Council",
+    "lema": "CARING THROUGH ARCHITECTURE TOO",
+    "destacado": false,
+    "entradilla": "A residential and day care centre for dependent older people. The building is organised around an inner garden and, after the October 2024 floods in Valencia, the project was revised to build in resilience against flooding",
+    "caso": {
+     "paraQuien": "90 dependent older people in residential care and 50 in day care, their families and the professionals who look after them",
+     "reto": "The project was under construction when the floods of 29 October 2024 struck: the basement of the care home was flooded. Building could not simply carry on as if nothing had happened",
+     "queCambio": "The project was revised with the City Council: the ground floor is raised by 0.50 m with ramped access, parking moves to ground level, essential services and intensive-care rooms move up to the first floor, and an evacuation route to a safe area is created. New shared terraces and a garden as a meeting place turn the building into a climate shelter"
+    },
+    "bloques": [
+     {
+      "titulo": "OLDER PEOPLE AS THE MEASURE",
+      "texto": "Short, legible routes, daylight, places to wait and places to be with others: the design starts from how daily life is lived in a care home"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "vilaragut4",
+   "orden": 7,
+   "territorio": "WORK",
+   "titulo": "Work-Store Vilaragut 4 · sede de Λ E C O",
+   "lugar": "Valencia",
+   "anyo": "2024–2025",
+   "estado": "Construido",
+   "tipo": "Reforma",
+   "superficie": "",
+   "cliente": "eDES · sede de Λ E C O",
+   "lema": "NUESTRA PROPIA CASA",
+   "destacado": true,
+   "entradilla": "Reforma de un local en el centro de Valencia como sede de Λ E C O y espacio Work-Store: oficina, sala de muestras de materiales y lugar de encuentro con clientes y colaboradores. Participó en Open House València 2026",
+   "caso": {
+    "paraQuien": "El equipo de Λ E C O, los clientes y colaboradores que nos visitan y los vecinos que pasan por la calle",
+    "reto": "Un bajo comercial vacío y en bruto, con muros y forjados degradados, que había que convertir en un lugar de trabajo luminoso y abierto a la calle",
+    "queCambio": "Un estudio que trabaja a la vista de la calle, con una sala de materiales y espacios para reunirse con clientes y colaboradores. En 2026 abrió sus puertas en Open House València"
+   },
+   "bloques": [
+    {
+     "titulo": "TRABAJAR A LA VISTA",
+     "texto": "Los puestos de trabajo se abren a la calle. Cualquiera que pase puede ver cómo se proyecta, y quien entra encuentra a la persona que lleva su proyecto"
+    },
+    {
+     "titulo": "MATERIALES QUE SE TOCAN",
+     "texto": "La sala de muestras permite elegir acabados con las manos y no solo en una pantalla, junto a las marcas con las que colaboramos"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/01.jpg",
+     "m": "/media/proyectos/vilaragut4/01-m.jpg",
+     "w": 4000,
+     "h": 2252,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/02.jpg",
+     "m": "/media/proyectos/vilaragut4/02-m.jpg",
+     "w": 4000,
+     "h": 2252,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/03.jpg",
+     "m": "/media/proyectos/vilaragut4/03-m.jpg",
+     "w": 2000,
+     "h": 1126,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/04.jpg",
+     "m": "/media/proyectos/vilaragut4/04-m.jpg",
+     "w": 551,
+     "h": 590,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/05.jpg",
+     "m": "/media/proyectos/vilaragut4/05-m.jpg",
+     "w": 2000,
+     "h": 1126,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/06.jpg",
+     "m": "/media/proyectos/vilaragut4/06-m.jpg",
+     "w": 1600,
+     "h": 900,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/07.jpg",
+     "m": "/media/proyectos/vilaragut4/07-m.jpg",
+     "w": 992,
+     "h": 910,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/08.jpg",
+     "m": "/media/proyectos/vilaragut4/08-m.jpg",
+     "w": 1126,
+     "h": 2000,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/01.jpg",
+     "m": "/media/proyectos/vilaragut4/01-m.jpg",
+     "w": 4000,
+     "h": 2252,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/02.jpg",
+     "m": "/media/proyectos/vilaragut4/02-m.jpg",
+     "w": 4000,
+     "h": 2252,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/03.jpg",
+     "m": "/media/proyectos/vilaragut4/03-m.jpg",
+     "w": 2000,
+     "h": 1126,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/04.jpg",
+     "m": "/media/proyectos/vilaragut4/04-m.jpg",
+     "w": 551,
+     "h": 590,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/05.jpg",
+     "m": "/media/proyectos/vilaragut4/05-m.jpg",
+     "w": 2000,
+     "h": 1126,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/06.jpg",
+     "m": "/media/proyectos/vilaragut4/06-m.jpg",
+     "w": 1600,
+     "h": 900,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/07.jpg",
+     "m": "/media/proyectos/vilaragut4/07-m.jpg",
+     "w": 992,
+     "h": 910,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/08.jpg",
+     "m": "/media/proyectos/vilaragut4/08-m.jpg",
+     "w": 1126,
+     "h": 2000,
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/antes-01.jpg",
+     "m": "/media/proyectos/vilaragut4/antes-01-m.jpg",
+     "w": 3264,
+     "h": 1836,
+     "alt": "antes"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/vilaragut4/antes-02.jpg",
+     "m": "/media/proyectos/vilaragut4/antes-02-m.jpg",
+     "w": 3000,
+     "h": 4000,
+     "alt": "antes"
+    }
+   ],
+   "en": {
+    "titulo": "Vilaragut 4 Work-Store · Λ E C O headquarters",
+    "lugar": "Valencia",
+    "anyo": "",
+    "estado": "Built",
+    "tipo": "Refurbishment",
+    "superficie": "",
+    "cliente": "eDES · Λ E C O headquarters",
+    "lema": "OUR OWN HOME",
+    "destacado": false,
+    "entradilla": "The refurbishment of a ground-floor unit in the centre of Valencia as the headquarters of Λ E C O and a Work-Store: an office, a materials showroom and a place to meet clients and partners. It took part in Open House València 2026",
+    "caso": {
+     "paraQuien": "The Λ E C O team, the clients and partners who visit us and the neighbours who walk down the street",
+     "reto": "An empty shell of a shop unit, with deteriorated walls and floors, that had to become a bright workplace open to the street",
+     "queCambio": "A studio that works in full view of the street, with a materials library and spaces to meet clients and partners. In 2026 it opened its doors during Open House València"
+    },
+    "bloques": [
+     {
+      "titulo": "WORKING IN FULL VIEW",
+      "texto": "The desks open onto the street. Anyone passing by can see how projects are designed, and anyone who comes in finds the person in charge of their project"
+     },
+     {
+      "titulo": "MATERIALS YOU CAN TOUCH",
+      "texto": "The showroom lets clients choose finishes with their hands, not just on a screen, alongside the brands we work with"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "aranco",
+   "orden": 8,
+   "territorio": "WORK",
+   "titulo": "Aranco · planta industrial y oficinas coolworking",
+   "lugar": "Massamagrell (Valencia)",
+   "anyo": "2018–2020",
+   "estado": "Construido",
+   "tipo": "Obra nueva",
+   "superficie": "11.725 m²",
+   "cliente": "Aranco Sistemas de Embalaje",
+   "lema": "UNA PLAZA EN MEDIO DE LA FÁBRICA",
+   "destacado": true,
+   "entradilla": "Planta industrial y oficinas para Aranco. Dos edificios de oficinas se unen por una plaza arbolada con pérgolas: trabajo de concentración, atención y descanso tienen su propio lugar, siempre con luz natural",
+   "caso": {
+    "paraQuien": "El equipo de Aranco: oficinas, taller, producción y atención a clientes",
+    "reto": "El encargo pedía espacios de trabajo agradables que fomentaran la interacción y la comunicación entre todas las áreas de la empresa",
+    "queCambio": "Espacios de trabajo organizados de forma muy funcional y conectados entre sí. Una plaza con jardín mediterráneo separa el trabajo del descanso, y ambos de la zona productiva. Todo el conjunto funciona como un gran espacio coolworking"
+   },
+   "bloques": [
+    {
+     "titulo": "TRABAJO EN ABIERTO",
+     "texto": "Un equilibrio entre espacios comunes y espacios privados: se trabaja en abierto, con la comodidad necesaria para concentrarse cuando hace falta"
+    },
+    {
+     "titulo": "LA FORMA DEL PROCESO",
+     "texto": "Las geometrías curvas del edificio de oficinas evocan el bobinado del film que fabrica la empresa y ordenan los departamentos según su actividad"
+    },
+    {
+     "titulo": "ESPACIOS PARA PARAR",
+     "texto": "Comedor, sala polivalente y terrazas completan el programa: lugares de convivencia pensados para quienes pasan aquí la jornada"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/01.jpg",
+     "m": "/media/proyectos/aranco/01-m.jpg",
+     "w": 2000,
+     "h": 1271,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/02.jpg",
+     "m": "/media/proyectos/aranco/02-m.jpg",
+     "w": 2000,
+     "h": 1158,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/03.jpg",
+     "m": "/media/proyectos/aranco/03-m.jpg",
+     "w": 1985,
+     "h": 1488,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/04.jpg",
+     "m": "/media/proyectos/aranco/04-m.jpg",
+     "w": 2000,
+     "h": 1336,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/05.jpg",
+     "m": "/media/proyectos/aranco/05-m.jpg",
+     "w": 1857,
+     "h": 852,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/06.jpg",
+     "m": "/media/proyectos/aranco/06-m.jpg",
+     "w": 5694,
+     "h": 3078,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/07.jpg",
+     "m": "/media/proyectos/aranco/07-m.jpg",
+     "w": 5643,
+     "h": 3036,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/08.jpg",
+     "m": "/media/proyectos/aranco/08-m.jpg",
+     "w": 5644,
+     "h": 3286,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/09.jpg",
+     "m": "/media/proyectos/aranco/09-m.jpg",
+     "w": 3886,
+     "h": 5524,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/10.jpg",
+     "m": "/media/proyectos/aranco/10-m.jpg",
+     "w": 3370,
+     "h": 4503,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/11.jpg",
+     "m": "/media/proyectos/aranco/11-m.jpg",
+     "w": 1080,
+     "h": 1350,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/12.jpg",
+     "m": "/media/proyectos/aranco/12-m.jpg",
+     "w": 1080,
+     "h": 1350,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/13.jpg",
+     "m": "/media/proyectos/aranco/13-m.jpg",
+     "w": 1024,
+     "h": 682,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/01.jpg",
+     "m": "/media/proyectos/aranco/01-m.jpg",
+     "w": 2000,
+     "h": 1271,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/02.jpg",
+     "m": "/media/proyectos/aranco/02-m.jpg",
+     "w": 2000,
+     "h": 1158,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/03.jpg",
+     "m": "/media/proyectos/aranco/03-m.jpg",
+     "w": 1985,
+     "h": 1488,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/04.jpg",
+     "m": "/media/proyectos/aranco/04-m.jpg",
+     "w": 2000,
+     "h": 1336,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/05.jpg",
+     "m": "/media/proyectos/aranco/05-m.jpg",
+     "w": 1857,
+     "h": 852,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/06.jpg",
+     "m": "/media/proyectos/aranco/06-m.jpg",
+     "w": 5694,
+     "h": 3078,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/aranco/video-1.mp4",
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/07.jpg",
+     "m": "/media/proyectos/aranco/07-m.jpg",
+     "w": 5643,
+     "h": 3036,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/08.jpg",
+     "m": "/media/proyectos/aranco/08-m.jpg",
+     "w": 5644,
+     "h": 3286,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/aranco/video-2.mp4",
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/09.jpg",
+     "m": "/media/proyectos/aranco/09-m.jpg",
+     "w": 3886,
+     "h": 5524,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/10.jpg",
+     "m": "/media/proyectos/aranco/10-m.jpg",
+     "w": 3370,
+     "h": 4503,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/11.jpg",
+     "m": "/media/proyectos/aranco/11-m.jpg",
+     "w": 1080,
+     "h": 1350,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/12.jpg",
+     "m": "/media/proyectos/aranco/12-m.jpg",
+     "w": 1080,
+     "h": 1350,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/aranco/video-3.mp4",
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/13.jpg",
+     "m": "/media/proyectos/aranco/13-m.jpg",
+     "w": 1024,
+     "h": 682,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/aranco/video-4.mp4",
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/aranco/video-5.mp4",
+     "alt": ""
+    }
+   ],
+   "croquis": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/aranco/croquis-01.jpg",
+     "m": "/media/proyectos/aranco/croquis-01-m.jpg",
+     "w": 1379,
+     "h": 915,
+     "alt": "croquis"
+    }
+   ],
+   "antes": [],
+   "en": {
+    "titulo": "Aranco · factory and coolworking offices",
+    "lugar": "Massamagrell (Valencia)",
+    "anyo": "",
+    "estado": "Built",
+    "tipo": "New build",
+    "superficie": "11,725 m²",
+    "cliente": "Aranco Sistemas de Embalaje",
+    "lema": "A SQUARE IN THE MIDDLE OF THE FACTORY",
+    "destacado": false,
+    "entradilla": "A factory and offices for Aranco. Two office buildings are joined by a tree-lined square with pergolas: focused work, client service and rest each have their own place, always with daylight",
+    "caso": {
+     "paraQuien": "The Aranco team: offices, workshop, production and customer service",
+     "reto": "The brief asked for pleasant workplaces that would encourage interaction and communication between every department of the company",
+     "queCambio": "Workspaces organised in a highly functional way and connected to one another. A square with a Mediterranean garden separates work from rest, and both from the production area. The whole complex works as one large coolworking space"
+    },
+    "bloques": [
+     {
+      "titulo": "WORKING IN THE OPEN",
+      "texto": "A balance between shared and private spaces: people work in the open, with the comfort they need to concentrate when it matters"
+     },
+     {
+      "titulo": "THE SHAPE OF THE PROCESS",
+      "texto": "The curved geometry of the office building recalls the reels of film the company produces and arranges the departments according to their activity"
+     },
+     {
+      "titulo": "PLACES TO PAUSE",
+      "texto": "A canteen, a multipurpose room and terraces complete the programme: places to be together for those who spend their working day here"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "sepides",
+   "orden": 9,
+   "territorio": "WORK",
+   "titulo": "Edificio Campos Velázquez",
+   "lugar": "Madrid",
+   "anyo": "2016–2017",
+   "estado": "Construido",
+   "tipo": "Rehabilitación integral del edificio (obra en bruto)",
+   "superficie": "8.639 m²",
+   "cliente": "SEPIDES",
+   "lema": "UN EDIFICIO PREPARADO PARA CUALQUIER USO",
+   "destacado": false,
+   "entradilla": "Rehabilitación integral del edificio de la calle Velázquez, antigua sede de Iberia dentro del complejo Campos Velázquez. Λ E C O proyectó y dirigió la reforma en bruto: refuerzo estructural, nueva envolvente y plantas diáfanas preparadas para usos futuros. Posteriormente, el edificio fue habilitado como sede del Instituto Tecnológico de IE University",
+   "caso": {},
+   "bloques": [
+    {
+     "titulo": "POLIVALENCIA COMO OBJETIVO",
+     "texto": "Plantas libres, alturas generosas e instalaciones coordinadas en BIM permiten alojar oficinas, docencia o espacios de innovación sin rehacer el edificio"
+    },
+    {
+     "titulo": "UNA FACHADA NUEVA",
+     "texto": "El muro cortina actualiza la imagen del inmueble y mantiene la modulación y la coherencia material con el resto del complejo"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sepides/01.jpg",
+     "m": "/media/proyectos/sepides/01-m.jpg",
+     "w": 2000,
+     "h": 1125,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sepides/02.jpg",
+     "m": "/media/proyectos/sepides/02-m.jpg",
+     "w": 2000,
+     "h": 1125,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sepides/03.jpg",
+     "m": "/media/proyectos/sepides/03-m.jpg",
+     "w": 2000,
+     "h": 1125,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sepides/04.jpg",
+     "m": "/media/proyectos/sepides/04-m.jpg",
+     "w": 505,
+     "h": 803,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sepides/01.jpg",
+     "m": "/media/proyectos/sepides/01-m.jpg",
+     "w": 2000,
+     "h": 1125,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sepides/02.jpg",
+     "m": "/media/proyectos/sepides/02-m.jpg",
+     "w": 2000,
+     "h": 1125,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sepides/03.jpg",
+     "m": "/media/proyectos/sepides/03-m.jpg",
+     "w": 2000,
+     "h": 1125,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/sepides/video-1.mp4",
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sepides/04.jpg",
+     "m": "/media/proyectos/sepides/04-m.jpg",
+     "w": 505,
+     "h": 803,
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [],
+   "en": {
+    "titulo": "Campos Velázquez Building",
+    "lugar": "Madrid",
+    "anyo": "",
+    "estado": "Built",
+    "tipo": "Comprehensive shell-and-core rehabilitation",
+    "superficie": "8,639 m²",
+    "cliente": "SEPIDES",
+    "lema": "A BUILDING READY FOR ANY USE",
+    "destacado": false,
+    "entradilla": "The comprehensive rehabilitation of the building on Calle Velázquez, the former Iberia headquarters within the Campos Velázquez complex. Λ E C O designed and managed the shell-and-core works: structural reinforcement, a new envelope and open-plan floors ready for future uses. The building was later fitted out as the home of IE University's Institute of Technology",
+    "caso": {},
+    "bloques": [
+     {
+      "titulo": "FLEXIBILITY AS THE GOAL",
+      "texto": "Open floors, generous ceiling heights and building services coordinated in BIM allow offices, teaching or innovation spaces without rebuilding"
+     },
+     {
+      "titulo": "A NEW FAÇADE",
+      "texto": "The curtain wall updates the image of the building while keeping the modular rhythm and material consistency of the rest of the complex"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "avt",
+   "orden": 10,
+   "territorio": "WORK",
+   "titulo": "Sede de Turisme Comunitat Valenciana",
+   "lugar": "Valencia",
+   "anyo": "2016–",
+   "estado": "En desarrollo",
+   "tipo": "Obra nueva",
+   "superficie": "2.762 m²",
+   "cliente": "Agència Valenciana del Turisme",
+   "lema": "UNA NUEVA PIEZA JUNTO AL CDT",
+   "destacado": false,
+   "entradilla": "Edificio administrativo para Turisme Comunitat Valenciana adosado al Centro de Turismo de Valencia, con el que comparte estructura en el aparcamiento existente. Su frente sur, tamizado, se inclina para no restar luz al edificio vecino",
+   "caso": {},
+   "bloques": [
+    {
+     "titulo": "TRABAJO COLABORATIVO",
+     "texto": "Plantas abiertas, salas de reunión y espacios compartidos pensados para un uso administrativo colaborativo y tecnológico"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/01.jpg",
+     "m": "/media/proyectos/avt/01-m.jpg",
+     "w": 1112,
+     "h": 515,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/02.jpg",
+     "m": "/media/proyectos/avt/02-m.jpg",
+     "w": 304,
+     "h": 540,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/03.jpg",
+     "m": "/media/proyectos/avt/03-m.jpg",
+     "w": 568,
+     "h": 618,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/04.jpg",
+     "m": "/media/proyectos/avt/04-m.jpg",
+     "w": 825,
+     "h": 495,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/05.jpg",
+     "m": "/media/proyectos/avt/05-m.jpg",
+     "w": 480,
+     "h": 446,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/06.jpg",
+     "m": "/media/proyectos/avt/06-m.jpg",
+     "w": 304,
+     "h": 540,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/07.jpg",
+     "m": "/media/proyectos/avt/07-m.jpg",
+     "w": 687,
+     "h": 387,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/01.jpg",
+     "m": "/media/proyectos/avt/01-m.jpg",
+     "w": 1112,
+     "h": 515,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/02.jpg",
+     "m": "/media/proyectos/avt/02-m.jpg",
+     "w": 304,
+     "h": 540,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/03.jpg",
+     "m": "/media/proyectos/avt/03-m.jpg",
+     "w": 568,
+     "h": 618,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/04.jpg",
+     "m": "/media/proyectos/avt/04-m.jpg",
+     "w": 825,
+     "h": 495,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/05.jpg",
+     "m": "/media/proyectos/avt/05-m.jpg",
+     "w": 480,
+     "h": 446,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/06.jpg",
+     "m": "/media/proyectos/avt/06-m.jpg",
+     "w": 304,
+     "h": 540,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/avt/07.jpg",
+     "m": "/media/proyectos/avt/07-m.jpg",
+     "w": 687,
+     "h": 387,
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [],
+   "en": {
+    "titulo": "Turisme Comunitat Valenciana headquarters",
+    "lugar": "Valencia",
+    "anyo": "",
+    "estado": "In development",
+    "tipo": "New build",
+    "superficie": "2,762 m²",
+    "cliente": "Agència Valenciana del Turisme",
+    "lema": "A NEW PIECE NEXT TO THE TOURISM CENTRE",
+    "destacado": false,
+    "entradilla": "An office building for Turisme Comunitat Valenciana attached to the Valencia Tourism Centre, with which it shares the structure of the existing car park. Its screened south front leans back so as not to take light from the neighbouring building",
+    "caso": {},
+    "bloques": [
+     {
+      "titulo": "COLLABORATIVE WORK",
+      "texto": "Open floors, meeting rooms and shared spaces designed for collaborative, technology-driven administrative work"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "ccpaiporta",
+   "orden": 11,
+   "territorio": "CIVIC",
+   "titulo": "Centro Cultural, biblioteca y escuela de adultos",
+   "lugar": "Paiporta (Valencia)",
+   "anyo": "2011–2015",
+   "estado": "Construido",
+   "tipo": "Obra nueva",
+   "superficie": "2.387 m²",
+   "cliente": "Ayuntamiento de Paiporta",
+   "lema": "UNA BIBLIOTECA PARA TODAS LAS EDADES",
+   "destacado": true,
+   "entradilla": "Centro cultural, biblioteca y escuela de adultos en un solar urbano de Paiporta. Un edificio transparente que invita a entrar y que reúne en el mismo lugar a estudiantes, familias y personas mayores que siguen aprendiendo",
+   "caso": {
+    "paraQuien": "Estudiantes, familias y personas mayores de la escuela de adultos de Paiporta",
+    "reto": "El pueblo necesitaba un lugar amplio y confortable en el centro donde pasar el día, estudiar y aprender a cualquier edad",
+    "queCambio": "Un edificio pensado para recorrerlo, con mucha luz y un vacío central que se atraviesa. Se puede conversar sin molestar a quien estudia, y la escuela de adultos tiene su propio espacio dentro del conjunto"
+   },
+   "bloques": [
+    {
+     "titulo": "UN ATRIO DE LUZ",
+     "texto": "Las plantas se organizan alrededor de un atrio central. La escalera, protagonista, conecta los niveles y convierte el recorrido en lugar de relación"
+    },
+    {
+     "titulo": "APRENDER A CUALQUIER EDAD",
+     "texto": "La escuela de adultos integrada en el conjunto ofrece formación y talleres a los mayores del municipio"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/01.jpg",
+     "m": "/media/proyectos/ccpaiporta/01-m.jpg",
+     "w": 5618,
+     "h": 3744,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/02.jpg",
+     "m": "/media/proyectos/ccpaiporta/02-m.jpg",
+     "w": 1628,
+     "h": 2000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/03.jpg",
+     "m": "/media/proyectos/ccpaiporta/03-m.jpg",
+     "w": 1121,
+     "h": 2000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/04.jpg",
+     "m": "/media/proyectos/ccpaiporta/04-m.jpg",
+     "w": 799,
+     "h": 600,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/05.jpg",
+     "m": "/media/proyectos/ccpaiporta/05-m.jpg",
+     "w": 800,
+     "h": 599,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/06.jpg",
+     "m": "/media/proyectos/ccpaiporta/06-m.jpg",
+     "w": 801,
+     "h": 599,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/07.jpg",
+     "m": "/media/proyectos/ccpaiporta/07-m.jpg",
+     "w": 2048,
+     "h": 1152,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/08.jpg",
+     "m": "/media/proyectos/ccpaiporta/08-m.jpg",
+     "w": 3356,
+     "h": 4897,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/09.jpg",
+     "m": "/media/proyectos/ccpaiporta/09-m.jpg",
+     "w": 1152,
+     "h": 2048,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/10.jpg",
+     "m": "/media/proyectos/ccpaiporta/10-m.jpg",
+     "w": 800,
+     "h": 600,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/11.jpg",
+     "m": "/media/proyectos/ccpaiporta/11-m.jpg",
+     "w": 800,
+     "h": 599,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/01.jpg",
+     "m": "/media/proyectos/ccpaiporta/01-m.jpg",
+     "w": 5618,
+     "h": 3744,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/02.jpg",
+     "m": "/media/proyectos/ccpaiporta/02-m.jpg",
+     "w": 1628,
+     "h": 2000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/03.jpg",
+     "m": "/media/proyectos/ccpaiporta/03-m.jpg",
+     "w": 1121,
+     "h": 2000,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/04.jpg",
+     "m": "/media/proyectos/ccpaiporta/04-m.jpg",
+     "w": 799,
+     "h": 600,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/05.jpg",
+     "m": "/media/proyectos/ccpaiporta/05-m.jpg",
+     "w": 800,
+     "h": 599,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/06.jpg",
+     "m": "/media/proyectos/ccpaiporta/06-m.jpg",
+     "w": 801,
+     "h": 599,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/07.jpg",
+     "m": "/media/proyectos/ccpaiporta/07-m.jpg",
+     "w": 2048,
+     "h": 1152,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/08.jpg",
+     "m": "/media/proyectos/ccpaiporta/08-m.jpg",
+     "w": 3356,
+     "h": 4897,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/09.jpg",
+     "m": "/media/proyectos/ccpaiporta/09-m.jpg",
+     "w": 1152,
+     "h": 2048,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/10.jpg",
+     "m": "/media/proyectos/ccpaiporta/10-m.jpg",
+     "w": 800,
+     "h": 600,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ccpaiporta/11.jpg",
+     "m": "/media/proyectos/ccpaiporta/11-m.jpg",
+     "w": 800,
+     "h": 599,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/ccpaiporta/video-1.mp4",
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [],
+   "en": {
+    "titulo": "Cultural centre, library and adult school",
+    "lugar": "Paiporta (Valencia)",
+    "anyo": "",
+    "estado": "Built",
+    "tipo": "New build",
+    "superficie": "2,387 m²",
+    "cliente": "Paiporta City Council",
+    "lema": "A LIBRARY FOR ALL AGES",
+    "destacado": false,
+    "entradilla": "A cultural centre, library and adult school on an urban plot in Paiporta. A transparent building that invites people in and brings together students, families and older people who keep on learning",
+    "caso": {
+     "paraQuien": "Students, families and older people at the Paiporta adult school",
+     "reto": "The town needed a spacious, comfortable place in the centre where people could spend the day, study and learn at any age",
+     "queCambio": "A building designed to be walked through, full of light, with a central void at its heart. People can talk without disturbing those who study, and the adult school has its own space within the complex"
+    },
+    "bloques": [
+     {
+      "titulo": "AN ATRIUM OF LIGHT",
+      "texto": "The floors are arranged around a central atrium. The staircase takes centre stage, connecting the levels and turning the route through the building into a place to meet"
+     },
+     {
+      "titulo": "LEARNING AT ANY AGE",
+      "texto": "The adult school within the complex offers courses and workshops for the town's older residents"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "sevasa",
+   "orden": 12,
+   "territorio": "WORK",
+   "titulo": "Edificio de servicios SEVASA",
+   "lugar": "Puerto de Valencia",
+   "anyo": "2010–2013",
+   "estado": "Construido",
+   "tipo": "Obra nueva",
+   "superficie": "",
+   "cliente": "SEVASA · Sociedad de Estiba del Puerto de Valencia",
+   "lema": "UNA PLAZA PARA LOS ESTIBADORES",
+   "destacado": false,
+   "entradilla": "Edificio de servicios para los estibadores del Puerto de Valencia: contratación y comedor en planta baja, vestuarios en planta primera. Ambos volúmenes se unen bajo un gran porche de cuadrícula de hormigón que funciona como plaza de reunión y asamblea",
+   "caso": {},
+   "bloques": [
+    {
+     "titulo": "MATERIALES SIN DISFRAZ",
+     "texto": "Hormigón visto, acero galvanizado y vidrio: una construcción robusta, fácil de mantener y fiel al carácter del puerto"
+    },
+    {
+     "titulo": "LUZ A TRAVÉS DE LA ESTRUCTURA",
+     "texto": "La retícula de vigas, abierta al cielo, filtra el sol y dibuja sombras cambiantes sobre el espacio común"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sevasa/01.jpg",
+     "m": "/media/proyectos/sevasa/01-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sevasa/02.jpg",
+     "m": "/media/proyectos/sevasa/02-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sevasa/03.jpg",
+     "m": "/media/proyectos/sevasa/03-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sevasa/04.jpg",
+     "m": "/media/proyectos/sevasa/04-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sevasa/05.jpg",
+     "m": "/media/proyectos/sevasa/05-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sevasa/06.jpg",
+     "m": "/media/proyectos/sevasa/06-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sevasa/01.jpg",
+     "m": "/media/proyectos/sevasa/01-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sevasa/02.jpg",
+     "m": "/media/proyectos/sevasa/02-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sevasa/03.jpg",
+     "m": "/media/proyectos/sevasa/03-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sevasa/04.jpg",
+     "m": "/media/proyectos/sevasa/04-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sevasa/05.jpg",
+     "m": "/media/proyectos/sevasa/05-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/sevasa/06.jpg",
+     "m": "/media/proyectos/sevasa/06-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [],
+   "en": {
+    "titulo": "SEVASA services building",
+    "lugar": "Port of Valencia",
+    "anyo": "",
+    "estado": "Built",
+    "tipo": "New build",
+    "superficie": "",
+    "cliente": "SEVASA · Port of Valencia Stevedoring Company",
+    "lema": "A SQUARE FOR THE DOCKERS",
+    "destacado": false,
+    "entradilla": "A services building for the dockers of the Port of Valencia: hiring office and canteen on the ground floor, changing rooms on the first floor. The two volumes are joined beneath a large concrete-grid porch that works as a square for meetings and assemblies",
+    "caso": {},
+    "bloques": [
+     {
+      "titulo": "HONEST MATERIALS",
+      "texto": "Exposed concrete, galvanised steel and glass: a robust building, easy to maintain and true to the character of the port"
+     },
+     {
+      "titulo": "LIGHT THROUGH THE STRUCTURE",
+      "texto": "The grid of beams, open to the sky, filters the sun and casts shifting shadows over the shared space"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "tbs",
+   "orden": 13,
+   "territorio": "WORK",
+   "titulo": "Terminal de contenedores TBS+SDS",
+   "lugar": "Puerto de Valencia",
+   "anyo": "2015–2017",
+   "estado": "Construido",
+   "tipo": "Obra nueva",
+   "superficie": "50.268 m²",
+   "cliente": "UTE TBS + SDS",
+   "lema": "INFRAESTRUCTURA PORTUARIA",
+   "destacado": false,
+   "entradilla": "Terminal de contenedores vacíos en el Puerto de Valencia: campa de almacenaje, nave y espacios de servicio para la operativa logística diaria",
+   "caso": {},
+   "bloques": [],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/tbs/01.jpg",
+     "m": "/media/proyectos/tbs/01-m.jpg",
+     "w": 1632,
+     "h": 888,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/tbs/02.jpg",
+     "m": "/media/proyectos/tbs/02-m.jpg",
+     "w": 1630,
+     "h": 895,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/tbs/03.jpg",
+     "m": "/media/proyectos/tbs/03-m.jpg",
+     "w": 532,
+     "h": 862,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/tbs/04.jpg",
+     "m": "/media/proyectos/tbs/04-m.jpg",
+     "w": 1671,
+     "h": 917,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/tbs/01.jpg",
+     "m": "/media/proyectos/tbs/01-m.jpg",
+     "w": 1632,
+     "h": 888,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/tbs/02.jpg",
+     "m": "/media/proyectos/tbs/02-m.jpg",
+     "w": 1630,
+     "h": 895,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/tbs/03.jpg",
+     "m": "/media/proyectos/tbs/03-m.jpg",
+     "w": 532,
+     "h": 862,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/tbs/04.jpg",
+     "m": "/media/proyectos/tbs/04-m.jpg",
+     "w": 1671,
+     "h": 917,
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [],
+   "en": {
+    "titulo": "TBS+SDS container terminal",
+    "lugar": "Port of Valencia",
+    "anyo": "",
+    "estado": "Built",
+    "tipo": "New build",
+    "superficie": "50,268 m²",
+    "cliente": "UTE TBS + SDS",
+    "lema": "PORT INFRASTRUCTURE",
+    "destacado": false,
+    "entradilla": "An empty-container terminal at the Port of Valencia: a storage yard, a warehouse and service spaces for daily logistics operations",
+    "caso": {},
+    "bloques": []
+   }
+  },
+  {
+   "slug": "danza",
+   "orden": 15,
+   "territorio": "EDUCATION",
+   "titulo": "Conservatorio Elemental y Profesional de Danza de València",
+   "lugar": "València · barrio de Patraix",
+   "anyo": "2026",
+   "estado": "Concurso",
+   "tipo": "Obra nueva",
+   "superficie": "6.240 m² útiles",
+   "cliente": "Generalitat Valenciana · con Estudio Norniella",
+   "lema": "UN CONSERVATORIO QUE SE ABRE AL BARRIO",
+   "destacado": true,
+   "entradilla": "Propuesta, junto a Estudio Norniella, para el concurso de proyecto y dirección de obra del nuevo Conservatorio Elemental y Profesional de Danza de València. Un conservatorio urbano, docente y cultural que convierte la parcela en una nueva centralidad pública para el barrio: aulario, cafetería-biblioteca, auditorio y una reserva de ampliación ordenados en piezas claras",
+   "caso": {
+    "paraQuien": "Alumnado de danza, desde las primeras enseñanzas hasta el nivel profesional, su profesorado, las familias que esperan y los vecinos que acuden a las actividades del auditorio",
+    "reto": "Un programa exigente —más de veinte aulas de danza de más de 100 m², auditorio y servicios— en una parcela urbana, sin que el edificio se convirtiera en un simple pasillo con aulas a ambos lados",
+    "queCambio": "El Paseo Tempo, una calle interior arbolada que recibe la llegada diaria del alumnado y la espera de las familias, y la Plaza Tempo, un escenario exterior con graderío. Las aulas miran al norte para tener una luz homogénea y sin deslumbramientos, y las más sonoras se sitúan en planta baja"
+   },
+   "bloques": [
+    {
+     "titulo": "COMO LA OBERTURA DE UN BALLET",
+     "texto": "A lo largo del paseo, el alumnado baja el ritmo del día antes de entrar en clase: un recorrido pensado para mejorar la concentración y la actitud antes de la práctica"
+    },
+    {
+     "titulo": "INDUSTRIALIZADO Y PRECISO",
+     "texto": "Estructura híbrida de pilares prefabricados y vigas de madera laminada, uniones secas y desmontables, fachada modular y suelos técnicos escénicos con aislamiento acústico frente al ruido de impacto"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/danza/01.jpg",
+     "m": "/media/proyectos/danza/01-m.jpg",
+     "w": 2730,
+     "h": 1536,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/danza/02.jpg",
+     "m": "/media/proyectos/danza/02-m.jpg",
+     "w": 1672,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/danza/03.jpg",
+     "m": "/media/proyectos/danza/03-m.jpg",
+     "w": 1448,
+     "h": 1086,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/danza/04.jpg",
+     "m": "/media/proyectos/danza/04-m.jpg",
+     "w": 1448,
+     "h": 1086,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/danza/01.jpg",
+     "m": "/media/proyectos/danza/01-m.jpg",
+     "w": 2730,
+     "h": 1536,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/danza/02.jpg",
+     "m": "/media/proyectos/danza/02-m.jpg",
+     "w": 1672,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/danza/03.jpg",
+     "m": "/media/proyectos/danza/03-m.jpg",
+     "w": 1448,
+     "h": 1086,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/danza/04.jpg",
+     "m": "/media/proyectos/danza/04-m.jpg",
+     "w": 1448,
+     "h": 1086,
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [],
+   "en": {
+    "titulo": "Valencia Elementary and Professional Dance Conservatory",
+    "lugar": "Valencia · Patraix district",
+    "anyo": "",
+    "estado": "Competition",
+    "tipo": "New build",
+    "superficie": "6,240 m² net",
+    "cliente": "Generalitat Valenciana · with Estudio Norniella",
+    "lema": "A CONSERVATORY THAT OPENS UP TO ITS NEIGHBOURHOOD",
+    "destacado": false,
+    "entradilla": "A proposal, with Estudio Norniella, for the competition to design and supervise the construction of the new Valencia Elementary and Professional Dance Conservatory. An urban, educational and cultural conservatory that turns the plot into a new public focal point for the neighbourhood: classrooms, a café-library, an auditorium and space reserved for future growth, arranged as clear, distinct pieces",
+    "caso": {
+     "paraQuien": "Dance students from their first lessons to professional level, their teachers, the families who wait for them and the neighbours who come to events in the auditorium",
+     "reto": "A demanding brief —more than twenty dance studios of over 100 m², an auditorium and services— on an urban plot, without the building becoming a mere corridor lined with classrooms",
+     "queCambio": "The Paseo Tempo, a tree-lined inner street that welcomes students every day and gives families somewhere to wait, and the Plaza Tempo, an outdoor stage with tiered seating. The studios face north for even, glare-free daylight, and the noisiest ones are on the ground floor"
+    },
+    "bloques": [
+     {
+      "titulo": "LIKE THE OVERTURE TO A BALLET",
+      "texto": "Along the promenade, students slow down from the pace of the day before going into class: a route designed to improve focus and attitude before practice"
+     },
+     {
+      "titulo": "INDUSTRIALISED AND PRECISE",
+      "texto": "A hybrid structure of precast columns and glulam timber beams, dry and demountable joints, a modular façade and technical stage floors with acoustic insulation against impact noise"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "pisbeni",
+   "orden": 16,
+   "territorio": "CIVIC",
+   "titulo": "Piscina municipal climatizada · edificio cero emisiones",
+   "lugar": "El Poble Nou de Benitatxell (Alicante)",
+   "anyo": "2026",
+   "estado": "En desarrollo",
+   "tipo": "Renovación profunda · edificio de cero emisiones",
+   "superficie": "780 m²",
+   "cliente": "Ayuntamiento de El Poble Nou de Benitatxell",
+   "lema": "UNA CUBIERTA QUE CONTINÚA EL PAISAJE",
+   "destacado": true,
+   "entradilla": "Renovación en profundidad de la piscina municipal climatizada para convertirla en un edificio de cero emisiones. Se conserva el vaso y se sustituye toda la envolvente: una cubierta ajardinada en bancales curvos, que recuerdan las terrazas de cultivo de la Marina Alta, se prolonga en porches y se convierte en graderío para el campo de fútbol vecino",
+   "caso": {
+    "paraQuien": "Vecinos de todas las edades que nadan, aprenden o se recuperan en la piscina municipal, y quienes siguen los partidos en el campo contiguo",
+    "reto": "Una nave con cubierta de policarbonato sin aislar, ventanales sin rotura de puente térmico y calefacción por gas: calificación E en emisiones y un 96 % de su energía procedente de combustibles fósiles",
+    "queCambio": "Una envolvente de muy altas prestaciones con criterios Passivhaus, geotermia para el vaso y el recinto, aerotermia para los vestuarios, ventilación con recuperación de calor y energía solar. El proyecto reduce el consumo de energía primaria en más de un 80 % y elimina los combustibles fósiles"
+   },
+   "bloques": [
+    {
+     "titulo": "LOS BANCALES COMO GRADA",
+     "texto": "La cubierta no solo protege: coloniza el entorno, ordena el acceso y ofrece sombra y asiento al campo de fútbol. El mismo gesto mejora el edificio y el espacio público que lo rodea"
+    },
+    {
+     "titulo": "MEDIDO ANTES DE DIBUJAR",
+     "texto": "Vuelo con dron, nube de puntos y modelo BIM del estado actual como base para el cálculo energético y las decisiones del proyecto"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/01.jpg",
+     "m": "/media/proyectos/pisbeni/01-m.jpg",
+     "w": 1857,
+     "h": 847,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/02.jpg",
+     "m": "/media/proyectos/pisbeni/02-m.jpg",
+     "w": 1786,
+     "h": 881,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/03.jpg",
+     "m": "/media/proyectos/pisbeni/03-m.jpg",
+     "w": 2087,
+     "h": 753,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/04.jpg",
+     "m": "/media/proyectos/pisbeni/04-m.jpg",
+     "w": 1915,
+     "h": 821,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/05.jpg",
+     "m": "/media/proyectos/pisbeni/05-m.jpg",
+     "w": 1884,
+     "h": 835,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/06.jpg",
+     "m": "/media/proyectos/pisbeni/06-m.jpg",
+     "w": 1867,
+     "h": 842,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/01.jpg",
+     "m": "/media/proyectos/pisbeni/01-m.jpg",
+     "w": 1857,
+     "h": 847,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/02.jpg",
+     "m": "/media/proyectos/pisbeni/02-m.jpg",
+     "w": 1786,
+     "h": 881,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/03.jpg",
+     "m": "/media/proyectos/pisbeni/03-m.jpg",
+     "w": 2087,
+     "h": 753,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/04.jpg",
+     "m": "/media/proyectos/pisbeni/04-m.jpg",
+     "w": 1915,
+     "h": 821,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/05.jpg",
+     "m": "/media/proyectos/pisbeni/05-m.jpg",
+     "w": 1884,
+     "h": 835,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/06.jpg",
+     "m": "/media/proyectos/pisbeni/06-m.jpg",
+     "w": 1867,
+     "h": 842,
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/antes-01.jpg",
+     "m": "/media/proyectos/pisbeni/antes-01-m.jpg",
+     "w": 1787,
+     "h": 816,
+     "alt": "antes"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/pisbeni/antes-02.jpg",
+     "m": "/media/proyectos/pisbeni/antes-02-m.jpg",
+     "w": 1745,
+     "h": 787,
+     "alt": "antes"
+    }
+   ],
+   "en": {
+    "titulo": "Indoor municipal swimming pool · zero-emission building",
+    "lugar": "El Poble Nou de Benitatxell (Alicante)",
+    "anyo": "",
+    "estado": "In development",
+    "tipo": "Deep renovation · zero-emission building",
+    "superficie": "780 m²",
+    "cliente": "El Poble Nou de Benitatxell City Council",
+    "lema": "A ROOF THAT CONTINUES THE LANDSCAPE",
+    "destacado": false,
+    "entradilla": "A deep renovation of the indoor municipal swimming pool to turn it into a zero-emission building. The pool basin is kept and the entire envelope is replaced: a green roof of curved terraces, echoing the farming terraces of the Marina Alta, extends into porches and becomes stands for the neighbouring football pitch",
+    "caso": {
+     "paraQuien": "Residents of all ages who swim, learn or recover at the municipal pool, and those who watch matches on the pitch next door",
+     "reto": "A hall roofed with uninsulated polycarbonate, windows without thermal breaks and gas heating: an E rating for emissions and 96 % of its energy coming from fossil fuels",
+     "queCambio": "A very high-performance envelope built to Passivhaus criteria, geothermal energy for the pool and the hall, air-source heat pumps for the changing rooms, heat-recovery ventilation and solar power. The project cuts primary energy use by more than 80 % and eliminates fossil fuels"
+    },
+    "bloques": [
+     {
+      "titulo": "TERRACES AS STANDS",
+      "texto": "The roof does more than protect: it reaches out into its surroundings, organises the entrance and offers shade and seating to the football pitch. One gesture improves both the building and the public space around it"
+     },
+     {
+      "titulo": "MEASURED BEFORE DRAWN",
+      "texto": "Drone flights, a point cloud and a BIM model of the existing building as the basis for the energy calculations and every design decision"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "adventistas",
+   "orden": 17,
+   "territorio": "EDUCATION",
+   "titulo": "Campus Adventista de Sagunto · ampliación de Primaria",
+   "lugar": "Sagunto (Valencia)",
+   "anyo": "2026",
+   "estado": "Proyecto",
+   "tipo": "Ampliación · sistema industrializado",
+   "superficie": "",
+   "cliente": "UICASDE · Colegio Adventista de Sagunto",
+   "lema": "APRENDER EN LA NATURALEZA COMO NUNCA ANTES",
+   "destacado": true,
+   "entradilla": "Propuesta para completar la segunda línea de Educación Primaria del Campus Adventista de Sagunto. La nueva Primaria crece junto a los módulos existentes, bajo el pinar y sin talar un solo árbol: un kit industrializado y ligero, levemente elevado sobre pilotes, que une los edificios con pérgolas y galerías alrededor de una nueva plaza",
+   "caso": {
+    "paraQuien": "Alumnado de Primaria, su profesorado y las familias del campus, una comunidad educativa que entiende la naturaleza como el segundo libro",
+    "reto": "Dos módulos de aulas aislados en el pinar, sin espacios de encuentro entre ellos. Había que pasar de una a dos líneas sin modificar lo existente, respetando la roca, el agua de lluvia y los árboles, y con el centro funcionando",
+    "queCambio": "Una plaza de Primaria como ágora, aulas que se abren al bosque, una segunda piel de lamas que filtra la luz y genera espacios intersticiales, y una envolvente con criterios Passivhaus. Las obras se plantean en tres fases, verano a verano, sin niños en el centro"
+   },
+   "bloques": [
+    {
+     "titulo": "LIGEREZA Y AGUA",
+     "texto": "Pilotes integrados en la estructura elevan el edificio para que el agua de lluvia siga su camino bajo él. Todo el conjunto queda en una misma cota, sin escalones"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/01.jpg",
+     "m": "/media/proyectos/adventistas/01-m.jpg",
+     "w": 1672,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/02.jpg",
+     "m": "/media/proyectos/adventistas/02-m.jpg",
+     "w": 1672,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/03.jpg",
+     "m": "/media/proyectos/adventistas/03-m.jpg",
+     "w": 1254,
+     "h": 1254,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/04.jpg",
+     "m": "/media/proyectos/adventistas/04-m.jpg",
+     "w": 1254,
+     "h": 1254,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/05.jpg",
+     "m": "/media/proyectos/adventistas/05-m.jpg",
+     "w": 1671,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/06.jpg",
+     "m": "/media/proyectos/adventistas/06-m.jpg",
+     "w": 1875,
+     "h": 1407,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/01.jpg",
+     "m": "/media/proyectos/adventistas/01-m.jpg",
+     "w": 1672,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/02.jpg",
+     "m": "/media/proyectos/adventistas/02-m.jpg",
+     "w": 1672,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/03.jpg",
+     "m": "/media/proyectos/adventistas/03-m.jpg",
+     "w": 1254,
+     "h": 1254,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/04.jpg",
+     "m": "/media/proyectos/adventistas/04-m.jpg",
+     "w": 1254,
+     "h": 1254,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/05.jpg",
+     "m": "/media/proyectos/adventistas/05-m.jpg",
+     "w": 1671,
+     "h": 941,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/06.jpg",
+     "m": "/media/proyectos/adventistas/06-m.jpg",
+     "w": 1875,
+     "h": 1407,
+     "alt": ""
+    }
+   ],
+   "croquis": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/croquis-01.jpg",
+     "m": "/media/proyectos/adventistas/croquis-01-m.jpg",
+     "w": 1671,
+     "h": 941,
+     "alt": "croquis"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/croquis-02.jpg",
+     "m": "/media/proyectos/adventistas/croquis-02-m.jpg",
+     "w": 1672,
+     "h": 941,
+     "alt": "croquis"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/croquis-03.jpg",
+     "m": "/media/proyectos/adventistas/croquis-03-m.jpg",
+     "w": 2022,
+     "h": 778,
+     "alt": "croquis"
+    }
+   ],
+   "antes": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/adventistas/antes-04.jpg",
+     "m": "/media/proyectos/adventistas/antes-04-m.jpg",
+     "w": 4000,
+     "h": 2252,
+     "alt": "antes"
+    }
+   ],
+   "en": {
+    "titulo": "Sagunto Adventist Campus · primary school extension",
+    "lugar": "Sagunto (Valencia)",
+    "anyo": "",
+    "estado": "Design",
+    "tipo": "Extension · industrialised system",
+    "superficie": "",
+    "cliente": "UICASDE · Sagunto Adventist School",
+    "lema": "LEARNING IN NATURE AS NEVER BEFORE",
+    "destacado": false,
+    "entradilla": "A proposal to add a second class per year to the primary school at the Sagunto Adventist Campus. The new primary school grows alongside the existing modules, beneath the pine wood and without felling a single tree: a light, industrialised kit, slightly raised on piles, that links the buildings with pergolas and covered walkways around a new square",
+    "caso": {
+     "paraQuien": "Primary pupils, their teachers and the families of the campus, an educational community that sees nature as the second book",
+     "reto": "Two classroom blocks isolated in the pine wood, with no shared spaces between them. The school had to double its intake without altering what already existed, respecting the rock, the rainwater and the trees, and while the school kept running",
+     "queCambio": "A primary square as an agora, classrooms that open onto the woods, a second skin of slats that filters the light and creates in-between spaces, and an envelope built to Passivhaus criteria. The works are planned in three phases, summer after summer, with no children on site"
+    },
+    "bloques": [
+     {
+      "titulo": "LIGHTNESS AND WATER",
+      "texto": "Piles built into the structure raise the building so that rainwater can keep flowing beneath it. The whole complex sits on a single level, with no steps"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "ceijardin",
+   "orden": 18,
+   "territorio": "EDUCATION",
+   "titulo": "Escuela infantil El Jardín · primer ciclo completo",
+   "lugar": "Altura (Castellón)",
+   "anyo": "2026",
+   "estado": "En desarrollo",
+   "tipo": "Obra nueva",
+   "superficie": "",
+   "cliente": "Promoción privada",
+   "lema": "UN JARDÍN PARA LOS MÁS PEQUEÑOS",
+   "destacado": false,
+   "entradilla": "Escuela infantil de primer ciclo completo, de 0 a 3 años, en una sola planta y sin cambios de nivel. Las aulas se abren a un patio-jardín central con arbolado, huerto y arenero, para que los más pequeños vivan el exterior como una prolongación natural del aula",
+   "caso": {
+    "paraQuien": "Bebés y niños de 0 a 3 años, sus educadoras y las familias que los acompañan cada mañana",
+    "reto": "Reunir en un solar urbano todo lo que exige una escuela de primer ciclo completo —aulas de bebés, lactario, cocina propia y patios— con la calidez de una casa",
+    "queCambio": "Aulas luminosas con vistas al jardín, recorridos cortos y seguros, una cocina propia para preparar las comidas en el centro y un patio que es a la vez aula, jardín y lugar de encuentro de las familias"
+   },
+   "bloques": [
+    {
+     "titulo": "CONFORT SILENCIOSO",
+     "texto": "Fachada con aislamiento continuo, aerotermia con control por estancias y sin gas: el confort que no se nota y que permite a los pequeños jugar en el suelo todo el año"
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceijardin/01.jpg",
+     "m": "/media/proyectos/ceijardin/01-m.jpg",
+     "w": 1544,
+     "h": 1018,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceijardin/02.jpg",
+     "m": "/media/proyectos/ceijardin/02-m.jpg",
+     "w": 1634,
+     "h": 962,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceijardin/03.jpg",
+     "m": "/media/proyectos/ceijardin/03-m.jpg",
+     "w": 1616,
+     "h": 973,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceijardin/04.jpg",
+     "m": "/media/proyectos/ceijardin/04-m.jpg",
+     "w": 1767,
+     "h": 890,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceijardin/01.jpg",
+     "m": "/media/proyectos/ceijardin/01-m.jpg",
+     "w": 1544,
+     "h": 1018,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceijardin/02.jpg",
+     "m": "/media/proyectos/ceijardin/02-m.jpg",
+     "w": 1634,
+     "h": 962,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceijardin/03.jpg",
+     "m": "/media/proyectos/ceijardin/03-m.jpg",
+     "w": 1616,
+     "h": 973,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ceijardin/04.jpg",
+     "m": "/media/proyectos/ceijardin/04-m.jpg",
+     "w": 1767,
+     "h": 890,
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [],
+   "en": {
+    "titulo": "El Jardín nursery school · ages 0 to 3",
+    "lugar": "Altura (Castellón)",
+    "anyo": "",
+    "estado": "In development",
+    "tipo": "New build",
+    "superficie": "",
+    "cliente": "Private client",
+    "lema": "A GARDEN FOR THE LITTLEST ONES",
+    "destacado": false,
+    "entradilla": "A nursery school for children aged 0 to 3, on a single level with no changes in height. The classrooms open onto a central garden courtyard with trees, a vegetable patch and a sandpit, so that the youngest children experience the outdoors as a natural extension of the classroom",
+    "caso": {
+     "paraQuien": "Babies and children aged 0 to 3, their educators and the families who bring them every morning",
+     "reto": "To fit everything a full early-years school requires —baby rooms, a feeding room, its own kitchen and play areas— onto an urban plot, with the warmth of a home",
+     "queCambio": "Bright classrooms looking onto the garden, short and safe routes, an in-house kitchen to prepare meals on site and a courtyard that is at once classroom, garden and meeting place for families"
+    },
+    "bloques": [
+     {
+      "titulo": "QUIET COMFORT",
+      "texto": "Continuous façade insulation, heat pumps with room-by-room control and no gas: comfort you do not notice, which lets the little ones play on the floor all year round"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "llivia",
+   "orden": 24,
+   "territorio": "CARE",
+   "titulo": "Centro termolúdico Lliviaesport",
+   "lugar": "Llívia (Girona)",
+   "anyo": "2007",
+   "estado": "Proyecto",
+   "tipo": "Obra nueva",
+   "superficie": "5.162 m²",
+   "cliente": "Lliviaesport, S.L.",
+   "lema": "AGUA Y PAISAJE DE MONTAÑA",
+   "destacado": false,
+   "entradilla": "Proyecto de centro termolúdico en Llívia (Cerdanya). Piedra, madera y grandes vidrieras relacionan las piscinas interiores con el paisaje del valle",
+   "caso": {},
+   "bloques": [],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/llivia/01.jpg",
+     "m": "/media/proyectos/llivia/01-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/llivia/02.jpg",
+     "m": "/media/proyectos/llivia/02-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/llivia/03.jpg",
+     "m": "/media/proyectos/llivia/03-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/llivia/04.jpg",
+     "m": "/media/proyectos/llivia/04-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/llivia/05.jpg",
+     "m": "/media/proyectos/llivia/05-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/llivia/01.jpg",
+     "m": "/media/proyectos/llivia/01-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/llivia/02.jpg",
+     "m": "/media/proyectos/llivia/02-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/llivia/03.jpg",
+     "m": "/media/proyectos/llivia/03-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/llivia/04.jpg",
+     "m": "/media/proyectos/llivia/04-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/llivia/05.jpg",
+     "m": "/media/proyectos/llivia/05-m.jpg",
+     "w": 1200,
+     "h": 750,
+     "alt": ""
+    }
+   ],
+   "croquis": [],
+   "antes": [],
+   "en": {
+    "titulo": "Lliviaesport thermal leisure centre",
+    "lugar": "Llívia (Girona)",
+    "anyo": "",
+    "estado": "Design",
+    "tipo": "New build",
+    "superficie": "5,162 m²",
+    "cliente": "Lliviaesport, S.L.",
+    "lema": "WATER AND MOUNTAIN LANDSCAPE",
+    "destacado": false,
+    "entradilla": "Design for a thermal leisure centre in Llívia (Cerdanya). Stone, timber and large glazed walls connect the indoor pools with the landscape of the valley",
+    "caso": {},
+    "bloques": []
+   }
+  }
+ ],
+ "equipo": [
+  {
+   "nombre": "Enrique Romero Payá",
+   "puesto": "Arquitecto · CEO",
+   "grupo": "Dirección",
+   "foto": "/media/equipo/01-enrique-romero-paya-m.jpg"
+  },
+  {
+   "nombre": "Carolina Arango Aguirre",
+   "puesto": "Arquitecta · Planificación y gestión",
+   "grupo": "Dirección",
+   "foto": "/media/equipo/02-carolina-arango-aguirre-m.jpg"
+  },
+  {
+   "nombre": "Juan Fernando Obón García",
+   "puesto": "Arquitecto técnico · Dirección de obra",
+   "grupo": "Obra",
+   "foto": "/media/equipo/03-juan-obon-garcia-m.jpg"
+  },
+  {
+   "nombre": "Héctor González Cordellat",
+   "puesto": "Arquitecto técnico · Dirección de obra",
+   "grupo": "Obra",
+   "foto": "/media/equipo/04-hector-gonzalez-cordellat-m.jpg"
+  },
+  {
+   "nombre": "Rodrigo Cano García",
+   "puesto": "Arquitecto técnico · Dirección de obra",
+   "grupo": "Obra",
+   "foto": "/media/equipo/05-rodrigo-cano-garcia-m.jpg"
+  },
+  {
+   "nombre": "Lola Miranda Caballero",
+   "puesto": "Arquitecta",
+   "grupo": "Equipo técnico",
+   "foto": "/media/equipo/06-lola-miranda-caballero-m.jpg"
+  },
+  {
+   "nombre": "Aitana Avellá Jiménez",
+   "puesto": "Arquitecta",
+   "grupo": "Equipo técnico",
+   "foto": "/media/equipo/07-aitana-avella-jimenez-m.jpg"
+  },
+  {
+   "nombre": "Sergio Palacio Herrero",
+   "puesto": "Arquitecto",
+   "grupo": "Equipo técnico",
+   "foto": "/media/equipo/08-sergio-palacio-herrero-m.jpg"
+  },
+  {
+   "nombre": "Harold Salas",
+   "puesto": "Equipo técnico",
+   "grupo": "Equipo técnico",
+   "foto": "/media/equipo/09-harold-salas-m.jpg"
+  },
+  {
+   "nombre": "Mateo Vidal Puyuelo",
+   "puesto": "Equipo técnico",
+   "grupo": "Equipo técnico",
+   "foto": "/media/equipo/10-mateo-vidal-puyuelo-m.jpg"
+  },
+  {
+   "nombre": "Elena Garnes Ovejero",
+   "puesto": "Equipo técnico",
+   "grupo": "Equipo técnico",
+   "foto": "/media/equipo/11-elena-garnes-ovejero-m.jpg"
+  }
+ ],
+ "estudio": [
+  {
+   "src": "/media/estudio/01.jpg",
+   "m": "/media/estudio/01-m.jpg",
+   "w": 2000,
+   "h": 1126,
+   "nombre": "01"
+  },
+  {
+   "src": "/media/estudio/02.jpg",
+   "m": "/media/estudio/02-m.jpg",
+   "w": 2400,
+   "h": 1351,
+   "nombre": "02"
+  },
+  {
+   "src": "/media/estudio/03.jpg",
+   "m": "/media/estudio/03-m.jpg",
+   "w": 1600,
+   "h": 900,
+   "nombre": "03"
+  },
+  {
+   "src": "/media/estudio/04.jpg",
+   "m": "/media/estudio/04-m.jpg",
+   "w": 992,
+   "h": 910,
+   "nombre": "04"
+  },
+  {
+   "src": "/media/estudio/05.jpg",
+   "m": "/media/estudio/05-m.jpg",
+   "w": 551,
+   "h": 590,
+   "nombre": "05"
+  },
+  {
+   "src": "/media/estudio/06.jpg",
+   "m": "/media/estudio/06-m.jpg",
+   "w": 2576,
+   "h": 1932,
+   "nombre": "idea-mano"
+  },
+  {
+   "src": "/media/estudio/07.jpg",
+   "m": "/media/estudio/07-m.jpg",
+   "w": 2000,
+   "h": 1126,
+   "nombre": "ws-vilaragut"
+  }
+ ],
+ "inicio": {
+  "pase": [
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/01.jpg",
+    "m": "/media/inicio/01-m.jpg",
+    "w": 1536,
+    "h": 1024
+   },
+   {
+    "tipo": "video",
+    "src": "/media/inicio/02.mp4",
+    "poster": "/media/inicio/02-poster.jpg"
+   },
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/03.jpg",
+    "m": "/media/inicio/03-m.jpg",
+    "w": 2000,
+    "h": 1271
+   },
+   {
+    "tipo": "video",
+    "src": "/media/inicio/04.mp4",
+    "poster": "/media/inicio/04-poster.jpg"
+   },
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/05.jpg",
+    "m": "/media/inicio/05-m.jpg",
+    "w": 2400,
+    "h": 1599
+   },
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/06.jpg",
+    "m": "/media/inicio/06-m.jpg",
+    "w": 1857,
+    "h": 847
+   }
+  ],
+  "poster": "/media/inicio/01.jpg"
+ }
+}

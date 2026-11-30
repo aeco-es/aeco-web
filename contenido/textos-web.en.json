@@ -1,0 +1,373 @@
+{
+  "pregunta": "Does this truly improve the life of the person who will use the space?",
+  "lemaCierre": [
+    "Architecture that is used.",
+    "Architecture that accompanies.",
+    "Architecture designed for people."
+  ],
+  "inicio": {
+    "titular": "",
+    "intro": "We think about who will learn, work, use or care in each space, and every design decision is measured by how much it improves their daily life",
+    "declaracion": [
+      "Some places change your day: a classroom where you want to learn, an office where you work better, a square that comes back to life",
+      "At Λ E C O we have been designing since 1996",
+      "We listen to the people who will inhabit each space, we manage every site with our own team and we never accept a decision that does not improve people's lives"
+    ],
+    "porque": [
+      {
+        "titulo": "Tailor-made, not off the shelf",
+        "texto": "Like a tailor, we take measurements first: of the person, the place, the use and the time. Then we design."
+      },
+      {
+        "titulo": "A criterion we can explain",
+        "texto": "No decision is made by inertia. If it does not improve life for the people who use the space, it is reviewed."
+      },
+      {
+        "titulo": "Technical rigour from day one",
+        "texto": "We have worked with BIM since 2003: coordination, quantities and document control in the service of real costs and deadlines."
+      },
+      {
+        "titulo": "You always know who is running your project",
+        "texto": "We are with you from the first brief to the finished building, with one point of contact and clear answers."
+      }
+    ]
+  },
+  "territorios": {
+    "EDUCATION": {
+      "paraQuien": "For those who learn",
+      "ambito": "Schools and educational facilities",
+      "intro": "Schools, secondary schools, nurseries and universities. It is our flagship territory: places where people learn better when the architecture supports the teaching.",
+      "retos": [
+        "Classrooms that do not adapt to new teaching methods",
+        "Hot classrooms and playgrounds without shade",
+        "Extending or refurbishing without stopping the school year",
+        "Regulations for teaching spaces and accessibility",
+        "Planning investment over several years"
+      ],
+      "ayuda": [
+        "School master plan",
+        "Design and site supervision",
+        "Climate adaptation of classrooms and playgrounds",
+        "Approvals with the authorities and the Regional Ministry"
+      ]
+    },
+    "WORK": {
+      "paraQuien": "For those who work",
+      "ambito": "Workplaces, production and logistics facilities",
+      "intro": "Offices, headquarters, industrial buildings and logistics infrastructure. Places where people spend most of their day, and which must work for both the company and its people.",
+      "retos": [
+        "Offices that no longer match the way people work",
+        "Setting up an activity with all its permits",
+        "Growing without stopping production",
+        "An image consistent with the company"
+      ],
+      "ayuda": [
+        "Activity permits and set-up",
+        "Bespoke office and headquarters design",
+        "Industrial and port facilities",
+        "Site supervision and BIM coordination"
+      ]
+    },
+    "CIVIC": {
+      "paraQuien": "For citizens",
+      "ambito": "Civic buildings, public space and municipal works",
+      "intro": "Civic centres, libraries, town halls, squares and parks. Public architecture measured by how residents use it.",
+      "retos": [
+        "Outdated or inefficient municipal buildings",
+        "Lifeless public spaces",
+        "Projects tied to grants and deadlines",
+        "Tendering and control of public works"
+      ],
+      "ayuda": [
+        "Energy retrofit and Passivhaus",
+        "Public buildings and public space",
+        "Projects for funding calls and grants",
+        "Public works supervision"
+      ]
+    },
+    "CARE": {
+      "paraQuien": "For those who care and are cared for",
+      "ambito": "Healthcare, social care and support",
+      "intro": "Care homes, day centres and healthcare spaces. Places where daylight, a short route or a good place to wait change the experience of residents, families and professionals.",
+      "retos": [
+        "Long routes and hard-to-read spaces",
+        "Real thermal and acoustic comfort",
+        "Accessibility and care regulations",
+        "Buildings ready for the climate"
+      ],
+      "ayuda": [
+        "Care homes and day centres",
+        "Clinics and healthcare spaces",
+        "Resilience and climate adaptation",
+        "Site supervision"
+      ]
+    }
+  },
+  "humanIa": {
+    "intro": "HUMAN IA (Human Interaction Architecture) is neither a style nor an aesthetic. It is the criterion by which we decide: human interaction is the main variable of the project, above form, image or technology.",
+    "definicion": "Translating collective needs into shared spaces, adding to the technical brief that intangible value: human interaction",
+    "antesDespues": "Every project starts from a place that did not work for the people using it. That is why we also show the before: it is the best way to measure what architecture has changed",
+    "principios": [
+      {
+        "titulo": "People before forms",
+        "texto": "The unit of measurement is not the square metre: it is the experience of use. Every decision starts from those who live, work, learn, wait or care."
+      },
+      {
+        "titulo": "Interaction as the origin",
+        "texto": "Architecture is not contemplated: it is used. We design routes, encounters, pauses and transitions."
+      },
+      {
+        "titulo": "Intelligent simplicity",
+        "texto": "Clear systems and legible spaces. Good architecture is understood without explanation, works effortlessly and is maintained without extra cost."
+      },
+      {
+        "titulo": "Time as a design material",
+        "texto": "A building is not designed for its opening day, but to age well and to accept changes of use."
+      },
+      {
+        "titulo": "Real comfort, not just regulatory comfort",
+        "texto": "Light, acoustics, temperature and ventilation are assessed by how they are lived, not only by how they are calculated."
+      },
+      {
+        "titulo": "Technology in the service of life",
+        "texto": "BIM, efficiency and automation simplify; they never impose. We are wary of any building that needs an instruction manual."
+      },
+      {
+        "titulo": "Social responsibility",
+        "texto": "In public, educational, care and community projects we design with rigour, dignity and social awareness."
+      }
+    ],
+    "noEsSiEs": [
+      [
+        "Emotional architecture",
+        "Conscious architecture"
+      ],
+      [
+        "Social architecture as a slogan",
+        "Social architecture as a method"
+      ],
+      [
+        "Superficial user-centred design",
+        "Design centred on everyday life"
+      ],
+      [
+        "Sustainability as a label",
+        "Sustainability as economy of means"
+      ],
+      [
+        "Formalism",
+        "Rigour"
+      ]
+    ],
+    "territorios": "One essence, many contexts. We apply the same criterion to four territories —EDUCATION, WORK, CIVIC and CARE— because each has different users, regulations and rhythms. Organising our work this way lets us build specific knowledge without losing the unity of our method."
+  },
+  "estudio": {
+    "perfil": [
+      "We have been designing since 1996, and we have worked with BIM since 2003, when most studios had not yet adopted it. Ever since, method, document control and technical coordination have been part of how we work.",
+      "The idea of Λ E C O was born twenty years ago as something simple and powerful: to bring together a technical team of people who did not know each other and who, project after project, learned to collaborate, to listen to each other and to build together. Small and large commissions, and a wide range of regulations and building types, have allowed us to grow with judgement, method and sensitivity.",
+      "Λ E C O began as an acronym for Architecture, Engineering, Construction & Operations: the complete chain of a building, which is designed, engineered, built and used.",
+      "Today Λ E C O is an architecture brand that puts people at the centre, and its letters also read as Architecture, Empathy, Connection and Optimisation: we design by understanding, to connect, by optimising. We are not a factory: we are people who help people."
+    ],
+    "idea": {
+      "titulo": "Architecture begins by hand",
+      "textos": [
+        "Before the model, the calculations and the site, there is a hand that draws. In the sketch the idea is thought through, discussed and corrected: it is where the project learns to express itself",
+        "We are architects. We combine the imagination of the designer with the precision of the engineer, which is why every project is born from a line drawn on paper and ends as a building that can be measured, built and lived in",
+        "The hand does not disappear when technology arrives: it goes along with it. The sketch sets the intention; BIM, method and site control make sure it arrives intact down to the last detail"
+      ]
+    },
+    "filosofia": {
+      "cita": "The future will be good to the extent that human beings are able to find and preserve their happiness as a society and as a community",
+      "textos": [
+        "Our architecture comes from listening to the place and to the people. In every project we add one more measure of human interaction: a gesture that connects, that opens the space to dialogue and turns it into a shared experience",
+        "That extra measure also comes from the way we work, collaborative, rigorous and close, built on trust between clients, consultants, institutions and users",
+        "Every building is an opportunity to turn need into wellbeing and to make architecture a language of living together"
+      ]
+    },
+    "escenas": {
+      "titulo": "We are architects specialised in human interaction",
+      "textos": [
+        "We work in settings where groups, relationships and learning come together. We speak of an architecture of scenes: small everyday moments —arriving, talking, studying, looking, waiting— which, when brought into harmony, give the whole coherence and emotion",
+        "Those scenes are the ones that pass into collective memory. In them, light, material, scale and proportion align to create human connection, fulfilment and wellbeing"
+      ],
+      "momentos": [
+        "Arrive",
+        "Talk",
+        "Study",
+        "Look",
+        "Wait"
+      ]
+    },
+    "manifiesto": [
+      "Architecture is legacy",
+      "People are the centre",
+      "Developing human interaction",
+      "Technique and sensitivity in balance",
+      "The future will be human"
+    ],
+    "personalidad": {
+      "lema": "We are not after monumentality, but human relevance",
+      "texto": "A creative, inspiring and approachable brand. Our method is rigorous and flexible: developed technical processes, BIM coordination and regulatory control that let us work at the scale of large practices with the agility of a compact team",
+      "atributos": [
+        "Balance between technique and sensitivity",
+        "Active listening",
+        "Formal honesty",
+        "Creative energy",
+        "Optimism",
+        "Passion for the process"
+      ]
+    },
+    "legado": {
+      "lema": "Contemporary, human public architecture that brings together technique, culture and social purpose",
+      "oportunidad": "To combine technical rigour and human sensitivity in buildings that leave a legacy",
+      "ambicion": "To be a relevant partner for public and private organisations, with an architecture that leaves a legacy through challenging projects that encourage human interaction"
+    },
+    "experiencia": {
+      "lineas": [
+        "A team that listens",
+        "An inspiring process",
+        "A comfortable space"
+      ],
+      "texto": "Λ E C O always aims to raise the bar: for the project to meet the need and broaden the view towards a higher, unexpected level, with people and sustainability at the centre",
+      "cierre": "We listen, we inspire, we redefine"
+    },
+    "valores": [
+      {
+        "titulo": "Listening",
+        "texto": "Before designing, we understand who will use the space."
+      },
+      {
+        "titulo": "Closeness",
+        "texto": "Direct dealings. Clients always know who is running their project and where it stands."
+      },
+      {
+        "titulo": "Honesty",
+        "texto": "What can and cannot be done, with real costs and deadlines from day one."
+      },
+      {
+        "titulo": "Care",
+        "texto": "For the user, the client's budget, the surroundings and our own team."
+      },
+      {
+        "titulo": "Rigour",
+        "texto": "Technical and regulatory rigour is the most serious form of respect for people."
+      },
+      {
+        "titulo": "Commitment",
+        "texto": "Buildings that are maintained without extra cost and can evolve."
+      },
+      {
+        "titulo": "Responsibility",
+        "texto": "Mistakes are acknowledged and corrected. Every decision follows a criterion we can explain."
+      }
+    ],
+    "workStore": "Our headquarters on Calle Vilaragut is also a Work-Store: a space open to the street where we work in full view, welcome clients and partners and show materials from the brands we work with. In 2026 it opened its doors during Open House València.",
+    "marcas": [
+      {
+        "nombre": "Orac Decor",
+        "logo": "/images/orac.svg",
+        "url": "https://www.oracdecor.com"
+      },
+      {
+        "nombre": "Tarimatec",
+        "logo": "/images/tarimatec.svg",
+        "url": "https://tarimatec.com"
+      },
+      {
+        "nombre": "Blasco Vila",
+        "logo": "/images/blascovila.svg",
+        "url": "https://blascovila.com/"
+      },
+      {
+        "nombre": "emco",
+        "logo": "/images/emco.svg",
+        "url": "https://www.emco-bau.com/es/",
+        "que": "Entrance matting systems"
+      },
+      {
+        "nombre": "HER Lighting",
+        "logo": "/images/her-lighting.png",
+        "url": "https://www.herlighting.com/",
+        "que": "Architectural lighting"
+      }
+    ],
+    "significado": [
+      {
+        "letra": "Λ",
+        "palabra": "Architecture",
+        "texto": "We are architects. Architecture is the discipline that unites art and technique: the creative, expressive side of every project, the one that gives spaces form, light and character"
+      },
+      {
+        "letra": "E",
+        "palabra": "Empathy",
+        "texto": "We listen to the client and to the people who will use the space before we draw. We understand how they live, work, learn or care, and what they really need"
+      },
+      {
+        "letra": "C",
+        "palabra": "Connection",
+        "texto": "We connect spaces and scenes, and through them the people who live in them. We know how to make the most of in-between spaces —corridors, thresholds, landings, courtyards— so that, while remaining functional, they become places where interaction and the magic of architecture happen"
+      },
+      {
+        "letra": "O",
+        "palabra": "Optimisation",
+        "texto": "Our team's method: judgement in every decision, BIM from day one and optimisation of resources, time and cost, so that the building works and ages well"
+      }
+    ],
+    "equipo": {
+      "intro": "Behind Λ E C O is a team sized to each job, with great determination, that designs and manages its own sites, with very precise technical processes and a light structure. Clients always know who is running their project and where it stands.",
+      "areas": [
+        {
+          "titulo": "Direction",
+          "texto": "Sets the criterion for each project and stays with the client from the first meeting to the finished building."
+        },
+        {
+          "titulo": "Planning and management",
+          "texto": "Organises timescales, resources and documentation so that every commission moves forward with foresight."
+        },
+        {
+          "titulo": "Site management",
+          "texto": "Building engineers who take the design onto site and control quality, cost and safety."
+        },
+        {
+          "titulo": "Technical team",
+          "texto": "Architects and project technicians who develop every solution in BIM, from concept to construction."
+        }
+      ]
+    }
+  },
+  "metodo": {
+    "intro": "What Λ E C O does in every process can be read in its four letters",
+    "pasos": [
+      {
+        "letra": "Λ",
+        "palabra": "Architecture",
+        "texto": "We are architects. Architecture is the discipline that unites art and technique: the creative, expressive side of every project, the one that gives spaces form, light and character"
+      },
+      {
+        "letra": "E",
+        "palabra": "Empathy",
+        "texto": "We listen to the client and to the people who will use the space before we draw. We understand how they live, work, learn or care, and what they really need"
+      },
+      {
+        "letra": "C",
+        "palabra": "Connection",
+        "texto": "We connect spaces and scenes, and through them the people who live in them. We know how to make the most of in-between spaces —corridors, thresholds, landings, courtyards— so that, while remaining functional, they become places where interaction and the magic of architecture happen"
+      },
+      {
+        "letra": "O",
+        "palabra": "Optimisation",
+        "texto": "Our team's method: judgement in every decision, BIM from day one and optimisation of resources, time and cost, so that the building works and ages well"
+      }
+    ]
+  },
+  "mosaico": {
+    "frases": [
+      "Connecting through architecture",
+      "Growing through architecture",
+      "Learning through architecture",
+      "Caring through architecture",
+      "Living together through architecture",
+      "Listening through architecture"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+CÓMO CAMBIAR FOTOS Y TEXTOS DE LA WEB DE A E C O
+=================================================
+
+Todo lo que se ve en la web sale de esta carpeta "contenido".
+No hay que tocar código: al subir los cambios a GitHub, la web se regenera sola en unos minutos.
+
+
+1. PROYECTOS  ->  contenido\proyectos\<TERRITORIO>\<NN-nombre>\
+--------------------------------------------------------------
+
+   contenido\proyectos\
+      EDUCATION\
+         03-guadalaviar\
+            ficha.md        <- textos y datos del proyecto
+            01.jpg          <- PORTADA (la primera foto siempre es la portada)
+            02.jpg
+            03.jpg ...      <- se muestran en este orden
+            _origen.txt     <- de qué carpeta de G: sale cada foto (no se publica)
+      WORK\  CIVIC\  CARE\
+
+   FOTOS Y VÍDEOS ........ mételos en la carpeta numerados en el orden en que quieres verlos:
+                           01.jpg, 02.jpg, 03.mp4, 04.jpg... La web los publica en ese orden,
+                           mezclando fotos y vídeos. La primera FOTO es la portada.
+   ORDENAR FOTOS ......... renombra los archivos: 01.jpg, 02.jpg, 03.jpg...
+                           (también vale "02-fachada-sur.jpg": el texto tras el número
+                           se usa como descripción de la foto para buscadores)
+   CAMBIAR UNA FOTO ...... sustituye el archivo por otro con el mismo nombre.
+   AÑADIR UNA FOTO ....... cópiala con el número que le toque (07.jpg...).
+   QUITAR UNA FOTO ....... bórrala, o ponle "_" delante (_04.jpg) para guardarla sin publicar.
+   CROQUIS ............... ponle "croquis" en el nombre (07-croquis.jpg). Sale en su propio apartado
+                           «Croquis», sobre fondo claro y sin recortar, nunca como portada.
+   ESTADO PREVIO ......... ponle "antes" en el nombre (12-antes.jpg). Sale en el apartado
+                           «Antes y después», junto al texto de «El reto» (antes) y «Qué cambió» (después).
+   CUARENTENA ............ «publicar: no» en la ficha: el proyecto no sale en la web (ni en español ni en inglés)
+   INGLÉS ................ ficha.en.md junto a ficha.md, con los mismos datos traducidos y los apartados
+                           ## Who it is for · ## The challenge · ## What changed. Si no existe, sale en español.
+   TAMAÑO ................ cualquier JPG/PNG. La web la reduce sola (máx. 2000 px).
+                           Mejor fotos horizontales y de al menos 1600 px de ancho.
+
+   ORDEN DE LOS PROYECTOS  el número de la carpeta: 01-ccbetera sale el primero.
+   CAMBIAR DE TERRITORIO . mueve la carpeta a EDUCATION, WORK, CIVIC o CARE.
+   OCULTAR UN PROYECTO ... pon "_" delante del nombre de la carpeta (_25-cavia).
+   NUEVO PROYECTO ........ copia una carpeta existente, cámbiale el nombre
+                           (NN-nombre-sin-espacios: será su dirección aeco.es/proyectos/nombre)
+                           y edita su ficha.md y sus fotos.
+   VÍDEOS ................ .mp4, .mov, .webm... La web los convierte sola a MP4 ligero y sin sonido.
+                           Límite de GitHub al subir desde el navegador: 25 MB por archivo.
+                           Para vídeos más pesados, recórtalos o pídeme que los comprima.
+
+
+2. LA FICHA (ficha.md) — se abre con el Bloc de notas
+-------------------------------------------------------
+   Arriba, entre las dos líneas ---, los datos:
+      titulo, lugar, anyo, estado (Construido · En obra · En desarrollo · Proyecto),
+      tipo, superficie, cliente, destacado (si = sale en la portada), lema (frase en mayúsculas).
+   Debajo, la entradilla (párrafo principal).
+   Después, apartados que empiezan por "## ":
+      ## Para quién      ## El reto      ## Qué cambió     <- el "caso" del proyecto
+      ## CUALQUIER OTRO TÍTULO                             <- bloques de texto libres
+   Lo que ponga [DATO PENDIENTE] no se publica.
+
+
+3. OTRAS CARPETAS
+-----------------
+   contenido\equipo\       fotos del equipo + equipo.txt (de momento NO se publican: la web habla
+                           del equipo sin nombres ni fotos)
+   contenido\estudio\      fotos del estudio y Work-Store (01 = la que sale en portada);
+                           idea-mano.jpg = la imagen del apartado «Idea»; ws-vilaragut.png = la del Work-Store
+   contenido\portada\      PORTADA DE LA WEB: solo sale lo que haya aquí, en orden 01, 02, 03...
+                           (fotos .jpg/.png 6 s; vídeos .mp4 cortos, sin sonido). Ver LEEME-PORTADA.txt
+   contenido\inicio\       antigua portada: ya no se usa (se puede borrar)
+   contenido\textos-web.json   textos generales (HUMAN IA, territorios, contacto...).
+                               Ojo: respeta comillas y comas al editarlo.
+
+
+4. TEXTOS GENERALES
+-------------------
+   textos-web.json      todos los textos de la web en español
+   textos-web.en.json   los mismos textos en inglés (web en aeco.es/en/)
