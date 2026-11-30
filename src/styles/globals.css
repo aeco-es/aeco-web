@@ -760,3 +760,7 @@ html[lang="en"] .cita::before { content: "“"; } html[lang="en"] .cita::after {
 .correo__suma { display: flex; align-items: center; gap: 14px; font-size: 18px; margin: 8px 0 4px; }
 .correo__suma input { width: 90px; font: inherit; padding: 8px 10px; border: 1px solid var(--negro); text-align: center; }
 .trampa { position: absolute !important; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+
+/* v14 · cajas «Para quién»: los títulos quedan a la misma altura aunque la descripción ocupe una o dos líneas */
+.territorio__para { margin: 36px 0 6px; line-height: 1.3; }
+.territorio__ambito { line-height: 1.5; min-height: 3em; }
