@@ -10,7 +10,7 @@ destacado: no   # si = sale en la portada de la web
 lema: "UN JARDÍN PARA LOS MÁS PEQUEÑOS"
 ---
 
-Escuela infantil de primer ciclo completo, de 0 a 3 años, en una sola planta y sin cambios de nivel. Las aulas se abren a un patio-jardín central con arbolado, huerto y arenero, para que los más pequeños vivan el exterior como una prolongación natural del aula.
+Escuela infantil de primer ciclo completo, de 0 a 3 años, en una sola planta y sin cambios de nivel. Las aulas se abren a un patio-jardín central con arbolado, para que los más pequeños vivan el exterior como una prolongación natural del aula.
 
 ## Para quién
 Bebés y niños de 0 a 3 años, sus educadoras y las familias que los acompañan cada mañana.
@@ -22,4 +22,4 @@ Reunir en un solar urbano todo lo que exige una escuela de primer ciclo completo
 Aulas luminosas con vistas al jardín, recorridos cortos y seguros, una cocina propia para preparar las comidas en el centro y un patio que es a la vez aula, jardín y lugar de encuentro de las familias.
 
 ## CONFORT SILENCIOSO
-Fachada con aislamiento continuo, aerotermia con control por estancias y sin gas: el confort que no se nota y que permite a los pequeños jugar en el suelo todo el año.
+Fachada con aislamiento continuo, aerotermia con control por estancias y sin gas: el confort que no se nota.

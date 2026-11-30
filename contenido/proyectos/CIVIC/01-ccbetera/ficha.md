@@ -24,8 +24,8 @@ Un lugar habitado y con equipamientos: plazas y bulevares que se cruzan a diario
 ## LINK, LEAN & LEARN
 Enlazar, sin desperdiciar y aprendiendo del lugar. El antropólogo Marc Augé llamó «no lugar» al espacio que no es de identidad, ni de relación, ni de historia: el proyecto convierte ese vacío en un lugar donde la arquitectura facilita el encuentro.
 
+## LINK, LEAN & LEARN
+Enlazar, sin desperdiciar y aprendiendo del lugar. El antropólogo Marc Augé llamó «no lugar» al espacio que no es de identidad, ni de relación, ni de historia: el proyecto convierte ese vacío en un lugar donde la arquitectura facilita el encuentro.
+
 ## SIN UNA ÚNICA PUERTA
 Como una plaza, el conjunto se puede cruzar desde el parque, desde la calle o desde el futuro centro de salud. Cada recorrido es una ocasión de encuentro.
-
-## ECONOMÍA DE MEDIOS
-Pavimentos de alto albedo, zonas verdes de bajo consumo de agua, energía renovable en cubierta y materiales de baja huella de carbono.

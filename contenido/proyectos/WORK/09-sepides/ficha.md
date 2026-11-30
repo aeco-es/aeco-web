@@ -20,9 +20,3 @@ Rehabilitación integral del edificio de la calle Velázquez, antigua sede de Ib
 
 ## Qué cambió
 [DATO PENDIENTE: el resultado en el uso, con un dato si es posible]
-
-## POLIVALENCIA COMO OBJETIVO
-Plantas libres, alturas generosas e instalaciones coordinadas en BIM permiten alojar oficinas, docencia o espacios de innovación sin rehacer el edificio.
-
-## UNA FACHADA NUEVA
-El muro cortina actualiza la imagen del inmueble y mantiene la modulación y la coherencia material con el resto del complejo.

@@ -781,3 +781,9 @@ html[lang="en"] .cita::before { content: "“"; } html[lang="en"] .cita::after {
 .menu > a.activo { opacity: 1; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
 .menu > a:hover { opacity: .55; }
 .menu .menu__pie .menu__terr { color: color-mix(in srgb, var(--c) 50%, #1A1A1A); font-weight: 500; }
+
+/* v17 · datos y «para quién» centrados en la ficha */
+.ficha__datos { margin-left: auto !important; margin-right: auto !important; }
+.ficha__caso { display: flex; flex-wrap: wrap; justify-content: center; }
+.ficha__caso > div { flex: 0 1 calc((100% - 2 * var(--hueco)) / 3); }
+@media (max-width: 1100px) { .ficha__caso > div { flex-basis: 100%; } }

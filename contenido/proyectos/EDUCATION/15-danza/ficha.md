@@ -1,6 +1,6 @@
 ---
-titulo: "Conservatorio Elemental y Profesional de Danza de València"
-lugar: "València · barrio de Patraix"
+titulo: "Conservatorio Elemental y Profesional de Danza de Valencia"
+lugar: "Valencia · barrio de Patraix"
 anyo: "2026"
 estado: "Concurso"   # Construido · En obra · En desarrollo · Proyecto · Concurso
 tipo: "Obra nueva"
@@ -10,7 +10,7 @@ destacado: si   # si = sale en la portada de la web
 lema: "UN CONSERVATORIO QUE SE ABRE AL BARRIO"
 ---
 
-Propuesta, junto a Estudio Norniella, para el concurso de proyecto y dirección de obra del nuevo Conservatorio Elemental y Profesional de Danza de València. Un conservatorio urbano, docente y cultural que convierte la parcela en una nueva centralidad pública para el barrio: aulario, cafetería-biblioteca, auditorio y una reserva de ampliación ordenados en piezas claras.
+Propuesta, junto a Estudio Norniella, para el concurso de proyecto y dirección de obra del nuevo Conservatorio Elemental y Profesional de Danza de Valencia. Un conservatorio urbano, docente y cultural que convierte la parcela en una nueva centralidad pública para el barrio: aulario, cafetería-biblioteca, auditorio y una reserva de ampliación ordenados en piezas claras.
 
 ## Para quién
 Alumnado de danza, desde las primeras enseñanzas hasta el nivel profesional, su profesorado, las familias que esperan y los vecinos que acuden a las actividades del auditorio.

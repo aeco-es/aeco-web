@@ -123,7 +123,7 @@ export default function Estudio() {
         <div className="partido ws">
           {ws && <Aparece as="figure" className="ws__img"><img src={ws.src} alt={U.altWs} width={ws.w} height={ws.h} loading="lazy" /></Aparece>}
           <div>
-            <h2 className="etiqueta">Vilaragut 4 · València</h2>
+            <h2 className="etiqueta">Vilaragut 4 · Valencia</h2>
             <p className="entradilla">{e.workStore}</p>
             {sede && <Link className="enlace" href={`/proyectos/${sede.slug}/`}>{U.verSede}</Link>}
           </div>

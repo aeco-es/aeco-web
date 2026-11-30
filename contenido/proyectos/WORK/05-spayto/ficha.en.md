@@ -20,10 +20,4 @@ A 1970s building that was unbearably hot and that, despite facing the sea, could
 A Passivhaus building with large windows sheltered by structural overhangs that open up views of the sea without letting the heat in. Real comfort at every workstation and at the public service desk, with minimal energy demand.
 
 ## PASSIVHAUS, STEP BY STEP
-Continuous insulation with no thermal bridges, airtightness verified by a pressure test (Blower Door), high-performance windows, fixed solar shading and mechanical ventilation with heat recovery. The five principles of the standard applied to a public building.
-
-## WORKS WITH THE BUILDING IN USE
-The retrofit has been carried out in phases so that the Town Hall could keep serving residents throughout the works.
-
-## OPEN TO THE TOWN
-Walkable terraces and green roofs offer new meeting places connected to the seafront promenade.
+Continuous insulation with no thermal bridges, airtightness, high-performance windows, fixed solar shading and mechanical ventilation with heat recovery. The five principles of the standard applied to a public building.

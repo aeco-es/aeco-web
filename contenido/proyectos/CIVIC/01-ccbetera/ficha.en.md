@@ -24,6 +24,3 @@ Connecting, wasting nothing and learning from the place. The anthropologist Marc
 
 ## NOT JUST ONE DOOR
 Like a square, the complex can be crossed from the park, from the street or from the future health centre. Every route is a chance to meet.
-
-## ECONOMY OF MEANS
-High-albedo paving, low-water planting, renewable energy on the roof and low-carbon materials.

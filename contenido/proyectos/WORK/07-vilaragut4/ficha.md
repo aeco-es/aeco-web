@@ -10,16 +10,16 @@ destacado: si   # si = sale en la portada de la web
 lema: "NUESTRA PROPIA CASA"
 ---
 
-Reforma de un local en el centro de Valencia como sede de Λ E C O y espacio Work-Store: oficina, sala de muestras de materiales y lugar de encuentro con clientes y colaboradores. Participó en Open House València 2026.
+Reforma de un local en el centro de Valencia como sede de Λ E C O y espacio Work-Store: oficina, sala de muestras de materiales y lugar de encuentro con clientes y colaboradores. Participó en Open House Valencia 2026.
 
 ## Para quién
 El equipo de Λ E C O, los clientes y colaboradores que nos visitan y los vecinos que pasan por la calle
 
 ## El reto
-Un bajo comercial vacío y en bruto, con muros y forjados degradados, que había que convertir en un lugar de trabajo luminoso y abierto a la calle
+Un bajo comercial vacío y en bruto que había que convertir en un lugar de trabajo luminoso y abierto a la calle
 
 ## Qué cambió
-Un estudio que trabaja a la vista de la calle, con una sala de materiales y espacios para reunirse con clientes y colaboradores. En 2026 abrió sus puertas en Open House València
+Un estudio que trabaja a la vista de la calle, con una sala de materiales y espacios para reunirse con clientes y colaboradores. En 2026 abrió sus puertas en Open House Valencia
 
 ## TRABAJAR A LA VISTA
 Los puestos de trabajo se abren a la calle. Cualquiera que pase puede ver cómo se proyecta, y quien entra encuentra a la persona que lleva su proyecto.

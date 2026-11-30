@@ -10,7 +10,7 @@ destacado: si   # si = sale en la portada de la web
 lema: "UNA CUBIERTA QUE CONTINÚA EL PAISAJE"
 ---
 
-Renovación en profundidad de la piscina municipal climatizada para convertirla en un edificio de cero emisiones. Se conserva el vaso y se sustituye toda la envolvente: una cubierta ajardinada en bancales curvos, que recuerdan las terrazas de cultivo de la Marina Alta, se prolonga en porches y se convierte en graderío para el campo de fútbol vecino.
+Renovación en profundidad de la piscina municipal climatizada para convertirla en un edificio de cero emisiones. Se conserva el vaso y se sustituye toda la envolvente: una cubierta ajardinada en bancales curvos, que recuerdan las terrazas de cultivo de la Marina Alta, se prolonga en porches y puede servir de graderío para el campo de fútbol vecino.
 
 ## Para quién
 Vecinos de todas las edades que nadan, aprenden o se recuperan en la piscina municipal, y quienes siguen los partidos en el campo contiguo.

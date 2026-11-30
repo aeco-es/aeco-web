@@ -8,7 +8,7 @@ cliente: "El Poble Nou de Benitatxell City Council"
 lema: "A ROOF THAT CONTINUES THE LANDSCAPE"
 ---
 
-A deep renovation of the indoor municipal swimming pool to turn it into a zero-emission building. The pool basin is kept and the entire envelope is replaced: a green roof of curved terraces, echoing the farming terraces of the Marina Alta, extends into porches and becomes stands for the neighbouring football pitch.
+A deep renovation of the indoor municipal swimming pool to turn it into a zero-emission building. The pool basin is kept and the entire envelope is replaced: a green roof of curved terraces, echoing the farming terraces of the Marina Alta, extends into porches and can double as stands for the neighbouring football pitch.
 
 ## Who it is for
 Residents of all ages who swim, learn or recover at the municipal pool, and those who watch matches on the pitch next door.

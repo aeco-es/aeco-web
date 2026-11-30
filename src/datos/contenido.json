@@ -25,12 +25,12 @@
      "texto": "Enlazar, sin desperdiciar y aprendiendo del lugar. El antropólogo Marc Augé llamó «no lugar» al espacio que no es de identidad, ni de relación, ni de historia: el proyecto convierte ese vacío en un lugar donde la arquitectura facilita el encuentro"
     },
     {
-     "titulo": "SIN UNA ÚNICA PUERTA",
-     "texto": "Como una plaza, el conjunto se puede cruzar desde el parque, desde la calle o desde el futuro centro de salud. Cada recorrido es una ocasión de encuentro"
+     "titulo": "LINK, LEAN & LEARN",
+     "texto": "Enlazar, sin desperdiciar y aprendiendo del lugar. El antropólogo Marc Augé llamó «no lugar» al espacio que no es de identidad, ni de relación, ni de historia: el proyecto convierte ese vacío en un lugar donde la arquitectura facilita el encuentro"
     },
     {
-     "titulo": "ECONOMÍA DE MEDIOS",
-     "texto": "Pavimentos de alto albedo, zonas verdes de bajo consumo de agua, energía renovable en cubierta y materiales de baja huella de carbono"
+     "titulo": "SIN UNA ÚNICA PUERTA",
+     "texto": "Como una plaza, el conjunto se puede cruzar desde el parque, desde la calle o desde el futuro centro de salud. Cada recorrido es una ocasión de encuentro"
     }
    ],
    "fotos": [
@@ -230,10 +230,6 @@
      {
       "titulo": "NOT JUST ONE DOOR",
       "texto": "Like a square, the complex can be crossed from the park, from the street or from the future health centre. Every route is a chance to meet"
-     },
-     {
-      "titulo": "ECONOMY OF MEANS",
-      "texto": "High-albedo paving, low-water planting, renewable energy on the roof and low-carbon materials"
      }
     ]
    }
@@ -734,15 +730,7 @@
    "bloques": [
     {
      "titulo": "PASSIVHAUS, PASO A PASO",
-     "texto": "Aislamiento continuo sin puentes térmicos, hermeticidad comprobada con ensayo de presión (Blower Door), carpinterías de altas prestaciones, protección solar fija y ventilación mecánica con recuperación de calor. Los cinco principios del estándar aplicados a un edificio público"
-    },
-    {
-     "titulo": "OBRA CON EL EDIFICIO VIVO",
-     "texto": "La rehabilitación se ha ejecutado por fases para que el Ayuntamiento siguiera atendiendo a los vecinos durante la obra"
-    },
-    {
-     "titulo": "ABIERTO A LA CIUDAD",
-     "texto": "Terrazas transitables y cubiertas verdes ofrecen nuevos espacios de encuentro conectados con el paseo marítimo"
+     "texto": "Aislamiento continuo sin puentes térmicos, hermeticidad, carpinterías de altas prestaciones, protección solar fija y ventilación mecánica con recuperación de calor. Los cinco principios del estándar aplicados a un edificio público"
     }
    ],
    "fotos": [
@@ -893,15 +881,7 @@
     "bloques": [
      {
       "titulo": "PASSIVHAUS, STEP BY STEP",
-      "texto": "Continuous insulation with no thermal bridges, airtightness verified by a pressure test (Blower Door), high-performance windows, fixed solar shading and mechanical ventilation with heat recovery. The five principles of the standard applied to a public building"
-     },
-     {
-      "titulo": "WORKS WITH THE BUILDING IN USE",
-      "texto": "The retrofit has been carried out in phases so that the Town Hall could keep serving residents throughout the works"
-     },
-     {
-      "titulo": "OPEN TO THE TOWN",
-      "texto": "Walkable terraces and green roofs offer new meeting places connected to the seafront promenade"
+      "texto": "Continuous insulation with no thermal bridges, airtightness, high-performance windows, fixed solar shading and mechanical ventilation with heat recovery. The five principles of the standard applied to a public building"
      }
     ]
    }
@@ -1011,11 +991,11 @@
    "cliente": "eDES · sede de Λ E C O",
    "lema": "NUESTRA PROPIA CASA",
    "destacado": true,
-   "entradilla": "Reforma de un local en el centro de Valencia como sede de Λ E C O y espacio Work-Store: oficina, sala de muestras de materiales y lugar de encuentro con clientes y colaboradores. Participó en Open House València 2026",
+   "entradilla": "Reforma de un local en el centro de Valencia como sede de Λ E C O y espacio Work-Store: oficina, sala de muestras de materiales y lugar de encuentro con clientes y colaboradores. Participó en Open House Valencia 2026",
    "caso": {
     "paraQuien": "El equipo de Λ E C O, los clientes y colaboradores que nos visitan y los vecinos que pasan por la calle",
-    "reto": "Un bajo comercial vacío y en bruto, con muros y forjados degradados, que había que convertir en un lugar de trabajo luminoso y abierto a la calle",
-    "queCambio": "Un estudio que trabaja a la vista de la calle, con una sala de materiales y espacios para reunirse con clientes y colaboradores. En 2026 abrió sus puertas en Open House València"
+    "reto": "Un bajo comercial vacío y en bruto que había que convertir en un lugar de trabajo luminoso y abierto a la calle",
+    "queCambio": "Un estudio que trabaja a la vista de la calle, con una sala de materiales y espacios para reunirse con clientes y colaboradores. En 2026 abrió sus puertas en Open House Valencia"
    },
    "bloques": [
     {
@@ -1177,11 +1157,11 @@
     "cliente": "eDES · Λ E C O headquarters",
     "lema": "OUR OWN HOME",
     "destacado": false,
-    "entradilla": "The refurbishment of a ground-floor unit in the centre of Valencia as the headquarters of Λ E C O and a Work-Store: an office, a materials showroom and a place to meet clients and partners. It took part in Open House València 2026",
+    "entradilla": "The refurbishment of a ground-floor unit in the centre of Valencia as the headquarters of Λ E C O and a Work-Store: an office, a materials showroom and a place to meet clients and partners. It took part in Open House Valencia 2026",
     "caso": {
      "paraQuien": "The Λ E C O team, the clients and partners who visit us and the neighbours who walk down the street",
-     "reto": "An empty shell of a shop unit, with deteriorated walls and floors, that had to become a bright workplace open to the street",
-     "queCambio": "A studio that works in full view of the street, with a materials library and spaces to meet clients and partners. In 2026 it opened its doors during Open House València"
+     "reto": "An empty shell of a shop unit that had to become a bright workplace open to the street",
+     "queCambio": "A studio that works in full view of the street, with a materials library and spaces to meet clients and partners. In 2026 it opened its doors during Open House Valencia"
     },
     "bloques": [
      {
@@ -1523,16 +1503,7 @@
    "destacado": false,
    "entradilla": "Rehabilitación integral del edificio de la calle Velázquez, antigua sede de Iberia dentro del complejo Campos Velázquez. Λ E C O proyectó y dirigió la reforma en bruto: refuerzo estructural, nueva envolvente y plantas diáfanas preparadas para usos futuros. Posteriormente, el edificio fue habilitado como sede del Instituto Tecnológico de IE University",
    "caso": {},
-   "bloques": [
-    {
-     "titulo": "POLIVALENCIA COMO OBJETIVO",
-     "texto": "Plantas libres, alturas generosas e instalaciones coordinadas en BIM permiten alojar oficinas, docencia o espacios de innovación sin rehacer el edificio"
-    },
-    {
-     "titulo": "UNA FACHADA NUEVA",
-     "texto": "El muro cortina actualiza la imagen del inmueble y mantiene la modulación y la coherencia material con el resto del complejo"
-    }
-   ],
+   "bloques": [],
    "fotos": [
     {
      "tipo": "foto",
@@ -1609,16 +1580,7 @@
     "destacado": false,
     "entradilla": "The comprehensive rehabilitation of the building on Calle Velázquez, the former Iberia headquarters within the Campos Velázquez complex. Λ E C O designed and managed the shell-and-core works: structural reinforcement, a new envelope and open-plan floors ready for future uses. The building was later fitted out as the home of IE University's Institute of Technology",
     "caso": {},
-    "bloques": [
-     {
-      "titulo": "FLEXIBILITY AS THE GOAL",
-      "texto": "Open floors, generous ceiling heights and building services coordinated in BIM allow offices, teaching or innovation spaces without rebuilding"
-     },
-     {
-      "titulo": "A NEW FAÇADE",
-      "texto": "The curtain wall updates the image of the building while keeping the modular rhythm and material consistency of the rest of the complex"
-     }
-    ]
+    "bloques": []
    }
   },
   {
@@ -2236,8 +2198,8 @@
    "slug": "danza",
    "orden": 15,
    "territorio": "EDUCATION",
-   "titulo": "Conservatorio Elemental y Profesional de Danza de València",
-   "lugar": "València · barrio de Patraix",
+   "titulo": "Conservatorio Elemental y Profesional de Danza de Valencia",
+   "lugar": "Valencia · barrio de Patraix",
    "anyo": "2026",
    "estado": "Concurso",
    "tipo": "Obra nueva",
@@ -2245,7 +2207,7 @@
    "cliente": "Generalitat Valenciana · con Estudio Norniella",
    "lema": "UN CONSERVATORIO QUE SE ABRE AL BARRIO",
    "destacado": true,
-   "entradilla": "Propuesta, junto a Estudio Norniella, para el concurso de proyecto y dirección de obra del nuevo Conservatorio Elemental y Profesional de Danza de València. Un conservatorio urbano, docente y cultural que convierte la parcela en una nueva centralidad pública para el barrio: aulario, cafetería-biblioteca, auditorio y una reserva de ampliación ordenados en piezas claras",
+   "entradilla": "Propuesta, junto a Estudio Norniella, para el concurso de proyecto y dirección de obra del nuevo Conservatorio Elemental y Profesional de Danza de Valencia. Un conservatorio urbano, docente y cultural que convierte la parcela en una nueva centralidad pública para el barrio: aulario, cafetería-biblioteca, auditorio y una reserva de ampliación ordenados en piezas claras",
    "caso": {
     "paraQuien": "Alumnado de danza, desde las primeras enseñanzas hasta el nivel profesional, su profesorado, las familias que esperan y los vecinos que acuden a las actividades del auditorio",
     "reto": "Un programa exigente —más de veinte aulas de danza de más de 100 m², auditorio y servicios— en una parcela urbana, sin que el edificio se convirtiera en un simple pasillo con aulas a ambos lados",
@@ -2361,7 +2323,7 @@
    "cliente": "Ayuntamiento de El Poble Nou de Benitatxell",
    "lema": "UNA CUBIERTA QUE CONTINÚA EL PAISAJE",
    "destacado": true,
-   "entradilla": "Renovación en profundidad de la piscina municipal climatizada para convertirla en un edificio de cero emisiones. Se conserva el vaso y se sustituye toda la envolvente: una cubierta ajardinada en bancales curvos, que recuerdan las terrazas de cultivo de la Marina Alta, se prolonga en porches y se convierte en graderío para el campo de fútbol vecino",
+   "entradilla": "Renovación en profundidad de la piscina municipal climatizada para convertirla en un edificio de cero emisiones. Se conserva el vaso y se sustituye toda la envolvente: una cubierta ajardinada en bancales curvos, que recuerdan las terrazas de cultivo de la Marina Alta, se prolonga en porches y puede servir de graderío para el campo de fútbol vecino",
    "caso": {
     "paraQuien": "Vecinos de todas las edades que nadan, aprenden o se recuperan en la piscina municipal, y quienes siguen los partidos en el campo contiguo",
     "reto": "Una nave con cubierta de policarbonato sin aislar, ventanales sin rotura de puente térmico y calefacción por gas: calificación E en emisiones y un 96 % de su energía procedente de combustibles fósiles",
@@ -2484,7 +2446,7 @@
     "cliente": "El Poble Nou de Benitatxell City Council",
     "lema": "A ROOF THAT CONTINUES THE LANDSCAPE",
     "destacado": false,
-    "entradilla": "A deep renovation of the indoor municipal swimming pool to turn it into a zero-emission building. The pool basin is kept and the entire envelope is replaced: a green roof of curved terraces, echoing the farming terraces of the Marina Alta, extends into porches and becomes stands for the neighbouring football pitch",
+    "entradilla": "A deep renovation of the indoor municipal swimming pool to turn it into a zero-emission building. The pool basin is kept and the entire envelope is replaced: a green roof of curved terraces, echoing the farming terraces of the Marina Alta, extends into porches and can double as stands for the neighbouring football pitch",
     "caso": {
      "paraQuien": "Residents of all ages who swim, learn or recover at the municipal pool, and those who watch matches on the pitch next door",
      "reto": "A hall roofed with uninsulated polycarbonate, windows without thermal breaks and gas heating: an E rating for emissions and 96 % of its energy coming from fossil fuels",
@@ -2689,7 +2651,7 @@
    "cliente": "Promoción privada",
    "lema": "UN JARDÍN PARA LOS MÁS PEQUEÑOS",
    "destacado": false,
-   "entradilla": "Escuela infantil de primer ciclo completo, de 0 a 3 años, en una sola planta y sin cambios de nivel. Las aulas se abren a un patio-jardín central con arbolado, huerto y arenero, para que los más pequeños vivan el exterior como una prolongación natural del aula",
+   "entradilla": "Escuela infantil de primer ciclo completo, de 0 a 3 años, en una sola planta y sin cambios de nivel. Las aulas se abren a un patio-jardín central con arbolado, para que los más pequeños vivan el exterior como una prolongación natural del aula",
    "caso": {
     "paraQuien": "Bebés y niños de 0 a 3 años, sus educadoras y las familias que los acompañan cada mañana",
     "reto": "Reunir en un solar urbano todo lo que exige una escuela de primer ciclo completo —aulas de bebés, lactario, cocina propia y patios— con la calidez de una casa",
@@ -2698,7 +2660,7 @@
    "bloques": [
     {
      "titulo": "CONFORT SILENCIOSO",
-     "texto": "Fachada con aislamiento continuo, aerotermia con control por estancias y sin gas: el confort que no se nota y que permite a los pequeños jugar en el suelo todo el año"
+     "texto": "Fachada con aislamiento continuo, aerotermia con control por estancias y sin gas: el confort que no se nota"
     }
    ],
    "fotos": [
@@ -2770,7 +2732,7 @@
     "cliente": "Private client",
     "lema": "A GARDEN FOR THE LITTLEST ONES",
     "destacado": false,
-    "entradilla": "A nursery school for children aged 0 to 3, on a single level with no changes in height. The classrooms open onto a central garden courtyard with trees, a vegetable patch and a sandpit, so that the youngest children experience the outdoors as a natural extension of the classroom",
+    "entradilla": "A nursery school for children aged 0 to 3, on a single level with no changes in height. The classrooms open onto a central garden courtyard with trees, so that the youngest children experience the outdoors as a natural extension of the classroom",
     "caso": {
      "paraQuien": "Babies and children aged 0 to 3, their educators and the families who bring them every morning",
      "reto": "To fit everything a full early-years school requires —baby rooms, a feeding room, its own kitchen and play areas— onto an urban plot, with the warmth of a home",
@@ -2779,7 +2741,7 @@
     "bloques": [
      {
       "titulo": "QUIET COMFORT",
-      "texto": "Continuous façade insulation, heat pumps with room-by-room control and no gas: comfort you do not notice, which lets the little ones play on the floor all year round"
+      "texto": "Continuous façade insulation, heat pumps with room-by-room control and no gas: comfort you do not notice"
      }
     ]
    }

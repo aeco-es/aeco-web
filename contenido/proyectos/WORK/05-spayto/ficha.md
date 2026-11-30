@@ -22,10 +22,4 @@ Un edificio de los años setenta en el que no se podía estar por el calor y que
 Un edificio Passivhaus con grandes ventanas protegidas por voladizos estructurales que abren vistas al mar sin dejar pasar el calor. Confort real en el puesto de trabajo y en la atención a la ciudadanía, con una demanda de energía mínima.
 
 ## PASSIVHAUS, PASO A PASO
-Aislamiento continuo sin puentes térmicos, hermeticidad comprobada con ensayo de presión (Blower Door), carpinterías de altas prestaciones, protección solar fija y ventilación mecánica con recuperación de calor. Los cinco principios del estándar aplicados a un edificio público.
-
-## OBRA CON EL EDIFICIO VIVO
-La rehabilitación se ha ejecutado por fases para que el Ayuntamiento siguiera atendiendo a los vecinos durante la obra.
-
-## ABIERTO A LA CIUDAD
-Terrazas transitables y cubiertas verdes ofrecen nuevos espacios de encuentro conectados con el paseo marítimo.
+Aislamiento continuo sin puentes térmicos, hermeticidad, carpinterías de altas prestaciones, protección solar fija y ventilación mecánica con recuperación de calor. Los cinco principios del estándar aplicados a un edificio público.
