@@ -4,6 +4,7 @@ import Layout from "@/components/Layout";
 import { TituloXL } from "@/components/Animado";
 import { TERRITORIOS, terrPorSlug, T as T_ES } from "@/lib/datos";
 import { useI18n } from "@/lib/i18n";
+import { Correo, VentanaCorreo } from "@/components/Correo";
 
 export default function Contacto() {
   const router = useRouter();
@@ -14,13 +15,14 @@ export default function Contacto() {
     if (router.isReady && terrPorSlug(router.query.tipo)) setF((x) => ({ ...x, tipo: terrPorSlug(router.query.tipo) }));
   }, [router.isReady, router.query.tipo]);
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value });
+  const [mensaje, setMensaje] = useState(null);
 
   const enviar = (e) => {
     e.preventDefault();
     const en = lang === "en";
     const asunto = `${en ? "New enquiry" : "Nuevo caso"}${f.tipo ? " · " + f.tipo : ""}${f.organizacion ? " · " + f.organizacion : ""}`;
     const cuerpo = [`${U.nombre}: ${f.nombre}`, `${U.organizacion}: ${f.organizacion}`, `${U.tipo}: ${f.tipo ? `${f.tipo} (${T.territorios[f.tipo].ambito})` : "-"}`, "", `${U.quien}\n${f.quien}`, "", `${U.necesita}\n${f.necesita}`, "", `${U.plazo}: ${f.plazo || "-"}`].join("\n");
-    window.location.href = `mailto:${c.email}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
+    setMensaje({ asunto, cuerpo });
   };
   const [v1, v2, v3] = U.visitaPrevia;
 
@@ -54,15 +56,16 @@ export default function Contacto() {
           <button className="boton" type="submit">{U.preparar} {c.email}</button>
           <p className="nota">{U.notaForm}</p>
         </form>
+        {mensaje && <VentanaCorreo email={c.email} asunto={mensaje.asunto} cuerpo={mensaje.cuerpo} onCerrar={() => setMensaje(null)} />}
         <div className="datos-contacto">
           <h2 className="etiqueta">{U.escribenos}</h2>
-          <p className="grande"><a href={`mailto:${c.email}`}>{c.email}</a></p>
+          <p className="grande"><Correo email={c.email} /></p>
           <h2 className="etiqueta">{U.llamanos}</h2>
           <p><a href={`tel:${c.telefono.replace(/\s/g, "")}`}>{c.telefono}</a></p>
           <h2 className="etiqueta">{U.visitanos}</h2>
           <p><a href={c.mapa} target="_blank" rel="noopener noreferrer">{c.direccion}</a></p>
           <h2 className="etiqueta">{U.trabaja}</h2>
-          <p><a href={`mailto:${c.rrhh}`}>{c.rrhh}</a></p>
+          <p><Correo email={c.rrhh} /></p>
         </div>
       </section>
     </Layout>

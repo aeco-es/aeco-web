@@ -735,3 +735,21 @@ html[lang="en"] .cita::before { content: "“"; } html[lang="en"] .cita::after {
 @keyframes frase-trazo { 0% { stroke-dashoffset: 1; opacity: 1; } 14% { stroke-dashoffset: 0; } 82% { stroke-dashoffset: 0; opacity: 1; } 92%, 100% { stroke-dashoffset: 0; opacity: 0; } }
 @media (max-width: 760px) { .frase__texto { font-size: 15px; } }
 @media (prefers-reduced-motion: reduce) { .frase__palabra > span { animation: none; opacity: 1; } .frase__trazo path { animation: none; stroke-dashoffset: 0; } }
+
+/* v12 · ventana de correo: elegir programa, Gmail, Outlook o copiar y pegar */
+.correo { position: fixed; inset: 0; z-index: 200; background: rgba(26,26,26,.45); display: flex; align-items: center; justify-content: center; padding: 20px; animation: correo-entra .2s ease; }
+@keyframes correo-entra { from { opacity: 0; } to { opacity: 1; } }
+.correo__caja { position: relative; background: var(--blanco); width: min(620px, 100%); max-height: calc(100vh - 40px); overflow: auto; padding: 36px 34px 30px; box-shadow: 0 20px 60px rgba(0,0,0,.18); }
+.correo__cerrar { position: absolute; top: 10px; right: 14px; background: none; border: 0; font-size: 30px; line-height: 1; cursor: pointer; color: var(--negro); padding: 4px 8px; }
+.correo__intro { margin: 6px 0 18px; font-size: 16px; }
+.correo__opciones { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.correo__opcion { display: flex; flex-direction: column; gap: 3px; padding: 16px 18px; border: 1px solid var(--gris); background: #FAFAF8; text-decoration: none; transition: border-color .2s, background .2s; }
+.correo__opcion:hover, .correo__opcion:focus-visible { border-color: var(--negro); background: var(--blanco); }
+.correo__opcion span { font-weight: 500; font-size: 16px; }
+.correo__opcion small { font-size: 13px; opacity: .7; line-height: 1.35; }
+.correo__ayuda { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--gris); font-size: 15px; }
+.correo__ayuda p { margin: 0 0 6px; }
+.correo__copiar { border: 0; cursor: pointer; margin-top: 8px; }
+.correo__aviso { margin-top: 12px !important; font-size: 14px; }
+.correo__texto { width: 100%; margin-top: 8px; font: 13px/1.5 ui-monospace, monospace; padding: 10px; border: 1px solid var(--gris); }
+@media (max-width: 560px) { .correo__opciones { grid-template-columns: 1fr; } .correo__caja { padding: 30px 20px 22px; } }

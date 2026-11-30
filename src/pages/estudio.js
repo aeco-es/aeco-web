@@ -1,3 +1,4 @@
+import { Correo } from "@/components/Correo";
 import Link from "@/components/L";
 import Layout from "@/components/Layout";
 import { TituloXL, Aparece } from "@/components/Animado";
@@ -114,7 +115,7 @@ export default function Estudio() {
         <dl className="valores areas">
           {e.equipo.areas.map((v) => (<div key={v.titulo}><dt>{v.titulo}</dt><dd>{v.texto}</dd></div>))}
         </dl>
-        <p className="nota-rrhh">{U.rrhh} <a href={`mailto:${T_ES.contacto.rrhh}`}>{T_ES.contacto.rrhh}</a></p>
+        <p className="nota-rrhh">{U.rrhh} <Correo email={T_ES.contacto.rrhh} /></p>
       </section>
 
       <section id="work-store" className="bloque">

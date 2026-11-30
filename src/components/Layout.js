@@ -1,3 +1,4 @@
+import { Correo } from "@/components/Correo";
 import Head from "next/head";
 import Link from "@/components/L";
 import { useRouter } from "next/router";
@@ -104,12 +105,12 @@ export default function Layout({ titulo, descripcion, imagen, children, sobreIma
           </div>
           <div>
             <h2 className="etiqueta">{U.contacto}</h2>
-            <p><a href={`mailto:${T.contacto.email}`}>{T.contacto.email}</a><br />
+            <p><Correo email={T.contacto.email} /><br />
               <a href={`tel:${T.contacto.telefono.replace(/\s/g, "")}`}>{T.contacto.telefono}</a></p>
           </div>
           <div>
             <h2 className="etiqueta">{U.trabaja}</h2>
-            <p><a href={`mailto:${T.contacto.rrhh}`}>{T.contacto.rrhh}</a></p>
+            <p><Correo email={T.contacto.rrhh} /></p>
           </div>
           <div>
             <h2 className="etiqueta">{U.siguenos}</h2>
