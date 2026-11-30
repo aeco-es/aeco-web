@@ -3,11 +3,12 @@ Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos
 01.png  <-  07.png
 02.jpg  <-  01.jpg
 03.png  <-  02.png
-04.png  <-  03.png
+04.mp4  <-  (presentación) movimiento-avt.mp4
 05.jpg  <-  04.jpg
 06.jpg  <-  05.jpg
 07.jpg  <-  06.jpg
 
 No publicados:
    _origen.txt
+   03.png
    AVT4.jpg

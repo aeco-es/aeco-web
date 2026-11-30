@@ -1,12 +1,13 @@
 Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos\EDUCATION\danza)
 
 01.png  <-  Vista exterior-Graderio-personas.png
-02.png  <-  ia-3.VISTA SUGERENTE ELEVADA EN ACCESO.png
+02.mp4  <-  (presentación) movimiento-danza.mp4
 03.png  <-  ia-6.VISTA HALL.png
 04.png  <-  ia-8.VISTA DESDE AULA.png
 
 No publicados:
    Gemini_Generated_Image_fyr652fyr652fyr6.png
+   ia-3.VISTA SUGERENTE ELEVADA EN ACCESO.png
    material fachada con edificio.png
    PASEO TEMPO AEREA.png
    vista con cartel.png

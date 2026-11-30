@@ -1,14 +1,16 @@
 Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos\CIVIC\pisbeni)
 
 01.png  <-  Fachada de piedra y madera al campo.png
-02.png  <-  Galería luminosa sobre la piscina.png
+02.mp4  <-  (presentación) movimiento-pisbeni.mp4
 03.png  <-  Piscina municipal junto al campo de fútbol.png
-04.png  <-  Complejo deportivo mediterráneo entre colinas.png
+04.mp4  <-  (presentación) movimiento-pisbeni-2.mp4
 05.png  <-  Arquitectura mediterránea con piedra envejecida.png
 06.png  <-  Estadio de fútbol desde las alturas.png
 07-antes.png  <-  2026-11-01 114800.png
 08-antes.png  <-  2026-11-01 114542.png
 
 No publicados:
+   Complejo deportivo mediterráneo entre colinas.png
+   Galería luminosa sobre la piscina.png
    graderio.png
    imagen buena.png

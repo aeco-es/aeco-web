@@ -1,10 +1,11 @@
 Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos\CARE\24-llivia)
 
 01.jpg  <-  01.jpg
-02.jpg  <-  02.jpg
+02.mp4  <-  (presentación) movimiento-llivia.mp4
 03.jpg  <-  03.jpg
 04.jpg  <-  04.jpg
 05.jpg  <-  05.jpg
 
 No publicados:
    _origen.txt
+   02.jpg

@@ -6,7 +6,7 @@ Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos
 04.png  <-  05.png
 05.png  <-  06.png
 06.png  <-  07.png
-07.jpg  <-  08.jpg
+07.mp4  <-  (presentación) movimiento-ccpaiporta.mp4
 08.tif  <-  09.tif
 09.jpg  <-  10.jpg
 10.jpg  <-  11.jpg
@@ -16,3 +16,4 @@ Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos
 No publicados:
    _origen.txt
    03.tif
+   08.jpg

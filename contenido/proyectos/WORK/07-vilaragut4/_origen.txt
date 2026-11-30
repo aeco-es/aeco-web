@@ -1,7 +1,7 @@
 Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos\WORK\07-vilaragut4)
 
 01.jpg  <-  20260528_214751.jpg
-02.jpg  <-  20260622_194722.jpg
+02.mp4  <-  (presentación) movimiento-vilaragut4.mp4
 03.jpg  <-  8ac2658a-817e-473e-9d5b-77acb0853906.jfif
 04.png  <-  estudio-acceso.png
 05.jpg  <-  07.jpg
@@ -18,5 +18,6 @@ No publicados:
    03.jpg
    04.jpg
    06.jpg
+   20260622_194722.jpg
    20260713_141820.jpg
    ChatGPT Image 1 oct 2025, 11_22_44.png

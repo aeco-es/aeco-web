@@ -1,10 +1,11 @@
 Origen de cada archivo (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos\WORK\09-sepides)
 
 01.jpg  <-  01.jpg
-02.jpg  <-  02.jpg
+02.mp4  <-  (presentación) movimiento-sepides.mp4
 03.jpg  <-  04.jpg
 04.mp4  <-  ie-aula-generated-video.mp4
 05.png  <-  2018-03-07_2228 (2).png
 
 No publicados:
    _origen.txt
+   02.jpg
