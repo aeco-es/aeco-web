@@ -11,7 +11,7 @@ export default function AvisoLegal() {
       <section className="bloque bloque--estrecho texto-legal">
         <h1>{U.aviso}</h1>
         <h2>{U.titular}</h2>
-        <p>{c.razonSocial} · {c.direccion} · <a href={`mailto:${c.email}`}>{c.email}</a> · {en ? "Tax ID" : "CIF"}: [DATO PENDIENTE]</p>
+        <p>{c.razonSocial} · {c.direccion} · <a href={`mailto:${c.email}`}>{c.email}</a> · {en ? "Tax ID" : "CIF"}: {c.cif}</p>
         <h2>{U.datos}</h2>
         <p>{en
           ? <>This website does not use forms that store data or tracking cookies. If you email us, we will only use your details to reply to you. You can ask us to delete them by writing to <a href={`mailto:${c.email}`}>{c.email}</a></>
