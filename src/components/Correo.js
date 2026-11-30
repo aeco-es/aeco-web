@@ -18,6 +18,9 @@ const TXT = {
     copiado: "Copiado. Ahora abre tu correo y pégalo con Ctrl + V (⌘ + V en Mac)",
     noCopiado: "No se ha podido copiar automáticamente. Selecciona el texto de abajo y cópialo",
     cerrar: "Cerrar", para: "Para", asunto: "Asunto",
+    humanoTit: "Un momento: comprueba que eres una persona",
+    humanoTxt: "Así evitamos que programas automáticos (robots) recojan nuestra dirección y nos llenen el correo de spam. Solo te lo pediremos una vez",
+    humanoPregunta: (a, b) => `¿Cuánto es ${a} + ${b}?`, humanoSeguir: "Continuar", humanoMal: "No es correcto. Prueba con esta otra suma",
   },
   en: {
     escribir: "Write to", tuMensaje: "Your message to", elige: "Choose how you want to send it. Every option already includes the address and the text",
@@ -32,7 +35,47 @@ const TXT = {
     copiado: "Copied. Now open your email and paste it with Ctrl + V (⌘ + V on a Mac)",
     noCopiado: "It could not be copied automatically. Select the text below and copy it",
     cerrar: "Close", para: "To", asunto: "Subject",
+    humanoTit: "One moment: please confirm you are a person",
+    humanoTxt: "This stops automated programs (bots) from collecting our address and filling our inbox with spam. We will only ask you once",
+    humanoPregunta: (a, b) => `What is ${a} + ${b}?`, humanoSeguir: "Continue", humanoMal: "That is not right. Try this other sum",
   },
+};
+
+// Comprobación de persona: una suma sencilla, que se recuerda mientras la pestaña siga abierta
+const CLAVE = "aeco-persona";
+const yaComprobado = () => { try { return sessionStorage.getItem(CLAVE) === "1"; } catch { return false; } };
+const recordar = () => { try { sessionStorage.setItem(CLAVE, "1"); } catch {} };
+const suma = () => [1 + Math.floor(Math.random() * 9), 1 + Math.floor(Math.random() * 9)];
+
+function Comprobacion({ x, onOk }) {
+  const [[a, b], setAB] = useState(suma);
+  const [v, setV] = useState("");
+  const [mal, setMal] = useState(false);
+  const ref = useRef(null);
+  useEffect(() => { ref.current?.focus(); }, [a, b]);
+  const enviar = (e) => {
+    e.preventDefault();
+    if (parseInt(v, 10) === a + b) { recordar(); onOk(); }
+    else { setMal(true); setV(""); setAB(suma()); }
+  };
+  return (
+    <form className="correo__humano" onSubmit={enviar}>
+      <p className="etiqueta" id="correo-tit">{x.humanoTit}</p>
+      <p className="correo__intro">{x.humanoTxt}</p>
+      <label className="correo__suma">{x.humanoPregunta(a, b)}
+        <input ref={ref} inputMode="numeric" pattern="[0-9]*" autoComplete="off" value={v} onChange={(e) => setV(e.target.value.replace(/\D/g, ""))} required />
+      </label>
+      {mal && <p className="correo__aviso" role="status">{x.humanoMal}</p>}
+      <button className="boton" type="submit">{x.humanoSeguir}</button>
+    </form>
+  );
+}
+
+// La dirección se escribe sin «@» en el código de la página (la pone la hoja de estilos):
+// así los robots que rastrean webs buscando direcciones no la encuentran
+export const Direccion = ({ email }) => {
+  const [u, d] = email.split("@");
+  return <span className="direccion">{u}<span className="arroba" aria-label="@" />{d}</span>;
 };
 
 const enlaces = (email, asunto = "", cuerpo = "") => {
@@ -57,14 +100,15 @@ export function VentanaCorreo({ email, asunto = "", cuerpo = "", onCerrar }) {
   const { lang } = useI18n();
   const x = TXT[lang] || TXT.es;
   const [estado, setEstado] = useState("");
+  const [persona, setPersona] = useState(yaComprobado);
   const primero = useRef(null);
   const conMensaje = Boolean(cuerpo);
   const l = enlaces(email, asunto, cuerpo);
   const textoCopia = conMensaje ? `${x.para}: ${email}\n${asunto ? `${x.asunto}: ${asunto}\n` : ""}\n${cuerpo}` : email;
 
   const cerrar = useRef(onCerrar); cerrar.current = onCerrar;
+  useEffect(() => { if (persona) primero.current?.focus(); }, [persona]);
   useEffect(() => {
-    primero.current?.focus();
     const esc = (e) => e.key === "Escape" && cerrar.current();
     document.addEventListener("keydown", esc);
     const prev = document.body.style.overflow; document.body.style.overflow = "hidden";
@@ -81,6 +125,7 @@ export function VentanaCorreo({ email, asunto = "", cuerpo = "", onCerrar }) {
     <div className="correo" role="dialog" aria-modal="true" aria-labelledby="correo-tit" onClick={(e) => e.target === e.currentTarget && onCerrar()}>
       <div className="correo__caja">
         <button className="correo__cerrar" type="button" onClick={onCerrar} aria-label={x.cerrar}>×</button>
+        {!persona ? <Comprobacion x={x} onOk={() => setPersona(true)} /> : <>
         <p className="etiqueta" id="correo-tit">{conMensaje ? x.tuMensaje : x.escribir} {email}</p>
         <p className="correo__intro">{x.elige}</p>
         <div className="correo__opciones">
@@ -97,17 +142,19 @@ export function VentanaCorreo({ email, asunto = "", cuerpo = "", onCerrar }) {
           {estado === "ok" && <p className="correo__aviso" role="status">✓ {x.copiado}</p>}
           {estado === "error" && <><p className="correo__aviso" role="status">{x.noCopiado}</p><textarea className="correo__texto" readOnly rows={conMensaje ? 8 : 1} value={textoCopia} onFocus={(e) => e.target.select()} /></>}
         </div>
+        </>}
       </div>
     </div>
   );
 }
 
-// Enlace a una dirección de correo: sin JavaScript funciona como un mailto normal
+// Enlace a una dirección de correo: la página no lleva «mailto:» ni la dirección completa en el código,
+// y antes de mostrar las opciones se comprueba que quien pulsa es una persona
 export function Correo({ email, asunto, children, className }) {
   const [abierto, setAbierto] = useState(false);
   return (
     <>
-      <a className={className} href={`mailto:${email}`} onClick={(e) => { e.preventDefault(); setAbierto(true); }}>{children || email}</a>
+      <a className={className} href="#correo" role="button" onClick={(e) => { e.preventDefault(); setAbierto(true); }}>{children || <Direccion email={email} />}</a>
       {abierto && <VentanaCorreo email={email} asunto={asunto} onCerrar={() => setAbierto(false)} />}
     </>
   );

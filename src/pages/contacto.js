@@ -1,24 +1,28 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/router";
 import Layout from "@/components/Layout";
 import { TituloXL } from "@/components/Animado";
 import { TERRITORIOS, terrPorSlug, T as T_ES } from "@/lib/datos";
 import { useI18n } from "@/lib/i18n";
-import { Correo, VentanaCorreo } from "@/components/Correo";
+import { Correo, VentanaCorreo, Direccion } from "@/components/Correo";
 
 export default function Contacto() {
   const router = useRouter();
   const { T, U, lang } = useI18n();
   const c = T_ES.contacto;
-  const [f, setF] = useState({ nombre: "", organizacion: "", tipo: "", quien: "", necesita: "", plazo: "" });
+  const [f, setF] = useState({ nombre: "", organizacion: "", tipo: "", quien: "", necesita: "", plazo: "", web: "" });
   useEffect(() => {
     if (router.isReady && terrPorSlug(router.query.tipo)) setF((x) => ({ ...x, tipo: terrPorSlug(router.query.tipo) }));
   }, [router.isReady, router.query.tipo]);
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value });
   const [mensaje, setMensaje] = useState(null);
+  // Contra robots: campo trampa invisible para personas y tiempo mínimo para rellenar el formulario
+  const inicio = useRef(0);
+  useEffect(() => { inicio.current = Date.now(); }, []);
 
   const enviar = (e) => {
     e.preventDefault();
+    if (f.web || Date.now() - inicio.current < 3000) return;
     const en = lang === "en";
     const asunto = `${en ? "New enquiry" : "Nuevo caso"}${f.tipo ? " · " + f.tipo : ""}${f.organizacion ? " · " + f.organizacion : ""}`;
     const cuerpo = [`${U.nombre}: ${f.nombre}`, `${U.organizacion}: ${f.organizacion}`, `${U.tipo}: ${f.tipo ? `${f.tipo} (${T.territorios[f.tipo].ambito})` : "-"}`, "", `${U.quien}\n${f.quien}`, "", `${U.necesita}\n${f.necesita}`, "", `${U.plazo}: ${f.plazo || "-"}`].join("\n");
@@ -27,7 +31,7 @@ export default function Contacto() {
   const [v1, v2, v3] = U.visitaPrevia;
 
   return (
-    <Layout titulo={U.menu.contacto} descripcion={`${c.email} · ${c.direccion}`}>
+    <Layout titulo={U.menu.contacto} descripcion={`${U.contactoSub} · ${c.direccion}`}>
       <section className="bloque cab-pagina">
         <TituloXL texto={U.menu.contacto.toUpperCase()} as="h1" />
         <p className="cab-pagina__sub">{U.contactoSub}</p>
@@ -53,7 +57,8 @@ export default function Contacto() {
           <label>{U.quien}<textarea rows={3} value={f.quien} onChange={set("quien")} placeholder={U.quienPh} /></label>
           <label>{U.necesita}<textarea rows={4} required value={f.necesita} onChange={set("necesita")} /></label>
           <label>{U.plazo}<input value={f.plazo} onChange={set("plazo")} placeholder={U.plazoPh} /></label>
-          <button className="boton" type="submit">{U.preparar} {c.email}</button>
+          <label className="trampa" aria-hidden="true">Web<input tabIndex={-1} autoComplete="off" value={f.web} onChange={set("web")} /></label>
+          <button className="boton" type="submit">{U.preparar} <Direccion email={c.email} /></button>
           <p className="nota">{U.notaForm}</p>
         </form>
         {mensaje && <VentanaCorreo email={c.email} asunto={mensaje.asunto} cuerpo={mensaje.cuerpo} onCerrar={() => setMensaje(null)} />}
