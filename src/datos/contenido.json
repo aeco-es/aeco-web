@@ -2767,32 +2767,40 @@
      "tipo": "foto",
      "src": "/media/proyectos/llivia/01.jpg",
      "m": "/media/proyectos/llivia/01-m.jpg",
-     "w": 1200,
-     "h": 750,
+     "w": 1536,
+     "h": 1024,
      "alt": ""
     },
     {
      "tipo": "foto",
      "src": "/media/proyectos/llivia/02.jpg",
      "m": "/media/proyectos/llivia/02-m.jpg",
-     "w": 1200,
-     "h": 750,
+     "w": 1536,
+     "h": 1024,
      "alt": ""
     },
     {
      "tipo": "foto",
      "src": "/media/proyectos/llivia/03.jpg",
      "m": "/media/proyectos/llivia/03-m.jpg",
-     "w": 1200,
-     "h": 750,
+     "w": 1536,
+     "h": 1112,
      "alt": ""
     },
     {
      "tipo": "foto",
      "src": "/media/proyectos/llivia/04.jpg",
      "m": "/media/proyectos/llivia/04-m.jpg",
-     "w": 1200,
-     "h": 750,
+     "w": 1536,
+     "h": 1024,
+     "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/llivia/05.jpg",
+     "m": "/media/proyectos/llivia/05-m.jpg",
+     "w": 3072,
+     "h": 2048,
      "alt": ""
     }
    ],
@@ -2801,38 +2809,66 @@
      "tipo": "foto",
      "src": "/media/proyectos/llivia/01.jpg",
      "m": "/media/proyectos/llivia/01-m.jpg",
-     "w": 1200,
-     "h": 750,
-     "alt": ""
-    },
-    {
-     "tipo": "video",
-     "src": "/media/proyectos/llivia/video-1.mp4",
+     "w": 1536,
+     "h": 1024,
      "alt": ""
     },
     {
      "tipo": "foto",
      "src": "/media/proyectos/llivia/02.jpg",
      "m": "/media/proyectos/llivia/02-m.jpg",
-     "w": 1200,
-     "h": 750,
+     "w": 1536,
+     "h": 1024,
      "alt": ""
     },
     {
      "tipo": "foto",
      "src": "/media/proyectos/llivia/03.jpg",
      "m": "/media/proyectos/llivia/03-m.jpg",
-     "w": 1200,
-     "h": 750,
+     "w": 1536,
+     "h": 1112,
      "alt": ""
     },
     {
      "tipo": "foto",
      "src": "/media/proyectos/llivia/04.jpg",
      "m": "/media/proyectos/llivia/04-m.jpg",
-     "w": 1200,
-     "h": 750,
+     "w": 1536,
+     "h": 1024,
      "alt": ""
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/llivia/05.jpg",
+     "m": "/media/proyectos/llivia/05-m.jpg",
+     "w": 3072,
+     "h": 2048,
+     "alt": ""
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/llivia/video-1.mp4",
+     "alt": "Pabellón de la piscina con nieve"
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/llivia/video-2.mp4",
+     "alt": "Exterior del centro termolúdico en verano"
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/llivia/video-3.mp4",
+     "alt": "Llívia con nieve"
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/llivia/video-4.mp4",
+     "alt": "Exterior del centro termolúdico con nieve"
+    },
+    {
+     "tipo": "video",
+     "src": "/media/proyectos/llivia/video-5.mp4",
+     "alt": "Interior de la piscina bajo la cubierta de madera"
     }
    ],
    "croquis": [],
@@ -3006,71 +3042,76 @@
     "h": 1792
    },
    {
+    "tipo": "video",
+    "src": "/media/inicio/06.mp4",
+    "poster": "/media/inicio/06-poster.jpg"
+   },
+   {
     "tipo": "foto",
-    "src": "/media/inicio/06.jpg",
-    "m": "/media/inicio/06-m.jpg",
+    "src": "/media/inicio/07.jpg",
+    "m": "/media/inicio/07-m.jpg",
     "w": 2400,
     "h": 1351
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/07.mp4",
-    "poster": "/media/inicio/07-poster.jpg"
+    "src": "/media/inicio/08.mp4",
+    "poster": "/media/inicio/08-poster.jpg"
    },
    {
     "tipo": "foto",
-    "src": "/media/inicio/08.jpg",
-    "m": "/media/inicio/08-m.jpg",
+    "src": "/media/inicio/09.jpg",
+    "m": "/media/inicio/09-m.jpg",
     "w": 1672,
     "h": 941
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/09.mp4",
-    "poster": "/media/inicio/09-poster.jpg"
+    "src": "/media/inicio/10.mp4",
+    "poster": "/media/inicio/10-poster.jpg"
    },
    {
     "tipo": "foto",
-    "src": "/media/inicio/10.jpg",
-    "m": "/media/inicio/10-m.jpg",
+    "src": "/media/inicio/11.jpg",
+    "m": "/media/inicio/11-m.jpg",
     "w": 2400,
     "h": 1203
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/11.mp4",
-    "poster": "/media/inicio/11-poster.jpg"
-   },
-   {
-    "tipo": "foto",
-    "src": "/media/inicio/12.jpg",
-    "m": "/media/inicio/12-m.jpg",
-    "w": 2400,
-    "h": 1599
+    "src": "/media/inicio/12.mp4",
+    "poster": "/media/inicio/12-poster.jpg"
    },
    {
     "tipo": "foto",
     "src": "/media/inicio/13.jpg",
     "m": "/media/inicio/13-m.jpg",
+    "w": 2400,
+    "h": 1599
+   },
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/14.jpg",
+    "m": "/media/inicio/14-m.jpg",
     "w": 1857,
     "h": 847
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/14.mp4",
-    "poster": "/media/inicio/14-poster.jpg"
-   },
-   {
-    "tipo": "foto",
-    "src": "/media/inicio/15.jpg",
-    "m": "/media/inicio/15-m.jpg",
-    "w": 2400,
-    "h": 1351
+    "src": "/media/inicio/15.mp4",
+    "poster": "/media/inicio/15-poster.jpg"
    },
    {
     "tipo": "foto",
     "src": "/media/inicio/16.jpg",
     "m": "/media/inicio/16-m.jpg",
+    "w": 2400,
+    "h": 1351
+   },
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/17.jpg",
+    "m": "/media/inicio/17-m.jpg",
     "w": 2400,
     "h": 1297
    }
