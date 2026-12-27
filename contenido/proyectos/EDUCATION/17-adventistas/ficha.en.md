@@ -1,7 +1,7 @@
 ---
 titulo: "Sagunto Adventist Campus · primary school extension"
 lugar: "Sagunto (Valencia)"
-estado: "Design"
+estado: "Competition"
 tipo: "Extension · industrialised system"
 cliente: "UICASDE · Sagunto Adventist School"
 lema: "LEARNING IN NATURE AS NEVER BEFORE"

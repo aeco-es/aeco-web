@@ -2,7 +2,7 @@
 titulo: "Campus Adventista de Sagunto · ampliación de Primaria"
 lugar: "Sagunto (Valencia)"
 anyo: "2026"
-estado: "Proyecto"   # Construido · En obra · En desarrollo · Proyecto · Concurso
+estado: "Concurso"   # Construido · En obra · En desarrollo · Proyecto · Concurso
 tipo: "Ampliación · sistema industrializado"
 superficie: ""
 cliente: "UICASDE · Colegio Adventista de Sagunto"
