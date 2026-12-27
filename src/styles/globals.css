@@ -845,3 +845,4 @@ html[lang="en"] .cita::before { content: "“"; } html[lang="en"] .cita::after {
   .anim [data-anim], .anim [data-anim] li, .anim .aparece path, .anim .dibuja path, .frase__palabra > span { opacity: 1 !important; transform: none !important; fill-opacity: 1 !important; animation: none !important; transition: none !important; }
   .cabecera, .pase__item:not(:first-child) { display: none; }
 }
+.foto video { background: var(--gris); }                                                     /* hueco gris mientras llega el vídeo */

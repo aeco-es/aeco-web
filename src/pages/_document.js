@@ -8,10 +8,12 @@ export default function Document(props) {
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="preload" href="/fonts/fira-sans-latin-300-normal.woff2" as="font" type="font/woff2" crossOrigin="" />
         <link rel="preload" href="/fonts/fira-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossOrigin="" />
+        <link rel="preload" href="/fonts/AECOSans-Regular.woff2" as="font" type="font/woff2" crossOrigin="" />
+        <link rel="preload" href="/fonts/AECOHIA-Regular.woff2" as="font" type="font/woff2" crossOrigin="" />
         <meta name="theme-color" content="#F7F7F5" />
         {/* La clase «anim» se pone antes de pintar (sin destello); si marca.js no llega en 4 s, se quita y todo queda visible */}
         <script dangerouslySetInnerHTML={{ __html: `(function(d){if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("anim");setTimeout(function(){if(!window.aecoAnimar){window.aecoTarde=1;d.classList.remove("anim")}},4000)})(document.documentElement)` }} />
-        <script src="/js/marca.js" defer />
+        <script src="/js/marca.js?v=20261227" defer />
       </Head>
       <body>
         <Main />

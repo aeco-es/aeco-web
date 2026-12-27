@@ -154,8 +154,9 @@ async function main() {
       let clara = false;
       if (primera?.tipo === "foto") clara = await arribaOscura(path.join(RAIZ, "public", primera.src));
       else if (primera) {
-        const cuadro = path.join(MEDIA, "proyectos", slug, "_cuadro.jpg");
-        try { execFileSync("ffmpeg", ["-v", "error", "-y", "-i", path.join(RAIZ, "public", primera.src), "-frames:v", "1", cuadro]); clara = await arribaOscura(cuadro); fs.rmSync(cuadro, { force: true }); } catch {}
+        // Ficha que abre con vídeo: su primer fotograma se ve mientras el vídeo llega
+        const cuadro = primera.src.replace(/\.\w+$/, "-poster.jpg"), archivo = path.join(RAIZ, "public", cuadro);
+        try { execFileSync("ffmpeg", ["-v", "error", "-y", "-i", path.join(RAIZ, "public", primera.src), "-frames:v", "1", "-q:v", "2", archivo]); primera.poster = cuadro; clara = await arribaOscura(archivo); } catch {}
       }
       if (cabecera) clara = cabecera === "blanca";
       proyectos.push({ slug, orden, territorio, ...datos, fotos, galeria, croquis, antes, ...(despues.length ? { despues } : {}), ...(clara ? { cabeceraClara: true } : {}), en });
@@ -193,7 +194,7 @@ async function main() {
     if (VID.test(f)) {
       video(path.join(iDir, f), path.join(MEDIA, "inicio", `${n}.mp4`));
       const poster = path.join(MEDIA, "inicio", `${n}-poster.jpg`);
-      try { execFileSync("ffmpeg", ["-v", "error", "-y", "-i", path.join(MEDIA, "inicio", `${n}.mp4`), "-frames:v", "1", "-vf", "scale=900:-2", poster]); } catch {}
+      try { execFileSync("ffmpeg", ["-v", "error", "-y", "-i", path.join(MEDIA, "inicio", `${n}.mp4`), "-frames:v", "1", "-q:v", "2", poster]); } catch {}
       inicio.pase.push({ tipo: "video", src: `/media/inicio/${n}.mp4`, poster: fs.existsSync(poster) ? `/media/inicio/${n}-poster.jpg` : "" });
     } else if (IMG.test(f)) {
       const dim = await imagen(path.join(iDir, f), path.join(MEDIA, "inicio", n));

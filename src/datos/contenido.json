@@ -93,7 +93,8 @@
      "src": "/media/proyectos/ccbetera/video-1.mp4",
      "alt": "",
      "w": 1600,
-     "h": 900
+     "h": 900,
+     "poster": "/media/proyectos/ccbetera/video-1-poster.jpg"
     },
     {
      "tipo": "foto",

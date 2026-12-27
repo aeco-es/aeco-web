@@ -13,38 +13,79 @@
     els.forEach(function (e) { io.observe(e); });
   }
 
+  function rueda(v) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }
+
+  /* Pase de portada: descarga la pieza que toca y, con ella ya vista, la siguiente. No cambia hasta que la siguiente está lista */
   function pase() {
     document.querySelectorAll(".pase:not([data-listo])").forEach(function (p) {
       var it = [].slice.call(p.querySelectorAll(".pase__item"));
       if (!it.length) return;
       if (quieto) { p.querySelectorAll("video").forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); }); return; }
       p.setAttribute("data-listo", "1");
-      var i = 0, t;
+      var i = 0, t, enPantalla = true, esperas = 0;
+      function pedir(n) {
+        it[n].querySelectorAll("[data-src]").forEach(function (m) {
+          if (m.dataset.poster) { m.poster = m.dataset.poster; m.removeAttribute("data-poster"); }
+          if (m.dataset.srcset) { m.srcset = m.dataset.srcset; m.removeAttribute("data-srcset"); }
+          m.src = m.dataset.src; m.removeAttribute("data-src");
+          if (m.tagName === "VIDEO") m.preload = "auto";
+        });
+      }
+      function lista(n) {
+        var v = it[n].querySelector("video"), f = it[n].querySelector("img");
+        return v ? v.readyState >= 3 || !!v.error : !f || f.complete;
+      }
       function mostrar(n) {
         clearTimeout(t);
+        pedir(n);
         it.forEach(function (x, k) {
           x.classList.toggle("activa", k === n);
           var v = x.querySelector("video");
           if (!v) return;
-          if (k === n) { try { v.currentTime = 0; var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {} }
+          if (k === n) { try { v.currentTime = 0; rueda(v); } catch (e) {} }
           else v.pause();
         });
+        if (it.length < 2) return;
         var v = it[n].querySelector("video");
         var dur = v && isFinite(v.duration) && v.duration > 0 ? v.duration : (v ? 9 : 6);
         if (v) v.onended = siguiente;
-        if (it.length > 1) t = setTimeout(siguiente, dur * 1000 + 300);
+        t = setTimeout(siguiente, dur * 1000 + 300);
+        var sig = (n + 1) % it.length;
+        if (document.readyState === "complete") pedir(sig); else addEventListener("load", function () { pedir(sig); }, { once: true });
       }
-      function siguiente() { i = (i + 1) % it.length; mostrar(i); }
+      function siguiente() {
+        clearTimeout(t);
+        if (!enPantalla) return;
+        var n = (i + 1) % it.length;
+        pedir(n);
+        if (!lista(n) && esperas++ < 16) { t = setTimeout(siguiente, 250); return; } /* como mucho 4 s */
+        esperas = 0; i = n; mostrar(i);
+      }
       mostrar(0);
+      if ("IntersectionObserver" in window) new IntersectionObserver(function (en) {
+        var ve = en[en.length - 1].isIntersecting;
+        if (ve === enPantalla) return;
+        enPantalla = ve;
+        var v = it[i].querySelector("video");
+        if (!ve) { clearTimeout(t); if (v) v.pause(); } else mostrar(i);
+      }).observe(p);
     });
   }
 
+  /* Vídeos de las fichas: se piden al acercarse y solo se mueven mientras se ven (con «reducir movimiento», quietos) */
   function bucles() {
-    document.querySelectorAll("video.video-fijo").forEach(function (v) {
-      if (quieto) { v.removeAttribute("autoplay"); v.pause(); return; }
+    var vs = [].slice.call(document.querySelectorAll("video.video-fijo:not([data-listo])"));
+    if (!vs.length) return;
+    function entra(v) { v.preload = "auto"; if (!quieto) { v.dataset.ve = "1"; rueda(v); } }
+    var io = "IntersectionObserver" in window && (window.__aecoVid || (window.__aecoVid = new IntersectionObserver(function (en) {
+      en.forEach(function (e) { if (e.isIntersecting) entra(e.target); else { delete e.target.dataset.ve; e.target.pause(); } });
+    }, { rootMargin: "75% 0px" })));
+    vs.forEach(function (v) {
+      v.setAttribute("data-listo", "1");
       v.muted = true; v.loop = true; v.controls = false;
-      v.addEventListener("pause", function () { if (!v.ended && document.visibilityState === "visible") { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } });
-      var pr = v.play(); if (pr && pr.catch) pr.catch(function () {});
+      if (quieto) { v.removeAttribute("autoplay"); v.pause(); }
+      v.addEventListener("pause", function () { if (v.dataset.ve && !v.ended && document.visibilityState === "visible") rueda(v); });
+      if (io) io.observe(v); else entra(v);
     });
   }
   function animar() { observar(); pase(); bucles(); }

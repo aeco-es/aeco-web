@@ -3,6 +3,7 @@ import Layout from "@/components/Layout";
 import { Logotipo, DescriptorLargo, FirmaTerritorio } from "@/components/Marca";
 import { Tarjeta, Frase, conFrases } from "@/components/Proyectos";
 import { TituloXL, Aparece } from "@/components/Animado";
+import { srcset, sizesCompleta } from "@/lib/imagen.mjs";
 import { TERRITORIOS, proyectos, inicio, fotosEstudio, T as T_ES } from "@/lib/datos";
 import { useI18n, enIdioma } from "@/lib/i18n";
 
@@ -46,11 +47,14 @@ export default function Inicio() {
         <div className="pase portada__media" aria-hidden="true">
           {pase.map((x, i) => (
             <div key={x.src} className="pase__item">
-              {x.tipo === "video" ? (
-                <video src={x.src} poster={x.poster || undefined} muted playsInline autoPlay={i === 0} preload={i === 0 ? "auto" : "metadata"} />
-              ) : (
-                <img src={x.src} srcSet={`${x.m} 1400w, ${x.src} 2000w`} sizes="100vw" alt="" loading={i === 0 ? "eager" : "lazy"} />
-              )}
+              {/* Solo se descarga la primera pieza; las demás esperan en data-* y public/js/marca.js las pide de una en una */}
+              {x.tipo === "video"
+                ? (i === 0
+                  ? <video src={x.src} poster={x.poster || undefined} muted playsInline autoPlay preload="auto" />
+                  : <video data-src={x.src} data-poster={x.poster || undefined} muted playsInline preload="none" />)
+                : (i === 0
+                  ? <img sizes={sizesCompleta(x)} srcSet={srcset(x)} src={x.src} alt="" fetchPriority="high" />
+                  : <img sizes={sizesCompleta(x)} data-srcset={srcset(x)} data-src={x.src} alt="" />)}
             </div>
           ))}
         </div>

@@ -59,7 +59,7 @@ export default function Proyectos() {
         </div>
         {t && <p className="filtros__para">{T.territorios[t].paraQuien} · {T.territorios[t].ambito}</p>}
         {lista.length === 0 && <p>{U.sinResultados}</p>}
-        <div data-vista="imagenes" hidden={vista !== "imagenes"}><Rejilla lista={lista} prioridad={6} /></div>
+        <div data-vista="imagenes" hidden={vista !== "imagenes"}><Rejilla lista={lista} prioridad={1} /></div>
         <div data-vista="indice" hidden={vista !== "indice"}><Indice lista={lista} /></div>
       </section>
     </Layout>

@@ -4,6 +4,7 @@ import { PalabraTerritorio } from "@/components/Marca";
 import { fechaCorta, grupoEstado, T } from "@/lib/datos";
 import { useI18n, enIdioma } from "@/lib/i18n";
 import { Fragment, useEffect, useState } from "react";
+import { srcset } from "@/lib/imagen.mjs";
 
 export function Tarjeta({ p: p0, prioridad = false }) {
   const { lang } = useI18n();
@@ -12,7 +13,7 @@ export function Tarjeta({ p: p0, prioridad = false }) {
   return (
     <Link href={`/proyectos/${p.slug}/`} className="tarjeta" data-t={p.territorio} data-e={grupoEstado(p)}>
       <div className="tarjeta__img">
-        {f && <img src={f.m} srcSet={`${f.m} 1400w, ${f.src} 2000w`} sizes="(max-width: 760px) 100vw, 50vw" alt={f.alt || ""} width={f.w} height={f.h} loading={prioridad ? "eager" : "lazy"} decoding="async" />}
+        {f && <img src={f.m} srcSet={srcset(f)} sizes="(max-width: 760px) 100vw, 50vw" alt={f.alt || ""} width={f.w} height={f.h} loading={prioridad ? "eager" : "lazy"} fetchPriority={prioridad ? "high" : undefined} decoding="async" />}
         <div className="tarjeta__capa" style={{ "--c": T.territorios[p.territorio]?.color }}>
           <PalabraTerritorio territorio={p.territorio} anim="dibuja" className="tarjeta__terr" />
           <h3 className="tarjeta__titulo">{p.titulo}</h3>

@@ -1,3 +1,4 @@
+import { srcset } from "@/lib/imagen.mjs";
 import { Correo } from "@/components/Correo";
 import Link from "@/components/L";
 import Layout from "@/components/Layout";
@@ -24,7 +25,7 @@ export default function Estudio() {
       </section>
 
       <section id="perfil" className="bloque partido">
-        {fotos[1] && <img src={fotos[1].m} alt={U.altSede} loading="lazy" />}
+        {fotos[1] && <img src={fotos[1].m} alt={U.altSede} fetchPriority="high" />}
         <div>
           <h2 className="etiqueta">{U.perfil}</h2>
           {e.perfil.map((p, i) => <p key={i} className={i === 0 ? "entradilla" : ""}>{p}</p>)}
@@ -36,7 +37,7 @@ export default function Estudio() {
         <div className="idea__rejilla">
           {mano && (
             <Aparece as="figure" className="idea__img">
-              <img src={mano.src} srcSet={`${mano.m} 1400w, ${mano.src} 2000w`} sizes="(max-width: 900px) 100vw, 60vw" alt={U.altMano} width={mano.w} height={mano.h} loading="lazy" />
+              <img src={mano.src} srcSet={srcset(mano)} sizes="(max-width: 900px) 100vw, 60vw" alt={U.altMano} width={mano.w} height={mano.h} loading="lazy" />
             </Aparece>
           )}
           <Aparece className="idea__texto" style={{ "--i": 1 }}>
