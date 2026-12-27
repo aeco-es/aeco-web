@@ -13,7 +13,7 @@ Publicado el 27/12/2026. Los originales siguen en previo, croquis y reformado: l
 10-aseos con vistas al jardín.jpg  <-  reformado\Gemini_Generated_Image_lk1httlk1httlk1h.png
 11-sección longitudinal con la grada y la linterna.jpg  <-  reformado\Sección panorámica de oficinas Ford España.png  (recortada)
 12-sección con el recorrido de la luz y del aire.jpg  <-  presentación .pptx, diapositiva 18
-13-croquis.jpg  <-  croquis\Captura de pantalla 2026-11-23 003456.png  (fondo limpiado)
+13-croquis.jpg  <-  croquis\Gemini_Generated_Image_kpm0wjkpm0wjkpm0.png  (perspectiva interior, elegida por Enrique)
 14-antes-fachada.jpg  <-  previo\20261117_100545.jpg  (recortada)
 15-antes-interior.jpg  <-  previo\20261117_085616.jpg
 16-antes-interior.jpg  <-  previo\20261117_085625.jpg
@@ -25,4 +25,5 @@ No publicados, a propósito:
    previo: 100544                                       mismo encuadre que 100545
    reformado: plantas y axonometrías                    enseñan la distribución y la zona de acceso restringido
    reformado: resto de capturas y bases de Revit        versiones previas o encuadres repetidos
-   croquis: kpm0wj... y Screenshot_20261118             dibujos generados con IA, no hechos a mano
+   croquis: Captura de pantalla 2026-11-23 003456       detalle de las alas de madera, sustituido por la perspectiva
+   croquis: Screenshot_20261118                         acuarela con la marca «Contenido generado por IA»
