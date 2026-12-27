@@ -4,14 +4,14 @@ lugar: "Santa Pola (Alicante)"
 estado: "Under construction"
 tipo: "Passivhaus EnerPHit energy retrofit"
 superficie: "2,734 m²"
-cliente: "Santa Pola City Council"
+cliente: "Santa Pola Town Council"
 lema: "A PASSIVHAUS TOWN HALL FACING THE SEA"
 ---
 
 An energy retrofit of Santa Pola Town Hall to EnerPHit, the Passivhaus standard for existing buildings set by the Passive House Institute. A new continuous, insulated and airtight envelope, high-performance windows, overhangs that keep out the sun, green roofs and heat-recovery ventilation backed by solar power.
 
 ## Who it is for
-Council staff and the residents who come to Santa Pola Town Hall every day.
+Council staff and the residents who use Santa Pola Town Hall.
 
 ## The challenge
 A 1970s building that was unbearably hot and that, despite facing the sea, could not see it: uninsulated façades, small windows and blinds always down.
@@ -19,5 +19,5 @@ A 1970s building that was unbearably hot and that, despite facing the sea, could
 ## What changed
 A Passivhaus building with large windows sheltered by structural overhangs that open up views of the sea without letting the heat in. Real comfort at every workstation and at the public service desk, with minimal energy demand.
 
-## PASSIVHAUS, STEP BY STEP
+## THE FIVE PASSIVHAUS PRINCIPLES
 Continuous insulation with no thermal bridges, airtightness, high-performance windows, fixed solar shading and mechanical ventilation with heat recovery. The five principles of the standard applied to a public building.

@@ -7,7 +7,7 @@
   ],
   "inicio": {
     "titular": "",
-    "intro": "We think about who will learn, work, use or care in each space, and every design decision is measured by how much it improves their daily life",
+    "intro": "We think about who will learn, work, meet or care in each space, and every design decision is measured by how much it improves their daily life",
     "declaracion": [
       "Some places change your day: a classroom where you want to learn, an office where you work better, a square that comes back to life",
       "At Λ E C O we have been designing since 1996",
@@ -36,7 +36,7 @@
     "EDUCATION": {
       "paraQuien": "For those who learn",
       "ambito": "Schools and educational facilities",
-      "intro": "Schools, secondary schools, nurseries and universities. It is our flagship territory: places where people learn better when the architecture supports the teaching.",
+      "intro": "Primary and secondary schools, nurseries and universities. It is our flagship territory: places where people learn better when the architecture supports the teaching.",
       "retos": [
         "Classrooms that do not adapt to new teaching methods",
         "Hot classrooms and playgrounds without shade",
@@ -238,7 +238,7 @@
       },
       {
         "titulo": "Closeness",
-        "texto": "Direct dealings. Clients always know who is running their project and where it stands."
+        "texto": "Direct contact. Clients always know who is running their project and where it stands."
       },
       {
         "titulo": "Honesty",
@@ -314,10 +314,10 @@
       }
     ],
     "equipo": {
-      "intro": "Behind Λ E C O is a team sized to each job, with great determination, that designs and manages its own sites, with very precise technical processes and a light structure. Clients always know who is running their project and where it stands.",
+      "intro": "Behind Λ E C O is a team sized to each job, with great determination, that designs its own projects and supervises their construction, with very precise technical processes and a light structure. Clients always know who is running their project and where it stands.",
       "areas": [
         {
-          "titulo": "Direction",
+          "titulo": "Leadership",
           "texto": "Sets the criterion for each project and stays with the client from the first meeting to the finished building."
         },
         {
@@ -325,7 +325,7 @@
           "texto": "Organises timescales, resources and documentation so that every commission moves forward with foresight."
         },
         {
-          "titulo": "Site management",
+          "titulo": "Site supervision",
           "texto": "Building engineers who take the design onto site and control quality, cost and safety."
         },
         {

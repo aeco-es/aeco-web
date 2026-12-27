@@ -10,7 +10,7 @@ destacado: no   # si = sale en la portada de la web
 lema: "UNA PLAZA PARA LOS ESTIBADORES"
 ---
 
-Edificio de servicios para los estibadores del Puerto de Valencia: contratación y comedor en planta baja, vestuarios en planta primera. Ambos volúmenes se unen bajo un gran porche de cuadrícula de hormigón que funciona como plaza de reunión y asamblea.
+Edificio de servicios para los estibadores del Puerto de Valencia: contratación y comedor en planta baja, vestuarios en planta primera. Dos volúmenes se unen bajo un gran porche de cuadrícula de hormigón que funciona como plaza de reunión y asamblea.
 
 ## Para quién
 [DATO PENDIENTE: quién usa el espacio — p. ej. «600 alumnas de infantil y primaria y su profesorado»]
@@ -24,5 +24,5 @@ Edificio de servicios para los estibadores del Puerto de Valencia: contratación
 ## MATERIALES SIN DISFRAZ
 Hormigón visto, acero galvanizado y vidrio: una construcción robusta, fácil de mantener y fiel al carácter del puerto.
 
-## LUZ A TRAVÉS DE LA ESTRUCTURA
+## LUZ A TRAVES DE LA ESTRUCTURA
 La retícula de vigas, abierta al cielo, filtra el sol y dibuja sombras cambiantes sobre el espacio común.

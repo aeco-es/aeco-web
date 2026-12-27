@@ -1,10 +1,10 @@
 ---
-titulo: "TBS+SDS container terminal"
+titulo: "TBS + SDS container terminal"
 lugar: "Port of Valencia"
 estado: "Built"
 tipo: "New build"
 superficie: "50,268 m²"
-cliente: "UTE TBS + SDS"
+cliente: "TBS + SDS joint venture (UTE)"
 lema: "PORT INFRASTRUCTURE"
 ---
 

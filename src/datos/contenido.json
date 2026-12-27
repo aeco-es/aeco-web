@@ -25,11 +25,7 @@
      "texto": "Enlazar, sin desperdiciar y aprendiendo del lugar. El antropólogo Marc Augé llamó «no lugar» al espacio que no es de identidad, ni de relación, ni de historia: el proyecto convierte ese vacío en un lugar donde la arquitectura facilita el encuentro"
     },
     {
-     "titulo": "LINK, LEAN & LEARN",
-     "texto": "Enlazar, sin desperdiciar y aprendiendo del lugar. El antropólogo Marc Augé llamó «no lugar» al espacio que no es de identidad, ni de relación, ni de historia: el proyecto convierte ese vacío en un lugar donde la arquitectura facilita el encuentro"
-    },
-    {
-     "titulo": "SIN UNA ÚNICA PUERTA",
+     "titulo": "SIN UNA UNICA PUERTA",
      "texto": "Como una plaza, el conjunto se puede cruzar desde el parque, desde la calle o desde el futuro centro de salud. Cada recorrido es una ocasión de encuentro"
     }
    ],
@@ -95,7 +91,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/ccbetera/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 900
     },
     {
      "tipo": "foto",
@@ -116,7 +114,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/ccbetera/video-2.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1120,
+     "h": 832
     },
     {
      "tipo": "foto",
@@ -137,7 +137,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/ccbetera/video-3.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1120,
+     "h": 832
     },
     {
      "tipo": "foto",
@@ -158,12 +160,16 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/ccbetera/video-4.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 900
     },
     {
      "tipo": "video",
      "src": "/media/proyectos/ccbetera/video-5.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1120,
+     "h": 832
     },
     {
      "tipo": "foto",
@@ -176,7 +182,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/ccbetera/video-6.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 900
     }
    ],
    "croquis": [],
@@ -213,19 +221,19 @@
     "estado": "Built",
     "tipo": "New build",
     "superficie": "3,307 m²",
-    "cliente": "Bétera City Council",
-    "lema": "FROM «NON-PLACE» TO MEETING POINT",
+    "cliente": "Bétera Town Council",
+    "lema": "FROM “NON-PLACE” TO MEETING POINT",
     "destacado": false,
     "entradilla": "A civic and administrative centre for the south of Bétera, an area with no identity and no relationship with the rest of the town. Four volumes —services, administration and local police, a multipurpose hall, and a library with study rooms— open onto squares and boulevards that anyone can walk through",
     "caso": {
      "paraQuien": "Residents of the south of Bétera and the municipal and local police staff",
-     "reto": "A «non-place»: an empty plot between fences and buildings with no identity, cut off from the town and forgotten by its residents",
+     "reto": "A “non-place”: an empty plot between fences and buildings with no identity, cut off from the town and forgotten by its residents",
      "queCambio": "A lively place with real amenities: squares and boulevards crossed every day, a library and study rooms, an assembly hall and municipal services, all in one open complex"
     },
     "bloques": [
      {
       "titulo": "LINK, LEAN & LEARN",
-      "texto": "Connecting, wasting nothing and learning from the place. The anthropologist Marc Augé called a «non-place» any space that is not one of identity, relationship or history: the project turns that void into a place where architecture makes encounters happen"
+      "texto": "Connecting, wasting nothing and learning from the place. The anthropologist Marc Augé called a “non-place” any space that is not one of identity, relationship or history: the project turns that void into a place where architecture makes encounters happen"
      },
      {
       "titulo": "NOT JUST ONE DOOR",
@@ -317,7 +325,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/esic/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 900
     },
     {
      "tipo": "foto",
@@ -497,7 +507,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/guadalaviar/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1120,
+     "h": 832
     }
    ],
    "croquis": [
@@ -646,7 +658,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/ceipgilet/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1120,
+     "h": 832
     },
     {
      "tipo": "foto",
@@ -675,7 +689,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/ceipgilet/video-2.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1120,
+     "h": 832
     }
    ],
    "croquis": [],
@@ -694,7 +710,7 @@
     "caso": {
      "paraQuien": "Nursery and primary pupils in Gilet and their families, at the foot of the Sierra Calderona",
      "reto": "The school was housed in an old, dark, urban building that turned its back on the mountain right next to it",
-     "queCambio": "A school that brings the mountains closer to the children: a co-educational playground that recreates the surrounding landscape (at Λ E C O's suggestion, two sports courts became one), roofs used as teaching space and awnings for outdoor lessons in the primary playground. It was the first school in the Valencia region with solar panels and air conditioning in its classrooms. Teaching nature in nature, not on the page of a book"
+     "queCambio": "A school that brings the mountains closer to the children: an inclusive playground that recreates the surrounding landscape (at Λ E C O's suggestion, two sports courts became one), roofs used as teaching space and awnings for outdoor lessons in the primary playground. It was the first school in the Valencia region with solar panels and air conditioning in its classrooms. Teaching nature in nature, not on the page of a book"
     },
     "bloques": [
      {
@@ -723,13 +739,13 @@
    "destacado": true,
    "entradilla": "Rehabilitación energética del Ayuntamiento de Santa Pola con el estándar Passivhaus para edificios existentes, EnerPHit, del Passive House Institute. Una nueva envolvente continua, aislada y hermética, carpinterías de altas prestaciones, voladizos que protegen del sol, cubiertas verdes y ventilación con recuperación de calor apoyada en energía fotovoltaica",
    "caso": {
-    "paraQuien": "Personal municipal y vecinos que acuden cada día al Ayuntamiento de Santa Pola",
+    "paraQuien": "Personal municipal y vecinos que usan el Ayuntamiento de Santa Pola",
     "reto": "Un edificio de los años setenta en el que no se podía estar por el calor y que, teniendo el mar delante, no lo veía: fachadas sin aislamiento, ventanas pequeñas y persianas siempre bajadas",
     "queCambio": "Un edificio Passivhaus con grandes ventanas protegidas por voladizos estructurales que abren vistas al mar sin dejar pasar el calor. Confort real en el puesto de trabajo y en la atención a la ciudadanía, con una demanda de energía mínima"
    },
    "bloques": [
     {
-     "titulo": "PASSIVHAUS, PASO A PASO",
+     "titulo": "LOS CINCO PRINCIPIOS PASSIVHAUS",
      "texto": "Aislamiento continuo sin puentes térmicos, hermeticidad, carpinterías de altas prestaciones, protección solar fija y ventilación mecánica con recuperación de calor. Los cinco principios del estándar aplicados a un edificio público"
     }
    ],
@@ -803,7 +819,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/spayto/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 900
     },
     {
      "tipo": "foto",
@@ -832,7 +850,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/spayto/video-2.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 2840
     },
     {
      "tipo": "foto",
@@ -869,18 +889,18 @@
     "estado": "Under construction",
     "tipo": "Passivhaus EnerPHit energy retrofit",
     "superficie": "2,734 m²",
-    "cliente": "Santa Pola City Council",
+    "cliente": "Santa Pola Town Council",
     "lema": "A PASSIVHAUS TOWN HALL FACING THE SEA",
     "destacado": false,
     "entradilla": "An energy retrofit of Santa Pola Town Hall to EnerPHit, the Passivhaus standard for existing buildings set by the Passive House Institute. A new continuous, insulated and airtight envelope, high-performance windows, overhangs that keep out the sun, green roofs and heat-recovery ventilation backed by solar power",
     "caso": {
-     "paraQuien": "Council staff and the residents who come to Santa Pola Town Hall every day",
+     "paraQuien": "Council staff and the residents who use Santa Pola Town Hall",
      "reto": "A 1970s building that was unbearably hot and that, despite facing the sea, could not see it: uninsulated façades, small windows and blinds always down",
      "queCambio": "A Passivhaus building with large windows sheltered by structural overhangs that open up views of the sea without letting the heat in. Real comfort at every workstation and at the public service desk, with minimal energy demand"
     },
     "bloques": [
      {
-      "titulo": "PASSIVHAUS, STEP BY STEP",
+      "titulo": "THE FIVE PASSIVHAUS PRINCIPLES",
       "texto": "Continuous insulation with no thermal bridges, airtightness, high-performance windows, fixed solar shading and mechanical ventilation with heat recovery. The five principles of the standard applied to a public building"
      }
     ]
@@ -897,7 +917,7 @@
    "tipo": "Obra nueva",
    "superficie": "10.918 m²",
    "cliente": "Ayuntamiento de Alfafar",
-   "lema": "CUIDAR TAMBIÉN DESDE LA ARQUITECTURA",
+   "lema": "CUIDAR TAMBIEN DESDE LA ARQUITECTURA",
    "destacado": true,
    "entradilla": "Residencia y centro de día para personas mayores dependientes. El edificio se organiza alrededor de un jardín interior y, tras la DANA de 2024, el proyecto se revisó para incorporar medidas de resiliencia frente a inundaciones",
    "caso": {
@@ -949,7 +969,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/rmalfafar/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1096,
+     "h": 730
     }
    ],
    "croquis": [],
@@ -961,14 +983,14 @@
     "estado": "In development",
     "tipo": "New build",
     "superficie": "10,918 m²",
-    "cliente": "Alfafar City Council",
+    "cliente": "Alfafar Town Council",
     "lema": "CARING THROUGH ARCHITECTURE TOO",
     "destacado": false,
     "entradilla": "A residential and day care centre for dependent older people. The building is organised around an inner garden and, after the October 2024 floods in Valencia, the project was revised to build in resilience against flooding",
     "caso": {
      "paraQuien": "90 dependent older people in residential care and 50 in day care, their families and the professionals who look after them",
      "reto": "The project was under construction when the floods of 29 October 2024 struck: the basement of the care home was flooded. Building could not simply carry on as if nothing had happened",
-     "queCambio": "The project was revised with the City Council: the ground floor is raised by 0.50 m with ramped access, parking moves to ground level, essential services and intensive-care rooms move up to the first floor, and an evacuation route to a safe area is created. New shared terraces and a garden as a meeting place turn the building into a climate shelter"
+     "queCambio": "The project was revised with the Town Council: the ground floor is raised by 0.50 m with ramped access, parking moves to ground level, essential services and intensive-care rooms move up to the first floor, and an evacuation route to a safe area is created. New shared terraces and a garden as a meeting place turn the building into a climate shelter"
     },
     "bloques": [
      {
@@ -1077,7 +1099,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/vilaragut4/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 900
     },
     {
      "tipo": "foto",
@@ -1186,7 +1210,7 @@
    "tipo": "Obra nueva",
    "superficie": "11.725 m²",
    "cliente": "Aranco Sistemas de Embalaje",
-   "lema": "UNA PLAZA EN MEDIO DE LA FÁBRICA",
+   "lema": "UNA PLAZA EN MEDIO DE LA FABRICA",
    "destacado": true,
    "entradilla": "Planta industrial y oficinas para Aranco. Dos edificios de oficinas se unen por una plaza arbolada con pérgolas: trabajo de concentración, atención y descanso tienen su propio lugar, siempre con luz natural",
    "caso": {
@@ -1201,7 +1225,7 @@
     },
     {
      "titulo": "LA FORMA DEL PROCESO",
-     "texto": "Las geometrías curvas del edificio de oficinas evocan el bobinado del film que fabrica la empresa y ordenan los departamentos según su actividad"
+     "texto": "Las geometrías curvas de los edificios de oficinas evocan el bobinado del film que fabrica la empresa y ordenan los departamentos según su actividad"
     },
     {
      "titulo": "ESPACIOS PARA PARAR",
@@ -1366,7 +1390,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/aranco/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1120,
+     "h": 832
     },
     {
      "tipo": "foto",
@@ -1387,7 +1413,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/aranco/video-2.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1120,
+     "h": 832
     },
     {
      "tipo": "foto",
@@ -1424,7 +1452,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/aranco/video-3.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 832,
+     "h": 1120
     },
     {
      "tipo": "foto",
@@ -1437,12 +1467,16 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/aranco/video-4.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1248,
+     "h": 704
     },
     {
      "tipo": "video",
      "src": "/media/proyectos/aranco/video-5.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1280,
+     "h": 720
     }
    ],
    "croquis": [
@@ -1479,14 +1513,15 @@
      },
      {
       "titulo": "THE SHAPE OF THE PROCESS",
-      "texto": "The curved geometry of the office building recalls the reels of film the company produces and arranges the departments according to their activity"
+      "texto": "The curved geometry of the office buildings recalls the reels of film the company produces and arranges the departments according to their activity"
      },
      {
       "titulo": "PLACES TO PAUSE",
       "texto": "A canteen, a multipurpose room and terraces complete the programme: places to be together for those who spend their working day here"
      }
     ]
-   }
+   },
+   "cabeceraClara": true
   },
   {
    "slug": "sepides",
@@ -1542,7 +1577,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/sepides/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 900
     },
     {
      "tipo": "foto",
@@ -1555,7 +1592,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/sepides/video-2.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1504,
+     "h": 640
     },
     {
      "tipo": "foto",
@@ -1573,15 +1612,16 @@
     "lugar": "Madrid",
     "anyo": "",
     "estado": "Built",
-    "tipo": "Comprehensive shell-and-core rehabilitation",
+    "tipo": "Comprehensive shell-and-core refurbishment",
     "superficie": "8,639 m²",
     "cliente": "SEPIDES",
     "lema": "A BUILDING READY FOR ANY USE",
     "destacado": false,
-    "entradilla": "The comprehensive rehabilitation of the building on Calle Velázquez, the former Iberia headquarters within the Campos Velázquez complex. Λ E C O designed and managed the shell-and-core works: structural reinforcement, a new envelope and open-plan floors ready for future uses. The building was later fitted out as the home of IE University's Institute of Technology",
+    "entradilla": "The comprehensive refurbishment of the building on Calle Velázquez, the former Iberia headquarters within the Campos Velázquez complex. Λ E C O designed and managed the shell-and-core works: structural reinforcement, a new envelope and open-plan floors ready for future uses. The building was later fitted out as the home of IE University's Institute of Technology",
     "caso": {},
     "bloques": []
-   }
+   },
+   "cabeceraClara": true
   },
   {
    "slug": "avt",
@@ -1682,7 +1722,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/avt/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 824,
+     "h": 494
     },
     {
      "tipo": "foto",
@@ -1729,13 +1771,14 @@
       "texto": "Open floors, meeting rooms and shared spaces designed for collaborative, technology-driven administrative work"
      }
     ]
-   }
+   },
+   "cabeceraClara": true
   },
   {
    "slug": "ccpaiporta",
    "orden": 11,
    "territorio": "CIVIC",
-   "titulo": "Centro Cultural, biblioteca y escuela de adultos",
+   "titulo": "Centro cultural, biblioteca y escuela de adultos",
    "lugar": "Paiporta (Valencia)",
    "anyo": "2011–2015",
    "estado": "Construido",
@@ -1894,7 +1937,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/ccpaiporta/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 900
     },
     {
      "tipo": "foto",
@@ -1931,7 +1976,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/ccpaiporta/video-2.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 900
     }
    ],
    "croquis": [],
@@ -1943,7 +1990,7 @@
     "estado": "Built",
     "tipo": "New build",
     "superficie": "2,387 m²",
-    "cliente": "Paiporta City Council",
+    "cliente": "Paiporta Town Council",
     "lema": "A LIBRARY FOR ALL AGES",
     "destacado": false,
     "entradilla": "A cultural centre, library and adult school on an urban plot in Paiporta. A transparent building that invites people in and brings together students, families and older people who keep on learning",
@@ -1962,7 +2009,8 @@
       "texto": "The adult school within the complex offers courses and workshops for the town's older residents"
      }
     ]
-   }
+   },
+   "cabeceraClara": true
   },
   {
    "slug": "sevasa",
@@ -1977,7 +2025,7 @@
    "cliente": "SEVASA · Sociedad de Estiba del Puerto de Valencia",
    "lema": "UNA PLAZA PARA LOS ESTIBADORES",
    "destacado": false,
-   "entradilla": "Edificio de servicios para los estibadores del Puerto de Valencia: contratación y comedor en planta baja, vestuarios en planta primera. Ambos volúmenes se unen bajo un gran porche de cuadrícula de hormigón que funciona como plaza de reunión y asamblea",
+   "entradilla": "Edificio de servicios para los estibadores del Puerto de Valencia: contratación y comedor en planta baja, vestuarios en planta primera. Dos volúmenes se unen bajo un gran porche de cuadrícula de hormigón que funciona como plaza de reunión y asamblea",
    "caso": {},
    "bloques": [
     {
@@ -1985,7 +2033,7 @@
      "texto": "Hormigón visto, acero galvanizado y vidrio: una construcción robusta, fácil de mantener y fiel al carácter del puerto"
     },
     {
-     "titulo": "LUZ A TRAVÉS DE LA ESTRUCTURA",
+     "titulo": "LUZ A TRAVES DE LA ESTRUCTURA",
      "texto": "La retícula de vigas, abierta al cielo, filtra el sol y dibuja sombras cambiantes sobre el espacio común"
     }
    ],
@@ -2043,7 +2091,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/sevasa/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1200,
+     "h": 750
     },
     {
      "tipo": "foto",
@@ -2108,7 +2158,7 @@
    "slug": "tbs",
    "orden": 13,
    "territorio": "WORK",
-   "titulo": "Terminal de contenedores TBS+SDS",
+   "titulo": "Terminal de contenedores TBS + SDS",
    "lugar": "Puerto de Valencia",
    "anyo": "2015–2017",
    "estado": "Construido",
@@ -2158,7 +2208,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/tbs/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 878
     },
     {
      "tipo": "foto",
@@ -2180,13 +2232,13 @@
    "croquis": [],
    "antes": [],
    "en": {
-    "titulo": "TBS+SDS container terminal",
+    "titulo": "TBS + SDS container terminal",
     "lugar": "Port of Valencia",
     "anyo": "",
     "estado": "Built",
     "tipo": "New build",
     "superficie": "50,268 m²",
-    "cliente": "UTE TBS + SDS",
+    "cliente": "TBS + SDS joint venture (UTE)",
     "lema": "PORT INFRASTRUCTURE",
     "destacado": false,
     "entradilla": "An empty-container terminal at the Port of Valencia: a storage yard, a warehouse and service spaces for daily logistics operations",
@@ -2625,7 +2677,25 @@
       ]
      }
     ]
-   }
+   },
+   "despues": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/07.jpg",
+     "m": "/media/proyectos/ford/07-m.jpg",
+     "w": 2600,
+     "h": 1446,
+     "alt": "fachada conservada con el jardín detrás"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/02.jpg",
+     "m": "/media/proyectos/ford/02-m.jpg",
+     "w": 2600,
+     "h": 1237,
+     "alt": "puestos de trabajo junto al jardín interior"
+    }
+   ]
   },
   {
    "slug": "danza",
@@ -2694,7 +2764,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/danza/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 900
     },
     {
      "tipo": "foto",
@@ -2747,14 +2819,14 @@
    "slug": "pisbeni",
    "orden": 16,
    "territorio": "CIVIC",
-   "titulo": "Piscina municipal climatizada · edificio cero emisiones",
+   "titulo": "Piscina municipal climatizada · edificio de cero emisiones",
    "lugar": "El Poble Nou de Benitatxell (Alicante)",
    "anyo": "2026",
    "estado": "En desarrollo",
    "tipo": "Renovación profunda · edificio de cero emisiones",
    "superficie": "780 m²",
    "cliente": "Ayuntamiento de El Poble Nou de Benitatxell",
-   "lema": "UNA CUBIERTA QUE CONTINÚA EL PAISAJE",
+   "lema": "UNA CUBIERTA QUE CONTINUA EL PAISAJE",
    "destacado": true,
    "entradilla": "Renovación en profundidad de la piscina municipal climatizada para convertirla en un edificio de cero emisiones. Se conserva el vaso y se sustituye toda la envolvente: una cubierta ajardinada en bancales curvos, que recuerdan las terrazas de cultivo de la Marina Alta, se prolonga en porches y puede servir de graderío para el campo de fútbol vecino",
    "caso": {
@@ -2818,7 +2890,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/pisbeni/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 788
     },
     {
      "tipo": "foto",
@@ -2831,7 +2905,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/pisbeni/video-2.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 684
     },
     {
      "tipo": "foto",
@@ -2876,14 +2952,14 @@
     "estado": "In development",
     "tipo": "Deep renovation · zero-emission building",
     "superficie": "780 m²",
-    "cliente": "El Poble Nou de Benitatxell City Council",
+    "cliente": "El Poble Nou de Benitatxell Town Council",
     "lema": "A ROOF THAT CONTINUES THE LANDSCAPE",
     "destacado": false,
     "entradilla": "A deep renovation of the indoor municipal swimming pool to turn it into a zero-emission building. The pool basin is kept and the entire envelope is replaced: a green roof of curved terraces, echoing the farming terraces of the Marina Alta, extends into porches and can double as stands for the neighbouring football pitch",
     "caso": {
      "paraQuien": "Residents of all ages who swim, learn or recover at the municipal pool, and those who watch matches on the pitch next door",
-     "reto": "A hall roofed with uninsulated polycarbonate, windows without thermal breaks and gas heating: an E rating for emissions and 96 % of its energy coming from fossil fuels",
-     "queCambio": "A very high-performance envelope built to Passivhaus criteria, geothermal energy for the pool and the hall, air-source heat pumps for the changing rooms, heat-recovery ventilation and solar power. The project cuts primary energy use by more than 80 % and eliminates fossil fuels"
+     "reto": "A hall roofed with uninsulated polycarbonate, windows without thermal breaks and gas heating: an E rating for emissions and 96% of its energy coming from fossil fuels",
+     "queCambio": "A very high-performance envelope built to Passivhaus criteria, geothermal energy for the pool and the hall, air-source heat pumps for the changing rooms, heat-recovery ventilation and solar power. The project cuts primary energy use by more than 80% and eliminates fossil fuels"
     },
     "bloques": [
      {
@@ -2984,7 +3060,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/adventistas/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1254,
+     "h": 1254
     },
     {
      "tipo": "foto",
@@ -3082,7 +3160,7 @@
    "tipo": "Obra nueva",
    "superficie": "",
    "cliente": "Promoción privada",
-   "lema": "UN JARDÍN PARA LOS MÁS PEQUEÑOS",
+   "lema": "UN JARDIN PARA LOS MAS PEQUEÑOS",
    "destacado": false,
    "entradilla": "Escuela infantil de primer ciclo completo, de 0 a 3 años, en una sola planta y sin cambios de nivel. Las aulas se abren a un patio-jardín central con arbolado, para que los más pequeños vivan el exterior como una prolongación natural del aula",
    "caso": {
@@ -3134,7 +3212,9 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/ceijardin/video-1.mp4",
-     "alt": ""
+     "alt": "",
+     "w": 1600,
+     "h": 940
     },
     {
      "tipo": "foto",
@@ -3281,27 +3361,37 @@
     {
      "tipo": "video",
      "src": "/media/proyectos/llivia/video-1.mp4",
-     "alt": "Pabellón de la piscina con nieve"
+     "alt": "Pabellón de la piscina con nieve",
+     "w": 1120,
+     "h": 832
     },
     {
      "tipo": "video",
      "src": "/media/proyectos/llivia/video-2.mp4",
-     "alt": "Exterior del centro termolúdico en verano"
+     "alt": "Exterior del centro termolúdico en verano",
+     "w": 1120,
+     "h": 832
     },
     {
      "tipo": "video",
      "src": "/media/proyectos/llivia/video-3.mp4",
-     "alt": "Llívia con nieve"
+     "alt": "Llívia con nieve",
+     "w": 1120,
+     "h": 832
     },
     {
      "tipo": "video",
      "src": "/media/proyectos/llivia/video-4.mp4",
-     "alt": "Exterior del centro termolúdico con nieve"
+     "alt": "Exterior del centro termolúdico con nieve",
+     "w": 1120,
+     "h": 832
     },
     {
      "tipo": "video",
      "src": "/media/proyectos/llivia/video-5.mp4",
-     "alt": "Interior de la piscina bajo la cubierta de madera"
+     "alt": "Interior de la piscina bajo la cubierta de madera",
+     "w": 1120,
+     "h": 832
     }
    ],
    "croquis": [],
@@ -3459,56 +3549,58 @@
     "tipo": "foto",
     "src": "/media/inicio/03.jpg",
     "m": "/media/inicio/03-m.jpg",
+    "w": 2600,
+    "h": 1463
+   },
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/04.jpg",
+    "m": "/media/inicio/04-m.jpg",
     "w": 1671,
     "h": 941
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/04.mp4",
-    "poster": "/media/inicio/04-poster.jpg"
+    "src": "/media/inicio/05.mp4",
+    "poster": "/media/inicio/05-poster.jpg"
    },
    {
     "tipo": "foto",
-    "src": "/media/inicio/05.jpg",
-    "m": "/media/inicio/05-m.jpg",
+    "src": "/media/inicio/06.jpg",
+    "m": "/media/inicio/06-m.jpg",
     "w": 2390,
     "h": 1792
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/06.mp4",
-    "poster": "/media/inicio/06-poster.jpg"
+    "src": "/media/inicio/07.mp4",
+    "poster": "/media/inicio/07-poster.jpg"
    },
    {
     "tipo": "foto",
-    "src": "/media/inicio/07.jpg",
-    "m": "/media/inicio/07-m.jpg",
+    "src": "/media/inicio/08.jpg",
+    "m": "/media/inicio/08-m.jpg",
     "w": 2400,
     "h": 1351
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/08.mp4",
-    "poster": "/media/inicio/08-poster.jpg"
+    "src": "/media/inicio/09.mp4",
+    "poster": "/media/inicio/09-poster.jpg"
    },
    {
     "tipo": "foto",
-    "src": "/media/inicio/09.jpg",
-    "m": "/media/inicio/09-m.jpg",
-    "w": 1672,
-    "h": 941
-   },
-   {
-    "tipo": "video",
-    "src": "/media/inicio/10.mp4",
-    "poster": "/media/inicio/10-poster.jpg"
+    "src": "/media/inicio/10.jpg",
+    "m": "/media/inicio/10-m.jpg",
+    "w": 2600,
+    "h": 1237
    },
    {
     "tipo": "foto",
     "src": "/media/inicio/11.jpg",
     "m": "/media/inicio/11-m.jpg",
-    "w": 2400,
-    "h": 1203
+    "w": 1672,
+    "h": 941
    },
    {
     "tipo": "video",
@@ -3520,31 +3612,43 @@
     "src": "/media/inicio/13.jpg",
     "m": "/media/inicio/13-m.jpg",
     "w": 2400,
-    "h": 1599
-   },
-   {
-    "tipo": "foto",
-    "src": "/media/inicio/14.jpg",
-    "m": "/media/inicio/14-m.jpg",
-    "w": 1857,
-    "h": 847
+    "h": 1203
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/15.mp4",
-    "poster": "/media/inicio/15-poster.jpg"
+    "src": "/media/inicio/14.mp4",
+    "poster": "/media/inicio/14-poster.jpg"
+   },
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/15.jpg",
+    "m": "/media/inicio/15-m.jpg",
+    "w": 2400,
+    "h": 1599
    },
    {
     "tipo": "foto",
     "src": "/media/inicio/16.jpg",
     "m": "/media/inicio/16-m.jpg",
+    "w": 1857,
+    "h": 847
+   },
+   {
+    "tipo": "video",
+    "src": "/media/inicio/17.mp4",
+    "poster": "/media/inicio/17-poster.jpg"
+   },
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/18.jpg",
+    "m": "/media/inicio/18-m.jpg",
     "w": 2400,
     "h": 1351
    },
    {
     "tipo": "foto",
-    "src": "/media/inicio/17.jpg",
-    "m": "/media/inicio/17-m.jpg",
+    "src": "/media/inicio/19.jpg",
+    "m": "/media/inicio/19-m.jpg",
     "w": 2400,
     "h": 1297
    }

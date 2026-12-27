@@ -800,3 +800,22 @@ html[lang="en"] .cita::before { content: "“"; } html[lang="en"] .cita::after {
 .paso__titulo { display: block; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.2; }
 .paso__texto div > p { margin: 0; font-size: 16px; line-height: 1.5; max-width: 34em; }
 @media (max-width: 760px) { .pasos__lista { grid-template-columns: 1fr; } }
+
+/* v19 · revisión de diciembre de 2026 */
+.cifra__v { text-transform: none; white-space: nowrap; }                                  /* m² en minúscula y sin partirse */
+.ad__fotos--pila { gap: 8px; }
+.foto--panoramica { overflow-x: auto; }
+@media (max-width: 760px) {
+  .cifra__v { font-size: clamp(26px, 8.4vw, 40px); }
+  .ficha__cifras { flex-wrap: wrap; }
+  .foto--panoramica img { width: auto; max-width: none; height: 150px; }                   /* las secciones largas se deslizan con el dedo */
+}
+.territorios .territorio { text-align: left; }
+.bloque__cab:has(.titulo-xl) { margin-bottom: clamp(24px, 3vw, 44px); }
+.cab-pagina__nota { max-width: 40em; margin: 22px auto 0; }
+.cabecera--ficha .cabecera__logo { opacity: 1; pointer-events: auto; }                       /* fichas con foto oscura arriba: logotipo y menú en blanco */
+
+/* v20 · los rótulos en mayúsculas que quedaban en Fira Sans pasan a la tipografía propia (mayúsculas sin tilde) */
+.tarjeta__titulo, .tarjeta__datos, .formulario label, .formulario legend, .noes th { font-family: "AECO HIA", "Fira Sans", sans-serif; }
+.tarjeta__titulo { font-weight: 700; letter-spacing: .04em; }
+.tarjeta__datos { font-weight: 400; color: #fff; }

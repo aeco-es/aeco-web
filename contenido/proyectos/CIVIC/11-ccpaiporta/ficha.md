@@ -1,5 +1,5 @@
 ---
-titulo: "Centro Cultural, biblioteca y escuela de adultos"
+titulo: "Centro cultural, biblioteca y escuela de adultos"
 lugar: "Paiporta (Valencia)"
 anyo: "2011–2015"
 estado: "Construido"   # Construido · En obra · En desarrollo · Proyecto

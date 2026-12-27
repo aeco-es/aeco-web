@@ -8,6 +8,7 @@ superficie: "7.189 m²"
 cliente: "Ford España · con ARIN Ingenieros Consultores"
 destacado: no   # si = sale en la portada de la web
 publicar: si   # no = cuarentena, el proyecto no sale en la web
+despues: "07, 02"   # fotos de «Lo que mejora», por su número (si falta, sale la segunda foto)
 lema: "UN MOTOR PARA PERSONAS"
 ---
 

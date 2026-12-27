@@ -17,7 +17,7 @@ Nursery and primary pupils in Gilet and their families, at the foot of the Sierr
 The school was housed in an old, dark, urban building that turned its back on the mountain right next to it.
 
 ## What changed
-A school that brings the mountains closer to the children: a co-educational playground that recreates the surrounding landscape (at Λ E C O's suggestion, two sports courts became one), roofs used as teaching space and awnings for outdoor lessons in the primary playground. It was the first school in the Valencia region with solar panels and air conditioning in its classrooms. Teaching nature in nature, not on the page of a book.
+A school that brings the mountains closer to the children: an inclusive playground that recreates the surrounding landscape (at Λ E C O's suggestion, two sports courts became one), roofs used as teaching space and awnings for outdoor lessons in the primary playground. It was the first school in the Valencia region with solar panels and air conditioning in its classrooms. Teaching nature in nature, not on the page of a book.
 
 ## PASSIVE STRATEGIES FIRST
 Careful orientation, solar protection and natural cross-ventilation, backed by mechanical ventilation powered by solar energy to keep the school comfortable in every season.

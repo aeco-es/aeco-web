@@ -18,7 +18,7 @@
   ],
   "inicio": {
     "titular": "",
-    "intro": "Pensamos en quien va a aprender, trabajar, utilizar o cuidar en ese espacio, y cada decisión del proyecto se mide por lo que mejora su día a día",
+    "intro": "Pensamos en quien va a aprender, trabajar, convivir o cuidar en cada espacio, y cada decisión del proyecto se mide por lo que mejora su día a día",
     "porque": [
       {
         "titulo": "A medida, no de catálogo",
@@ -61,7 +61,7 @@
         "Plan director del centro",
         "Proyecto y dirección de obra",
         "Adaptación climática de aulas y patios",
-        "Tramitación ante administración y Conselleria"
+        "Tramitación ante la Administración y la Conselleria"
       ]
     },
     "WORK": {
@@ -282,7 +282,7 @@
         },
         {
           "titulo": "Dirección de obra",
-          "texto": "Arquitectos técnicos que llevan el proyecto a la obra, controlan la calidad, los costes y la seguridad."
+          "texto": "Arquitectos técnicos que llevan el proyecto a la obra y controlan la calidad, los costes y la seguridad."
         },
         {
           "titulo": "Equipo técnico",

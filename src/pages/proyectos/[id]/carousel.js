@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import Head from "next/head";
 import { useRouter } from "next/router";
 import LoadingScreen from "@/components/loadingScreen/loadingScreen";
 import styles from "./carousel.module.css";
@@ -323,13 +322,6 @@ export default function ProyectoCarousel() {
 
   return (
     <>
-      {/* Hint the browser to connect early to the image origin */}
-      {images?.[0] && (
-        <Head>
-          <link rel="preconnect" href={new URL(images[0]).origin} crossOrigin="anonymous" />
-          <link rel="dns-prefetch" href={new URL(images[0]).origin} />
-        </Head>
-      )}
       <main
       className={styles.container}
       style={{ backgroundColor: isWhiteBG ? '#fff' : '#000' }}

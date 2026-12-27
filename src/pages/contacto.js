@@ -36,7 +36,7 @@ export default function Contacto() {
         <TituloXL texto={U.menu.contacto.toUpperCase()} as="h1" />
         <p className="cab-pagina__sub">{U.contactoSub}</p>
         <p className="entradilla">{U.contactoEntradilla}</p>
-        <p>{v1}<strong>{v2}</strong>{v3}</p>
+        <p className="cab-pagina__nota">{v1}<strong>{v2}</strong>{v3}</p>
       </section>
 
       <section className="bloque dos">

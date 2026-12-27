@@ -13,7 +13,7 @@ lema: "UN AYUNTAMIENTO PASSIVHAUS FRENTE AL MAR"
 Rehabilitación energética del Ayuntamiento de Santa Pola con el estándar Passivhaus para edificios existentes, EnerPHit, del Passive House Institute. Una nueva envolvente continua, aislada y hermética, carpinterías de altas prestaciones, voladizos que protegen del sol, cubiertas verdes y ventilación con recuperación de calor apoyada en energía fotovoltaica.
 
 ## Para quién
-Personal municipal y vecinos que acuden cada día al Ayuntamiento de Santa Pola.
+Personal municipal y vecinos que usan el Ayuntamiento de Santa Pola.
 
 ## El reto
 Un edificio de los años setenta en el que no se podía estar por el calor y que, teniendo el mar delante, no lo veía: fachadas sin aislamiento, ventanas pequeñas y persianas siempre bajadas.
@@ -21,5 +21,5 @@ Un edificio de los años setenta en el que no se podía estar por el calor y que
 ## Qué cambió
 Un edificio Passivhaus con grandes ventanas protegidas por voladizos estructurales que abren vistas al mar sin dejar pasar el calor. Confort real en el puesto de trabajo y en la atención a la ciudadanía, con una demanda de energía mínima.
 
-## PASSIVHAUS, PASO A PASO
+## LOS CINCO PRINCIPIOS PASSIVHAUS
 Aislamiento continuo sin puentes térmicos, hermeticidad, carpinterías de altas prestaciones, protección solar fija y ventilación mecánica con recuperación de calor. Los cinco principios del estándar aplicados a un edificio público.

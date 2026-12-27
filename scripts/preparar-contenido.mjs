@@ -43,6 +43,16 @@ async function imagen(src, destSinExt) {
   return { w: o ? meta.height : meta.width, h: o ? meta.width : meta.height };
 }
 
+// ¿La franja de arriba de la imagen es oscura? Entonces el logotipo y el menú van en blanco sobre ella
+async function arribaOscura(file) {
+  try {
+    const m = await sharp(file).metadata();
+    const { data } = await sharp(file).extract({ left: 0, top: 0, width: m.width, height: Math.max(1, Math.round(m.height * 0.14)) }).greyscale().resize(60, 8, { fit: "fill" }).raw().toBuffer({ resolveWithObject: true });
+    const v = [...data]; const media = v.reduce((a, b) => a + b, 0) / v.length;
+    return media < 118;
+  } catch { return false; }
+}
+
 // Vídeos: se convierten a MP4 (H.264, 1920 px, sin sonido) para que se vean en cualquier navegador.
 // Si el ordenador que compila no tiene ffmpeg, se copian tal cual (sirven .mp4 y .webm).
 function video(src, dest) {
@@ -52,6 +62,11 @@ function video(src, dest) {
   } catch {
     fs.copyFileSync(src, dest);
   }
+  // Medidas del vídeo: reservan su hueco en la página y distinguen los verticales
+  try {
+    const [w, h] = execFileSync("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", dest]).toString().trim().split(",").map(Number);
+    return w && h ? { w, h } : {};
+  } catch { return {}; }
 }
 
 // Estilo Λ E C O: cada texto (y cada párrafo) termina sin punto
@@ -86,7 +101,7 @@ function leerFicha(file) {
   return {
     titulo: s(data.titulo), lugar: s(data.lugar), anyo: s(data.anyo), estado: s(data.estado) || "Construido",
     tipo: s(data.tipo), superficie: s(data.superficie), cliente: s(data.cliente), lema: pendiente(s(data.lema)) ? "" : sinPunto(s(data.lema)),
-    destacado: si(data.destacado), entradilla: pendiente(entradilla) ? "" : sinPuntos(entradilla), caso, bloques, ...(pasos.length ? { pasos } : {}),
+    despuesNum: (s(data.despues).match(/\d+/g) || []).map(Number), destacado: si(data.destacado), entradilla: pendiente(entradilla) ? "" : sinPuntos(entradilla), caso, bloques, ...(pasos.length ? { pasos } : {}),
   };
 }
 
@@ -121,14 +136,24 @@ async function main() {
         } else {
           nv += 1;
           const src = `/media/proyectos/${slug}/video-${nv}.mp4`;
-          video(path.join(dir, f), path.join(MEDIA, "proyectos", slug, `video-${nv}.mp4`));
-          galeria.push({ tipo: "video", src, alt });
+          const dim = video(path.join(dir, f), path.join(MEDIA, "proyectos", slug, `video-${nv}.mp4`));
+          galeria.push({ tipo: "video", src, ...dim, alt });
         }
       }
       const en = fs.existsSync(path.join(dir, "ficha.en.md")) ? leerFicha(path.join(dir, "ficha.en.md")) : null;
       const ficha = leerFicha(path.join(dir, "ficha.md"));
       for (const x of [ficha, en]) for (const g of x?.pasos || []) for (const it of g.items) it.foto = porNumero[it.foto] || null;
-      proyectos.push({ slug, orden, territorio, ...ficha, fotos, galeria, croquis, antes, en });
+      const { despuesNum, ...datos } = ficha;
+      if (en) delete en.despuesNum;
+      const despues = despuesNum.map((n) => porNumero[n]).filter(Boolean);
+      const primera = galeria[0];
+      let clara = false;
+      if (primera?.tipo === "foto") clara = await arribaOscura(path.join(RAIZ, "public", primera.src));
+      else if (primera) {
+        const cuadro = path.join(MEDIA, "proyectos", slug, "_cuadro.jpg");
+        try { execFileSync("ffmpeg", ["-v", "error", "-y", "-i", path.join(RAIZ, "public", primera.src), "-frames:v", "1", cuadro]); clara = await arribaOscura(cuadro); fs.rmSync(cuadro, { force: true }); } catch {}
+      }
+      proyectos.push({ slug, orden, territorio, ...datos, fotos, galeria, croquis, antes, ...(despues.length ? { despues } : {}), ...(clara ? { cabeceraClara: true } : {}), en });
     }
   }
   proyectos.sort((a, b) => a.orden - b.orden);

@@ -4,7 +4,7 @@ lugar: "Paiporta (Valencia)"
 estado: "Built"
 tipo: "New build"
 superficie: "2,387 m²"
-cliente: "Paiporta City Council"
+cliente: "Paiporta Town Council"
 lema: "A LIBRARY FOR ALL AGES"
 ---
 

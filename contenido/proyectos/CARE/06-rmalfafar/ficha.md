@@ -7,7 +7,7 @@ tipo: "Obra nueva"
 superficie: "10.918 m²"
 cliente: "Ayuntamiento de Alfafar"
 destacado: si   # si = sale en la portada de la web
-lema: "CUIDAR TAMBIÉN DESDE LA ARQUITECTURA"
+lema: "CUIDAR TAMBIEN DESDE LA ARQUITECTURA"
 ---
 
 Residencia y centro de día para personas mayores dependientes. El edificio se organiza alrededor de un jardín interior y, tras la DANA de 2024, el proyecto se revisó para incorporar medidas de resiliencia frente a inundaciones.

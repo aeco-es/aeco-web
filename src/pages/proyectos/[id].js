@@ -13,21 +13,25 @@ export async function getStaticProps({ params }) {
 }
 
 function Foto({ f, titulo, prioridad, className = "" }) {
+  const { lang } = useI18n();
   if (!f) return null;
   if (f.tipo === "video") {
     return (
-      <figure className={`foto ${className}`}>
+      <figure className={`foto ${f.h > f.w ? "foto--vertical" : ""} ${className}`}>
         {/* Solo para ver: arranca solo, en bucle, sin controles ni pantalla completa */}
-        <video className="video-fijo" src={f.src} autoPlay muted loop playsInline preload="auto" disablePictureInPicture controlsList="nodownload nofullscreen noremoteplayback" tabIndex={-1} aria-hidden="true" onContextMenu={(e) => e.preventDefault()} />
+        <video className="video-fijo" src={f.src} width={f.w} height={f.h} autoPlay muted loop playsInline preload="auto" disablePictureInPicture controlsList="nodownload nofullscreen noremoteplayback" tabIndex={-1} aria-hidden="true" onContextMenu={(e) => e.preventDefault()} />
       </figure>
     );
   }
   return (
-    <figure className={`foto ${f.h > f.w ? "foto--vertical" : ""} ${className}`}>
-      <img src={f.src} srcSet={`${f.m} 1400w, ${f.src} 2000w`} sizes="(max-width: 900px) 100vw, 80vw" alt={f.alt || titulo} width={f.w} height={f.h} loading={prioridad ? "eager" : "lazy"} decoding="async" />
+    <figure className={`foto ${f.h > f.w ? "foto--vertical" : f.w > f.h * 4 ? "foto--panoramica" : ""} ${className}`}>
+      <img src={f.src} srcSet={`${f.m} 1400w, ${f.src} 2000w`} sizes="(max-width: 900px) 100vw, 80vw" alt={(lang === "es" && f.alt) || titulo} width={f.w} height={f.h} loading={prioridad ? "eager" : "lazy"} decoding="async" />
     </figure>
   );
 }
+
+// Descripción para buscadores: hasta 155 caracteres, sin cortar palabras
+const resumen = (t) => (t.length <= 155 ? t : t.slice(0, 154).replace(/\s+\S*$/, "").replace(/[\s,;:.·—-]+$/, "") + "…");
 
 export default function Proyecto({ slug }) {
   const { lang, T, U } = useI18n();
@@ -44,24 +48,24 @@ export default function Proyecto({ slug }) {
   const conAntes = antes.length > 0;
   // Con imágenes del estado previo, el reto y lo que cambió se cuentan en «Antes y después»
   const caso = [[U.paraQuien, p.caso.paraQuien], ...(conAntes ? [] : [[U.reto, p.caso.reto], [U.queCambio, p.caso.queCambio]])].filter(([, v]) => v);
-  const despues = p.fotos.find((f, n) => n > 0 && f.w >= f.h) || portada;
-  // Pasos ilustrados («### » en la ficha): sus fotos, y la de «Después», no se repiten en la galería
+  const despues = p.despues?.length ? p.despues : [p.fotos.find((f, n) => n > 0 && f.w >= f.h) || portada].filter(Boolean);
+  // Las fotos de los pasos ilustrados («### » en la ficha) y las de «Lo que mejora» no se repiten en la galería
   const pasos = p.pasos || [];
-  const usadas = new Set(pasos.length ? [...pasos.flatMap((g) => g.items.map((it) => it.foto?.src)), conAntes && despues?.src] : []);
+  const usadas = new Set([...pasos.flatMap((g) => g.items.map((it) => it.foto?.src)), ...(conAntes ? despues.map((f) => f.src) : [])]);
   const resto = p.galeria.slice(1).filter((f) => !usadas.has(f.src));
 
   const grandes = [[U.anyo, p.anyo || fechaCorta(p, lang)], [U.superficie, p.superficie]].filter(([, v]) => v);
   const otros = [[U.lugar, p.lugar], [U.estado, p.estado], [U.intervencion, p.tipo], [U.cliente, p.cliente]].filter(([, v]) => v);
 
   return (
-    <Layout titulo={p.titulo} descripcion={p.entradilla.slice(0, 155)} imagen={portada?.src}>
+    <Layout titulo={p.titulo} descripcion={resumen(p.entradilla)} imagen={portada?.src} sobreImagen={p.cabeceraClara ? "ficha" : false}>
       <article className="ficha" style={{ "--c": x.color }}>
         {primero && (
           <div className="ficha__portada">
             {primero.tipo === "video" ? (
               <video className="video-fijo" src={primero.src} autoPlay muted loop playsInline preload="auto" disablePictureInPicture controlsList="nodownload nofullscreen noremoteplayback" tabIndex={-1} aria-hidden="true" />
             ) : (
-              <img src={primero.src} srcSet={`${primero.m} 1400w, ${primero.src} 2000w`} sizes="100vw" alt={primero.alt || p.titulo} loading="eager" />
+              <img src={primero.src} srcSet={`${primero.m} 1400w, ${primero.src} 2000w`} sizes="100vw" alt={(lang === "es" && primero.alt) || p.titulo} loading="eager" />
             )}
           </div>
         )}
@@ -124,7 +128,7 @@ export default function Proyecto({ slug }) {
               <Aparece className="ad__col ad__col--despues" style={{ "--i": 1 }}>
                 <h3 className="etiqueta">{U.despues}</h3>
                 {p.caso.queCambio && <p className="ad__texto">{p.caso.queCambio}</p>}
-                {despues && <div className="ad__fotos ad__fotos--1"><img src={despues.m} srcSet={`${despues.m} 1400w, ${despues.src} 2000w`} sizes="(max-width: 900px) 100vw, 50vw" alt={p.titulo} width={despues.w} height={despues.h} loading="lazy" decoding="async" /></div>}
+                {despues.length > 0 && <div className={`ad__fotos ad__fotos--1 ${despues.length > 1 ? "ad__fotos--pila" : ""}`}>{despues.map((f) => <img key={f.src} src={f.m} srcSet={`${f.m} 1400w, ${f.src} 2000w`} sizes="(max-width: 900px) 100vw, 50vw" alt={(lang === "es" && f.alt) || p.titulo} width={f.w} height={f.h} loading="lazy" decoding="async" />)}</div>}
               </Aparece>
             </div>
           </section>

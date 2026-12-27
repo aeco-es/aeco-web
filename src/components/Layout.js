@@ -61,7 +61,7 @@ export default function Layout({ titulo, descripcion, imagen, children, sobreIma
       </Head>
 
       <a className="saltar" href="#contenido">{U.saltar}</a>
-      <header className={`cabecera ${claro ? "cabecera--clara" : ""} ${scroll || abierto ? "cabecera--fondo" : ""}`}>
+      <header className={`cabecera ${claro ? "cabecera--clara" : ""} ${claro && sobreImagen === "ficha" ? "cabecera--ficha" : ""} ${scroll || abierto ? "cabecera--fondo" : ""}`}>
         <nav className="cabecera__lado idiomas" aria-label={U.idioma}>
           <a href={urlEs} hrefLang="es" lang="es" className={lang === "es" ? "activo" : ""} aria-current={lang === "es" ? "true" : undefined}>ES</a>
           <a href={urlEn} hrefLang="en" lang="en" className={lang === "en" ? "activo" : ""} aria-current={lang === "en" ? "true" : undefined}>EN</a>
@@ -77,7 +77,7 @@ export default function Layout({ titulo, descripcion, imagen, children, sobreIma
             <rect className="rayas__3" x="0" y="179.74" width="120.31" height="31.12" />
           </svg>
         </button>
-        <nav id="menu" className={`menu ${abierto ? "menu--abierto" : ""}`} aria-label="Principal">
+        <nav id="menu" className={`menu ${abierto ? "menu--abierto" : ""}`} aria-label={U.principal}>
           {MENU.map((m, i) => (
             <Link key={m.href} href={m.href} style={{ "--i": i }} className={canon.replace(/^\/en/, "").startsWith(m.href) ? "activo" : ""}>
               {m.label}
@@ -121,7 +121,7 @@ export default function Layout({ titulo, descripcion, imagen, children, sobreIma
           <Logotipo className="pie__logo" />
           <DescriptorLargo className="pie__descriptor" />
         </div>
-        <p className="pie__legal">© {new Date().getFullYear()} {T.contacto.razonSocial.replace("A E C O", "Λ E C O")} · <Link href="/aviso-legal/">{U.aviso}</Link> · <a href={alt} hrefLang={lang === "en" ? "es" : "en"}>{U.otraLengua}</a></p>
+        <p className="pie__legal">© {new Date().getFullYear()} {T.contacto.razonSocial} · <Link href="/aviso-legal/">{U.aviso}</Link> · <a href={alt} hrefLang={lang === "en" ? "es" : "en"}>{U.otraLengua}</a></p>
       </footer>
     </>
   );

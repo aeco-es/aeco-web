@@ -6,6 +6,9 @@ import { TituloXL, Aparece } from "@/components/Animado";
 import { TERRITORIOS, proyectos, inicio, fotosEstudio } from "@/lib/datos";
 import { useI18n, enIdioma } from "@/lib/i18n";
 
+// Mosaico a dos columnas: si queda una casilla suelta, la completa otra frase
+const pares = (l) => (l.length % 2 ? [...l, { frase: l.filter((x) => x.frase !== undefined).length }] : l);
+
 export default function Inicio() {
   const { lang, T, U } = useI18n();
   const destacados = proyectos.filter((p) => p.destacado).map((p) => enIdioma(p, lang));
@@ -51,7 +54,7 @@ export default function Inicio() {
         </div>
       </section>
 
-      <nav className="menu-fila" aria-label="Secciones">
+      <nav className="menu-fila" aria-label={U.secciones}>
         {SECCIONES.map((m) => <Link key={m.href} href={m.href}>{m.label}</Link>)}
       </nav>
 
@@ -75,7 +78,7 @@ export default function Inicio() {
         <TituloXL texto={U.titProyectos} />
         <p className="seccion__ir"><Link className="enlace" href="/proyectos/">{U.irProyectos}</Link></p>
         <div className="rejilla rejilla--dos">
-          {conFrases(destacados.slice(0, 12)).map((p, i) => p.frase !== undefined
+          {pares(conFrases(destacados.slice(0, 12))).map((p, i) => p.frase !== undefined
             ? <Aparece key={`frase-${p.frase}`} style={{ "--i": i % 2 }}><Frase inicio={p.frase * 2} /></Aparece>
             : <Aparece key={p.slug} style={{ "--i": i % 2 }}><Tarjeta p={proyectos.find((q) => q.slug === p.slug)} /></Aparece>)}
         </div>
@@ -108,7 +111,7 @@ export default function Inicio() {
             {casos.map((p, i) => (
               <Aparece key={p.slug} style={{ "--i": i % 2 }}>
                 <Link href={`/proyectos/${p.slug}/`} className="caja">
-                  <span className="caja__img"><img src={p.fotos[0]?.m} alt="" loading="lazy" /></span>
+                  <span className="caja__img"><img src={(p.fotos[1] || p.fotos[0])?.m} alt="" loading="lazy" /></span>
                   <h3 className="caja__titulo">{p.titulo}</h3>
                   <p className="caja__texto">{p.caso.queCambio.split(/[.:]\s/)[0].replace(/\.$/, "")}</p>
                 </Link>

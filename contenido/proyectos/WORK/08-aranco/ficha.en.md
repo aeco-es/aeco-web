@@ -23,7 +23,7 @@ Workspaces organised in a highly functional way and connected to one another. A 
 A balance between shared and private spaces: people work in the open, with the comfort they need to concentrate when it matters.
 
 ## THE SHAPE OF THE PROCESS
-The curved geometry of the office building recalls the reels of film the company produces and arranges the departments according to their activity.
+The curved geometry of the office buildings recalls the reels of film the company produces and arranges the departments according to their activity.
 
 ## PLACES TO PAUSE
 A canteen, a multipurpose room and terraces complete the programme: places to be together for those who spend their working day here.

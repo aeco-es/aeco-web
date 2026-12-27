@@ -1,5 +1,5 @@
 ---
-titulo: "Terminal de contenedores TBS+SDS"
+titulo: "Terminal de contenedores TBS + SDS"
 lugar: "Puerto de Valencia"
 anyo: "2015–2017"
 estado: "Construido"   # Construido · En obra · En desarrollo · Proyecto

@@ -1,5 +1,5 @@
 ---
-titulo: "Piscina municipal climatizada · edificio cero emisiones"
+titulo: "Piscina municipal climatizada · edificio de cero emisiones"
 lugar: "El Poble Nou de Benitatxell (Alicante)"
 anyo: "2026"
 estado: "En desarrollo"   # Construido · En obra · En desarrollo · Proyecto · Concurso
@@ -7,7 +7,7 @@ tipo: "Renovación profunda · edificio de cero emisiones"
 superficie: "780 m²"
 cliente: "Ayuntamiento de El Poble Nou de Benitatxell"
 destacado: si   # si = sale en la portada de la web
-lema: "UNA CUBIERTA QUE CONTINÚA EL PAISAJE"
+lema: "UNA CUBIERTA QUE CONTINUA EL PAISAJE"
 ---
 
 Renovación en profundidad de la piscina municipal climatizada para convertirla en un edificio de cero emisiones. Se conserva el vaso y se sustituye toda la envolvente: una cubierta ajardinada en bancales curvos, que recuerdan las terrazas de cultivo de la Marina Alta, se prolonga en porches y puede servir de graderío para el campo de fútbol vecino.

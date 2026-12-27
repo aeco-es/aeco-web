@@ -7,7 +7,7 @@ tipo: "Obra nueva"
 superficie: ""
 cliente: "Promoción privada"
 destacado: no   # si = sale en la portada de la web
-lema: "UN JARDÍN PARA LOS MÁS PEQUEÑOS"
+lema: "UN JARDIN PARA LOS MAS PEQUEÑOS"
 ---
 
 Escuela infantil de primer ciclo completo, de 0 a 3 años, en una sola planta y sin cambios de nivel. Las aulas se abren a un patio-jardín central con arbolado, para que los más pequeños vivan el exterior como una prolongación natural del aula.

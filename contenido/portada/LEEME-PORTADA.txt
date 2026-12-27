@@ -5,15 +5,17 @@ Fotos (.jpg, .png) 6 segundos; vídeos (.mp4), su duración. Mejor vídeos corto
 Para meter una pieza entre dos sin renumerar, añade una letra al número: 05b.mp4 sale entre 05.jpg y 06.jpg.
 Cambia, añade o quita archivos aquí y pídeme que actualice la web.
 
-Selección actual (09/12/2026, 17 piezas):
+Selección actual (27/12/2026, 19 piezas):
 01.jpg   <-  proyectos\CIVIC\01-ccbetera\03.png
 02.mp4   <-  proyectos\CIVIC\01-ccbetera\HISTORICO\54.mp4
+02b.jpg  <-  proyectos\WORK\ford\01.jpg (Ford: grada bajo la linterna, añadido el 27/12/2026)
 03.jpg   <-  proyectos\EDUCATION\02-esic\01.png
 04.mp4   <-  proyectos\WORK\08-aranco\tmp4b0dtbnq.mp4
 05.jpg   <-  proyectos\EDUCATION\03-guadalaviar\07.jpg
 05b.mp4  <-  proyectos\CARE\24-llivia\generated-video-snow.mp4 (Llívia con nieve, añadido el 09/12/2026)
 06.jpg   <-  proyectos\WORK\05-spayto\20260929_102739.jpg
 07.mp4   <-  time-lapse de Aranco (antigua carpeta inicio\03.mp4)
+07b.jpg  <-  proyectos\WORK\ford\02.jpg (Ford: puestos junto al jardín interior, añadido el 27/12/2026)
 08.jpg   <-  proyectos\EDUCATION\adventistas\AECO-adventistas-vista3.jpg
 09.mp4   <-  proyectos\WORK\09-sepides\ie-aula-generated-video.mp4
 10.jpg   <-  proyectos\EDUCATION\04-ceipgilet\03.jpg
