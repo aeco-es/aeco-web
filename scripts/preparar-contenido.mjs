@@ -124,7 +124,7 @@ async function main() {
       const fotos = [], galeria = [], croquis = [], antes = [], porNumero = {};
       let nv = 0, nx = 0;
       for (const f of visibles(dir).filter((f) => IMG.test(f) || VID.test(f))) {
-        const alt = f.replace(IMG, "").replace(VID, "").replace(/^\d+[-_ ]*/, "").replace(/[-_]+/g, " ").trim();
+        const alt = f.replace(IMG, "").replace(VID, "").replace(/^\d+(?:[a-z](?=[-_ ]|$))?[-_ ]*/i, "").replace(/[-_]+/g, " ").trim();
         // "NN-croquis.jpg" → apartado de croquis · "NN-antes.jpg" → apartado de estado previo
         const especial = /croquis|boceto/i.test(f) ? croquis : /antes|estado[-_ ]?previo/i.test(f) ? antes : null;
         if (especial && IMG.test(f)) {
@@ -136,7 +136,8 @@ async function main() {
           const n = String(fotos.length + 1).padStart(2, "0");
           const dim = await imagen(path.join(dir, f), path.join(MEDIA, "proyectos", slug, n));
           const foto = { tipo: "foto", src: `/media/proyectos/${slug}/${n}.jpg`, m: `/media/proyectos/${slug}/${n}-m.jpg`, ...dim, alt };
-          fotos.push(foto); galeria.push(foto); porNumero[parseInt(f, 10)] = foto;
+          fotos.push(foto); galeria.push(foto);
+          if (!/^\d+[a-z](?=[-_ .])/i.test(f)) porNumero[parseInt(f, 10)] = foto; // las intercaladas con letra (07b) no quitan el número a la 07
         } else {
           nv += 1;
           const src = `/media/proyectos/${slug}/video-${nv}.mp4`;

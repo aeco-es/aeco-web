@@ -2413,38 +2413,46 @@
      "tipo": "foto",
      "src": "/media/proyectos/ford/08.jpg",
      "m": "/media/proyectos/ford/08-m.jpg",
-     "w": 2600,
-     "h": 1530,
-     "alt": "personas sentadas en la grada"
+     "w": 2880,
+     "h": 1440,
+     "alt": "desde lo alto de la grada hacia la zona de trabajo"
     },
     {
      "tipo": "foto",
      "src": "/media/proyectos/ford/09.jpg",
      "m": "/media/proyectos/ford/09-m.jpg",
      "w": 2600,
-     "h": 1300,
-     "alt": "reunión en la mesa redonda"
+     "h": 1530,
+     "alt": "personas sentadas en la grada"
     },
     {
      "tipo": "foto",
      "src": "/media/proyectos/ford/10.jpg",
      "m": "/media/proyectos/ford/10-m.jpg",
+     "w": 2600,
+     "h": 1300,
+     "alt": "reunión en la mesa redonda"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/11.jpg",
+     "m": "/media/proyectos/ford/11-m.jpg",
      "w": 2388,
      "h": 1792,
      "alt": "aseos con vistas al jardín"
     },
     {
      "tipo": "foto",
-     "src": "/media/proyectos/ford/11.jpg",
-     "m": "/media/proyectos/ford/11-m.jpg",
+     "src": "/media/proyectos/ford/12.jpg",
+     "m": "/media/proyectos/ford/12-m.jpg",
      "w": 2172,
      "h": 318,
      "alt": "sección longitudinal con la grada y la linterna"
     },
     {
      "tipo": "foto",
-     "src": "/media/proyectos/ford/12.jpg",
-     "m": "/media/proyectos/ford/12-m.jpg",
+     "src": "/media/proyectos/ford/13.jpg",
+     "m": "/media/proyectos/ford/13-m.jpg",
      "w": 2470,
      "h": 720,
      "alt": "sección con el recorrido de la luz y del aire"
@@ -2511,38 +2519,46 @@
      "tipo": "foto",
      "src": "/media/proyectos/ford/08.jpg",
      "m": "/media/proyectos/ford/08-m.jpg",
-     "w": 2600,
-     "h": 1530,
-     "alt": "personas sentadas en la grada"
+     "w": 2880,
+     "h": 1440,
+     "alt": "desde lo alto de la grada hacia la zona de trabajo"
     },
     {
      "tipo": "foto",
      "src": "/media/proyectos/ford/09.jpg",
      "m": "/media/proyectos/ford/09-m.jpg",
      "w": 2600,
-     "h": 1300,
-     "alt": "reunión en la mesa redonda"
+     "h": 1530,
+     "alt": "personas sentadas en la grada"
     },
     {
      "tipo": "foto",
      "src": "/media/proyectos/ford/10.jpg",
      "m": "/media/proyectos/ford/10-m.jpg",
+     "w": 2600,
+     "h": 1300,
+     "alt": "reunión en la mesa redonda"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/11.jpg",
+     "m": "/media/proyectos/ford/11-m.jpg",
      "w": 2388,
      "h": 1792,
      "alt": "aseos con vistas al jardín"
     },
     {
      "tipo": "foto",
-     "src": "/media/proyectos/ford/11.jpg",
-     "m": "/media/proyectos/ford/11-m.jpg",
+     "src": "/media/proyectos/ford/12.jpg",
+     "m": "/media/proyectos/ford/12-m.jpg",
      "w": 2172,
      "h": 318,
      "alt": "sección longitudinal con la grada y la linterna"
     },
     {
      "tipo": "foto",
-     "src": "/media/proyectos/ford/12.jpg",
-     "m": "/media/proyectos/ford/12-m.jpg",
+     "src": "/media/proyectos/ford/13.jpg",
+     "m": "/media/proyectos/ford/13-m.jpg",
      "w": 2470,
      "h": 720,
      "alt": "sección con el recorrido de la luz y del aire"
@@ -3562,99 +3578,106 @@
     "tipo": "foto",
     "src": "/media/inicio/04.jpg",
     "m": "/media/inicio/04-m.jpg",
+    "w": 2880,
+    "h": 1440
+   },
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/05.jpg",
+    "m": "/media/inicio/05-m.jpg",
     "w": 1671,
     "h": 941
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/05.mp4",
-    "poster": "/media/inicio/05-poster.jpg"
+    "src": "/media/inicio/06.mp4",
+    "poster": "/media/inicio/06-poster.jpg"
    },
    {
     "tipo": "foto",
-    "src": "/media/inicio/06.jpg",
-    "m": "/media/inicio/06-m.jpg",
+    "src": "/media/inicio/07.jpg",
+    "m": "/media/inicio/07-m.jpg",
     "w": 2390,
     "h": 1792
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/07.mp4",
-    "poster": "/media/inicio/07-poster.jpg"
+    "src": "/media/inicio/08.mp4",
+    "poster": "/media/inicio/08-poster.jpg"
    },
    {
     "tipo": "foto",
-    "src": "/media/inicio/08.jpg",
-    "m": "/media/inicio/08-m.jpg",
+    "src": "/media/inicio/09.jpg",
+    "m": "/media/inicio/09-m.jpg",
     "w": 2400,
     "h": 1351
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/09.mp4",
-    "poster": "/media/inicio/09-poster.jpg"
-   },
-   {
-    "tipo": "foto",
-    "src": "/media/inicio/10.jpg",
-    "m": "/media/inicio/10-m.jpg",
-    "w": 2600,
-    "h": 1237
+    "src": "/media/inicio/10.mp4",
+    "poster": "/media/inicio/10-poster.jpg"
    },
    {
     "tipo": "foto",
     "src": "/media/inicio/11.jpg",
     "m": "/media/inicio/11-m.jpg",
+    "w": 2600,
+    "h": 1237
+   },
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/12.jpg",
+    "m": "/media/inicio/12-m.jpg",
     "w": 1672,
     "h": 941
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/12.mp4",
-    "poster": "/media/inicio/12-poster.jpg"
+    "src": "/media/inicio/13.mp4",
+    "poster": "/media/inicio/13-poster.jpg"
    },
    {
     "tipo": "foto",
-    "src": "/media/inicio/13.jpg",
-    "m": "/media/inicio/13-m.jpg",
+    "src": "/media/inicio/14.jpg",
+    "m": "/media/inicio/14-m.jpg",
     "w": 2400,
     "h": 1203
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/14.mp4",
-    "poster": "/media/inicio/14-poster.jpg"
-   },
-   {
-    "tipo": "foto",
-    "src": "/media/inicio/15.jpg",
-    "m": "/media/inicio/15-m.jpg",
-    "w": 2400,
-    "h": 1599
+    "src": "/media/inicio/15.mp4",
+    "poster": "/media/inicio/15-poster.jpg"
    },
    {
     "tipo": "foto",
     "src": "/media/inicio/16.jpg",
     "m": "/media/inicio/16-m.jpg",
+    "w": 2400,
+    "h": 1599
+   },
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/17.jpg",
+    "m": "/media/inicio/17-m.jpg",
     "w": 1857,
     "h": 847
    },
    {
     "tipo": "video",
-    "src": "/media/inicio/17.mp4",
-    "poster": "/media/inicio/17-poster.jpg"
-   },
-   {
-    "tipo": "foto",
-    "src": "/media/inicio/18.jpg",
-    "m": "/media/inicio/18-m.jpg",
-    "w": 2400,
-    "h": 1351
+    "src": "/media/inicio/18.mp4",
+    "poster": "/media/inicio/18-poster.jpg"
    },
    {
     "tipo": "foto",
     "src": "/media/inicio/19.jpg",
     "m": "/media/inicio/19-m.jpg",
+    "w": 2400,
+    "h": 1351
+   },
+   {
+    "tipo": "foto",
+    "src": "/media/inicio/20.jpg",
+    "m": "/media/inicio/20-m.jpg",
     "w": 2400,
     "h": 1297
    }

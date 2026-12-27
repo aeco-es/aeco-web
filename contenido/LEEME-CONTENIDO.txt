@@ -26,6 +26,7 @@ No hay que tocar código: al subir los cambios a GitHub, la web se regenera sola
                            se usa como descripción de la foto para buscadores)
    CAMBIAR UNA FOTO ...... sustituye el archivo por otro con el mismo nombre.
    AÑADIR UNA FOTO ....... cópiala con el número que le toque (07.jpg...).
+                           Para meterla entre dos sin renumerar, con letra: 07b.jpg sale entre la 07 y la 08.
    QUITAR UNA FOTO ....... bórrala, o ponle "_" delante (_04.jpg) para guardarla sin publicar.
    CROQUIS ............... ponle "croquis" en el nombre (07-croquis.jpg). Sale en su propio apartado
                            «Croquis», sobre fondo claro y sin recortar, nunca como portada.

@@ -5,10 +5,11 @@ Fotos (.jpg, .png) 6 segundos; vídeos (.mp4), su duración. Mejor vídeos corto
 Para meter una pieza entre dos sin renumerar, añade una letra al número: 05b.mp4 sale entre 05.jpg y 06.jpg.
 Cambia, añade o quita archivos aquí y pídeme que actualice la web.
 
-Selección actual (27/12/2026, 19 piezas):
+Selección actual (27/12/2026, 20 piezas):
 01.jpg   <-  proyectos\CIVIC\01-ccbetera\03.png
 02.mp4   <-  proyectos\CIVIC\01-ccbetera\HISTORICO\54.mp4
 02b.jpg  <-  proyectos\WORK\ford\01.jpg (Ford: grada bajo la linterna, añadido el 27/12/2026)
+02c.jpg  <-  proyectos\WORK\ford\07b.jpg (Ford: desde lo alto de la grada hacia la zona de trabajo, añadido el 27/12/2026)
 03.jpg   <-  proyectos\EDUCATION\02-esic\01.png
 04.mp4   <-  proyectos\WORK\08-aranco\tmp4b0dtbnq.mp4
 05.jpg   <-  proyectos\EDUCATION\03-guadalaviar\07.jpg
