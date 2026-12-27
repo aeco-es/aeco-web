@@ -1,4 +1,4 @@
-// Compatibilidad para las pantallas del escaparate (/proyectos/<slug>/carousel y /qr).
+// Compatibilidad para el carrusel del escaparate (/proyectos/<slug>/carousel).
 import { proyectos as lista } from "@/lib/datos";
 export const proyectos = lista;
 export async function contenido(ruta) {
