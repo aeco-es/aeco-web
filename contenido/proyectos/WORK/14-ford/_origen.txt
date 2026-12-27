@@ -1,0 +1,28 @@
+Origen de cada archivo publicado (carpeta en G:: 03-NUEVA WEB-borrador\contenido\proyectos\WORK\ford)
+Publicado el 27/12/2026. Los originales siguen en previo, croquis y reformado: la web solo lee los archivos numerados.
+
+01-grada bajo la linterna de luz natural.jpg  <-  reformado\Gemini_Generated_Image_g7f8sng7f8sng7f8.png  (portada de la ficha)
+02-puestos de trabajo junto al jardín interior.jpg  <-  reformado\Gemini_Generated_Image_9pvdg89pvdg89pvd.png  («Lo que mejora»)
+03-llegada con los coches y la grada al fondo.jpg  <-  reformado\Gemini_Generated_Image_czfp3cczfp3cczfp.png  (tiempo 1, admisión)
+04-puestos de trabajo bajo las cerchas de madera y luz.jpg  <-  reformado\Gemini_Generated_Image_5232455232455232.png  (tiempo 2, compresión)
+05-sala redonda de vidrio en el centro de la planta.jpg  <-  reformado\Gemini_Generated_Image_xfmnecxfmnecxfmn.png  (tiempo 3, explosión)
+06-office abierto con mirador.jpg  <-  reformado\Gemini_Generated_Image_24jpnu24jpnu24jp.png  (tiempo 4, escape)
+07-fachada conservada con el jardín detrás.jpg  <-  reformado\Gemini_Generated_Image_5d65si5d65si5d65.png
+08-personas sentadas en la grada.jpg  <-  reformado\Gemini_Generated_Image_gg4o93gg4o93gg4o.png
+09-reunión en la mesa redonda.jpg  <-  reformado\Gemini_Generated_Image_yj8i88yj8i88yj8i.png
+10-aseos con vistas al jardín.jpg  <-  reformado\Gemini_Generated_Image_lk1httlk1httlk1h.png
+11-sección longitudinal con la grada y la linterna.jpg  <-  reformado\Sección panorámica de oficinas Ford España.png  (recortada)
+12-sección con el recorrido de la luz y del aire.jpg  <-  presentación .pptx, diapositiva 18
+13-croquis.jpg  <-  croquis\Captura de pantalla 2026-11-23 003456.png  (fondo limpiado)
+14-antes-fachada.jpg  <-  previo\20261117_100545.jpg  (recortada)
+15-antes-interior.jpg  <-  previo\20261117_085616.jpg
+16-antes-interior.jpg  <-  previo\20261117_085625.jpg
+
+No publicados, a propósito:
+   previo: 085652, 085735, 090502, 091010, 091205      se ve a trabajadores de Ford
+   previo: 091859(0)                                    movida
+   previo: 092008                                       coches expuestos, con la matrícula a la vista
+   previo: 100544                                       mismo encuadre que 100545
+   reformado: plantas y axonometrías                    enseñan la distribución y la zona de acceso restringido
+   reformado: resto de capturas y bases de Revit        versiones previas o encuadres repetidos
+   croquis: kpm0wj... y Screenshot_20261118             dibujos generados con IA, no hechos a mano

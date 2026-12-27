@@ -96,5 +96,6 @@ export const enIdioma = (p, lang) => {
   for (const k of CAMPOS) if (p.en[k]) r[k] = p.en[k];
   r.caso = { ...p.caso, ...Object.fromEntries(Object.entries(p.en.caso || {}).filter(([, v]) => v)) };
   if (p.en.bloques?.length) r.bloques = p.en.bloques;
+  if (p.en.pasos?.length) r.pasos = p.en.pasos;
   return r;
 };

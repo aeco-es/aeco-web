@@ -38,7 +38,6 @@ export default function Proyecto({ slug }) {
   const mismos = proyectos.filter((q) => q.territorio === p.territorio && q.slug !== slug).slice(0, 3);
   // Orden de la carpeta: el 01 (foto o vídeo) abre la ficha, luego el texto y después el resto
   const primero = p.galeria[0];
-  const resto = p.galeria.slice(1);
   const portada = p.fotos[0];
   const antes = p.antes || [];
   const croquis = p.croquis || [];
@@ -46,6 +45,10 @@ export default function Proyecto({ slug }) {
   // Con imágenes del estado previo, el reto y lo que cambió se cuentan en «Antes y después»
   const caso = [[U.paraQuien, p.caso.paraQuien], ...(conAntes ? [] : [[U.reto, p.caso.reto], [U.queCambio, p.caso.queCambio]])].filter(([, v]) => v);
   const despues = p.fotos.find((f, n) => n > 0 && f.w >= f.h) || portada;
+  // Pasos ilustrados («### » en la ficha): sus fotos, y la de «Después», no se repiten en la galería
+  const pasos = p.pasos || [];
+  const usadas = new Set(pasos.length ? [...pasos.flatMap((g) => g.items.map((it) => it.foto?.src)), conAntes && despues?.src] : []);
+  const resto = p.galeria.slice(1).filter((f) => !usadas.has(f.src));
 
   const grandes = [[U.anyo, p.anyo || fechaCorta(p, lang)], [U.superficie, p.superficie]].filter(([, v]) => v);
   const otros = [[U.lugar, p.lugar], [U.estado, p.estado], [U.intervencion, p.tipo], [U.cliente, p.cliente]].filter(([, v]) => v);
@@ -126,6 +129,27 @@ export default function Proyecto({ slug }) {
             </div>
           </section>
         )}
+
+        {pasos.map((g) => (
+          <section key={g.titulo} className="bloque pasos">
+            <TituloXL texto={g.titulo} className="titulo-xl--seccion" />
+            {g.intro && <p className="pasos__intro">{g.intro}</p>}
+            <ol className="pasos__lista">
+              {g.items.map((it, n) => (
+                <Aparece key={it.nombre} as="li" className="paso" style={{ "--i": n % 2 }}>
+                  {it.foto && <img src={it.foto.m} srcSet={`${it.foto.m} 1400w, ${it.foto.src} 2000w`} sizes="(max-width: 760px) 100vw, 50vw" alt={it.titulo || it.nombre} width={it.foto.w} height={it.foto.h} loading="lazy" decoding="async" />}
+                  <div className="paso__texto">
+                    <p className="paso__num" aria-hidden="true">{n + 1}</p>
+                    <div>
+                      <h3><span className="paso__nombre">{it.nombre}</span>{it.titulo && <span className="paso__titulo">{it.titulo}</span>}</h3>
+                      <p>{it.texto}</p>
+                    </div>
+                  </div>
+                </Aparece>
+              ))}
+            </ol>
+          </section>
+        ))}
 
         {p.bloques.length > 0 && (
           <div className="ficha__bloques bloque bloque--estrecho">

@@ -2195,6 +2195,439 @@
    }
   },
   {
+   "slug": "ford",
+   "orden": 14,
+   "territorio": "WORK",
+   "titulo": "Oficinas centrales de Ford · Edificio 5",
+   "lugar": "Almussafes (Valencia)",
+   "anyo": "2026",
+   "estado": "Concurso",
+   "tipo": "Reforma integral de oficinas · anteproyecto de concurso",
+   "superficie": "7.189 m²",
+   "cliente": "Ford España · con ARIN Ingenieros Consultores",
+   "lema": "UN MOTOR PARA PERSONAS",
+   "destacado": false,
+   "entradilla": "Almussafes empezó por un motor: salió de la fábrica en marzo de 1976, siete meses antes que el primer coche. Medio siglo después, proponemos unas oficinas que funcionan como uno. El talento de las personas es la energía, y la reforma no les pide más esfuerzo: reduce lo que se pierde por el camino",
+   "caso": {
+    "paraQuien": "Las personas que trabajan cada día en las oficinas centrales de Ford en Valencia y quienes las visitan",
+    "reto": "Un edificio de los años setenta con una fachada de gran valor, posado sobre un parque. Dentro, una planta muy profunda: la luz natural se queda en el perímetro, el techo oculta la estructura y el verde solo se ve desde las ventanas. Había que poner al día la manera de trabajar sin perder lo que el edificio ya tiene de bueno",
+    "queCambio": "La fachada se conserva y el edificio se transforma por dentro. Un jardín de unos cinco metros, entre la fachada y un nuevo vidrio, acerca el parque a la mesa de trabajo. Una linterna de luz cenital ilumina el centro de la planta. Y cada tarea encuentra su sitio: concentrarse, hablar, decidir o descansar"
+   },
+   "bloques": [
+    {
+     "titulo": "HUMAN IA · LAS PERSONAS EN EL CENTRO",
+     "texto": "Human Interaction Architecture es el criterio con el que decidimos. En el centro están las personas; a su alrededor, por este orden, el encuentro, el bienestar, el edificio y la tecnología, que está al servicio de todo lo anterior\n\nDe ahí salen cuatro principios. Conectar: los caminos se cruzan en el centro de la planta. Elegir: cada tarea tiene su sitio. Cuidar: luz, aire y verde para todos, no solo para quien se sienta junto a la ventana. Medir: cada decisión se comprueba en el modelo BIM"
+    },
+    {
+     "titulo": "Λ · ARQUITECTURA · RESPETAR LO QUE YA ES BUENO",
+     "texto": "Los paneles plegados de hormigón son la identidad del edificio. Se conservan, hacen de parasol y se libran de los toldos y añadidos que los han ido tapando\n\nDentro, las cerchas metálicas que hoy oculta el techo quedan a la vista. Bajo ellas, dos alas de madera de abedul abiertas en V reparten una luz indirecta y cálida. La idea nació en un croquis a mano"
+    },
+    {
+     "titulo": "E · EMPATIA · NO SE TRABAJA EN UNA MESA, SE TRABAJA EN UN EDIFICIO",
+     "texto": "Nadie está atado a un solo sitio. Cada persona elige dónde trabajar según dos preguntas sencillas: ¿trabajo solo o con otros?, ¿lo tenía previsto o surge sobre la marcha?\n\nLa isla para el día a día, la cabina para el silencio, la sala para reunirse con agenda, y la grada o el office para lo espontáneo. Poder elegir, con buena luz, aire limpio y vistas al verde, es la mejora que buscamos en la experiencia de trabajar"
+    },
+    {
+     "titulo": "C · CONEXION · NI DENTRO NI FUERA",
+     "texto": "El jardín perimetral y la doble altura bajo la linterna son espacios intersticiales: no son del todo interior ni del todo exterior, y son los que hacen trabajar al edificio. Dan luz, sombra y aire\n\nTambién son los lugares donde las personas se cruzan. La grada, justo donde baja la luz, es asiento para un café cualquier mañana y pequeño teatro cuando hay algo que contar"
+    },
+    {
+     "titulo": "O · OPTIMIZACION · UN MOTOR MEJOR PIERDE MENOS",
+     "texto": "Las pérdidas de una oficina se parecen a las de un motor: calor, aire viciado, mala luz, ruido y la fricción de buscar sala o interrumpirse. Cada decisión del proyecto reduce una\n\nLa fachada y el jardín dan sombra. El aire fresco entra por el jardín y sale por la linterna. La luz natural llega al centro de la planta. Los techos absorben el ruido. Y las salas están en el medio, a mano de todos"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "UN DIA EN CUATRO TIEMPOS",
+     "intro": "Como un motor de cuatro tiempos, el día en el edificio tiene un ciclo: entrar, concentrarse, decidir y recuperar. Cada tiempo tiene su lugar en la planta",
+     "items": [
+      {
+       "nombre": "ADMISION",
+       "titulo": "Entrar y respirar",
+       "foto": {
+        "tipo": "foto",
+        "src": "/media/proyectos/ford/03.jpg",
+        "m": "/media/proyectos/ford/03-m.jpg",
+        "w": 2600,
+        "h": 1522,
+        "alt": "llegada con los coches y la grada al fondo"
+       },
+       "texto": "Llegar es un recorrido continuo, del parque a la luz: la marquesina original, la recepción, dos Ford que cuentan la historia de la casa y, al fondo, la grada bajo la linterna"
+      },
+      {
+       "nombre": "COMPRESION",
+       "titulo": "Concentrarse",
+       "foto": {
+        "tipo": "foto",
+        "src": "/media/proyectos/ford/04.jpg",
+        "m": "/media/proyectos/ford/04-m.jpg",
+        "w": 2600,
+        "h": 1463,
+        "alt": "puestos de trabajo bajo las cerchas de madera y luz"
+       },
+       "texto": "Puestos con luz natural tamizada por el jardín, techos de madera y silencio. Para una llamada o una tarea que pide atención hay cabinas y rincones propios"
+      },
+      {
+       "nombre": "EXPLOSION",
+       "titulo": "De la idea a la decisión",
+       "foto": {
+        "tipo": "foto",
+        "src": "/media/proyectos/ford/05.jpg",
+        "m": "/media/proyectos/ford/05-m.jpg",
+        "w": 2600,
+        "h": 1084,
+        "alt": "sala redonda de vidrio en el centro de la planta"
+       },
+       "texto": "La chispa salta cuando las personas se juntan. La sala principal es redonda y de vidrio: se decide a la vista de todos y sin cabeceras en la mesa"
+      },
+      {
+       "nombre": "ESCAPE",
+       "titulo": "Recuperar y volver a empezar",
+       "foto": {
+        "tipo": "foto",
+        "src": "/media/proyectos/ford/06.jpg",
+        "m": "/media/proyectos/ford/06-m.jpg",
+        "w": 2600,
+        "h": 1129,
+        "alt": "office abierto con mirador"
+       },
+       "texto": "El office, más lugar de estar que comedor, y el jardín con bancos para salir a respirar. Aquí surgen las conversaciones que no se agendan"
+      }
+     ]
+    }
+   ],
+   "fotos": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/01.jpg",
+     "m": "/media/proyectos/ford/01-m.jpg",
+     "w": 2600,
+     "h": 1463,
+     "alt": "grada bajo la linterna de luz natural"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/02.jpg",
+     "m": "/media/proyectos/ford/02-m.jpg",
+     "w": 2600,
+     "h": 1237,
+     "alt": "puestos de trabajo junto al jardín interior"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/03.jpg",
+     "m": "/media/proyectos/ford/03-m.jpg",
+     "w": 2600,
+     "h": 1522,
+     "alt": "llegada con los coches y la grada al fondo"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/04.jpg",
+     "m": "/media/proyectos/ford/04-m.jpg",
+     "w": 2600,
+     "h": 1463,
+     "alt": "puestos de trabajo bajo las cerchas de madera y luz"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/05.jpg",
+     "m": "/media/proyectos/ford/05-m.jpg",
+     "w": 2600,
+     "h": 1084,
+     "alt": "sala redonda de vidrio en el centro de la planta"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/06.jpg",
+     "m": "/media/proyectos/ford/06-m.jpg",
+     "w": 2600,
+     "h": 1129,
+     "alt": "office abierto con mirador"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/07.jpg",
+     "m": "/media/proyectos/ford/07-m.jpg",
+     "w": 2600,
+     "h": 1446,
+     "alt": "fachada conservada con el jardín detrás"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/08.jpg",
+     "m": "/media/proyectos/ford/08-m.jpg",
+     "w": 2600,
+     "h": 1530,
+     "alt": "personas sentadas en la grada"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/09.jpg",
+     "m": "/media/proyectos/ford/09-m.jpg",
+     "w": 2600,
+     "h": 1300,
+     "alt": "reunión en la mesa redonda"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/10.jpg",
+     "m": "/media/proyectos/ford/10-m.jpg",
+     "w": 2388,
+     "h": 1792,
+     "alt": "aseos con vistas al jardín"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/11.jpg",
+     "m": "/media/proyectos/ford/11-m.jpg",
+     "w": 2172,
+     "h": 318,
+     "alt": "sección longitudinal con la grada y la linterna"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/12.jpg",
+     "m": "/media/proyectos/ford/12-m.jpg",
+     "w": 2470,
+     "h": 720,
+     "alt": "sección con el recorrido de la luz y del aire"
+    }
+   ],
+   "galeria": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/01.jpg",
+     "m": "/media/proyectos/ford/01-m.jpg",
+     "w": 2600,
+     "h": 1463,
+     "alt": "grada bajo la linterna de luz natural"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/02.jpg",
+     "m": "/media/proyectos/ford/02-m.jpg",
+     "w": 2600,
+     "h": 1237,
+     "alt": "puestos de trabajo junto al jardín interior"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/03.jpg",
+     "m": "/media/proyectos/ford/03-m.jpg",
+     "w": 2600,
+     "h": 1522,
+     "alt": "llegada con los coches y la grada al fondo"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/04.jpg",
+     "m": "/media/proyectos/ford/04-m.jpg",
+     "w": 2600,
+     "h": 1463,
+     "alt": "puestos de trabajo bajo las cerchas de madera y luz"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/05.jpg",
+     "m": "/media/proyectos/ford/05-m.jpg",
+     "w": 2600,
+     "h": 1084,
+     "alt": "sala redonda de vidrio en el centro de la planta"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/06.jpg",
+     "m": "/media/proyectos/ford/06-m.jpg",
+     "w": 2600,
+     "h": 1129,
+     "alt": "office abierto con mirador"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/07.jpg",
+     "m": "/media/proyectos/ford/07-m.jpg",
+     "w": 2600,
+     "h": 1446,
+     "alt": "fachada conservada con el jardín detrás"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/08.jpg",
+     "m": "/media/proyectos/ford/08-m.jpg",
+     "w": 2600,
+     "h": 1530,
+     "alt": "personas sentadas en la grada"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/09.jpg",
+     "m": "/media/proyectos/ford/09-m.jpg",
+     "w": 2600,
+     "h": 1300,
+     "alt": "reunión en la mesa redonda"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/10.jpg",
+     "m": "/media/proyectos/ford/10-m.jpg",
+     "w": 2388,
+     "h": 1792,
+     "alt": "aseos con vistas al jardín"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/11.jpg",
+     "m": "/media/proyectos/ford/11-m.jpg",
+     "w": 2172,
+     "h": 318,
+     "alt": "sección longitudinal con la grada y la linterna"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/12.jpg",
+     "m": "/media/proyectos/ford/12-m.jpg",
+     "w": 2470,
+     "h": 720,
+     "alt": "sección con el recorrido de la luz y del aire"
+    }
+   ],
+   "croquis": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/croquis-01.jpg",
+     "m": "/media/proyectos/ford/croquis-01-m.jpg",
+     "w": 1464,
+     "h": 2386,
+     "alt": "croquis"
+    }
+   ],
+   "antes": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/antes-02.jpg",
+     "m": "/media/proyectos/ford/antes-02-m.jpg",
+     "w": 2252,
+     "h": 1689,
+     "alt": "antes fachada"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/antes-03.jpg",
+     "m": "/media/proyectos/ford/antes-03-m.jpg",
+     "w": 2600,
+     "h": 1464,
+     "alt": "antes interior"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/antes-04.jpg",
+     "m": "/media/proyectos/ford/antes-04-m.jpg",
+     "w": 2600,
+     "h": 1464,
+     "alt": "antes interior"
+    }
+   ],
+   "en": {
+    "titulo": "Ford main offices · Building 5",
+    "lugar": "Almussafes (Valencia)",
+    "anyo": "",
+    "estado": "Competition",
+    "tipo": "Comprehensive office refurbishment · competition design",
+    "superficie": "7,189 m²",
+    "cliente": "Ford Spain · with ARIN Ingenieros Consultores",
+    "lema": "AN ENGINE FOR PEOPLE",
+    "destacado": false,
+    "entradilla": "Almussafes began with an engine: it left the factory in March 1976, seven months before the first car. Half a century later, we propose offices that work like one. People's talent is the energy, and the refurbishment does not ask them for more effort: it reduces what gets lost along the way",
+    "caso": {
+     "paraQuien": "The people who work every day at Ford's main offices in Valencia, and those who visit them",
+     "reto": "A 1970s building with a façade of great value, set in a park. Inside, a very deep floor plan: daylight stays at the perimeter, the ceiling hides the structure and the greenery is only seen from the windows. The way of working had to be brought up to date without losing what the building already does well",
+     "queCambio": "The façade stays and the building is transformed from within. A garden about five metres deep, between the façade and a new glass line, brings the park closer to the desk. A rooflight lantern lights the centre of the floor. And every task finds its place: concentrating, talking, deciding or resting"
+    },
+    "bloques": [
+     {
+      "titulo": "HUMAN IA · PEOPLE AT THE CENTRE",
+      "texto": "Human Interaction Architecture is the criterion we use to decide. People are at the centre; around them, in this order, come encounter, well-being, the building and technology, which serves everything before it\n\nFour principles follow. Connect: paths cross at the centre of the floor. Choose: every task has its place. Care: light, air and greenery for everyone, not only for those who sit by the window. Measure: every decision is checked in the BIM model"
+     },
+     {
+      "titulo": "Λ · ARCHITECTURE · RESPECT WHAT IS ALREADY GOOD",
+      "texto": "The folded concrete panels are the building's identity. They are kept, they act as a sunshade, and they are freed from the awnings and additions that have gradually covered them\n\nInside, the steel trusses now hidden by the ceiling are left exposed. Beneath them, two birch wings opened in a V spread a warm, indirect light. The idea was born in a hand-drawn sketch"
+     },
+     {
+      "titulo": "E · EMPATHY · YOU DON'T WORK AT A DESK, YOU WORK IN A BUILDING",
+      "texto": "Nobody is tied to a single spot. Each person chooses where to work by asking two simple questions: am I working alone or with others? Was it planned, or has it just come up?\n\nThe desk island for everyday work, the booth for silence, the room for scheduled meetings, and the steps or the kitchen for whatever comes up. Being able to choose, with good light, clean air and views of greenery, is the improvement we are looking for in the experience of working"
+     },
+     {
+      "titulo": "C · CONNECTION · NEITHER INSIDE NOR OUTSIDE",
+      "texto": "The perimeter garden and the double height under the lantern are in-between spaces: not quite interior, not quite exterior, and they are what makes the building work. They bring light, shade and air\n\nThey are also where people cross paths. The steps, right where the light comes down, are a seat for a coffee on any given morning and a small theatre when there is something to tell"
+     },
+     {
+      "titulo": "O · OPTIMISATION · A BETTER ENGINE LOSES LESS",
+      "texto": "An office loses energy much as an engine does: heat, stale air, poor light, noise and the friction of hunting for a room or being interrupted. Each design decision reduces one of them\n\nThe façade and the garden give shade. Fresh air comes in through the garden and leaves through the lantern. Daylight reaches the centre of the floor. The ceilings absorb noise. And the meeting rooms are in the middle, within everyone's reach"
+     }
+    ],
+    "pasos": [
+     {
+      "titulo": "A DAY IN FOUR STROKES",
+      "intro": "Like a four-stroke engine, the day in the building has a cycle: arriving, concentrating, deciding and recovering. Each stroke has its place on the floor plan",
+      "items": [
+       {
+        "nombre": "INTAKE",
+        "titulo": "Arrive and breathe",
+        "foto": {
+         "tipo": "foto",
+         "src": "/media/proyectos/ford/03.jpg",
+         "m": "/media/proyectos/ford/03-m.jpg",
+         "w": 2600,
+         "h": 1522,
+         "alt": "llegada con los coches y la grada al fondo"
+        },
+        "texto": "Arriving is one continuous route, from the park to the light: the original canopy, the reception, two Fords that tell the story of the house and, at the far end, the stepped seating under the lantern"
+       },
+       {
+        "nombre": "COMPRESSION",
+        "titulo": "Concentrate",
+        "foto": {
+         "tipo": "foto",
+         "src": "/media/proyectos/ford/04.jpg",
+         "m": "/media/proyectos/ford/04-m.jpg",
+         "w": 2600,
+         "h": 1463,
+         "alt": "puestos de trabajo bajo las cerchas de madera y luz"
+        },
+        "texto": "Desks with daylight filtered by the garden, timber ceilings and quiet. For a call or a task that needs attention there are booths and corners of their own"
+       },
+       {
+        "nombre": "COMBUSTION",
+        "titulo": "From idea to decision",
+        "foto": {
+         "tipo": "foto",
+         "src": "/media/proyectos/ford/05.jpg",
+         "m": "/media/proyectos/ford/05-m.jpg",
+         "w": 2600,
+         "h": 1084,
+         "alt": "sala redonda de vidrio en el centro de la planta"
+        },
+        "texto": "The spark comes when people get together. The main meeting room is round and made of glass: decisions are taken in full view, at a table with no head"
+       },
+       {
+        "nombre": "EXHAUST",
+        "titulo": "Recover and start again",
+        "foto": {
+         "tipo": "foto",
+         "src": "/media/proyectos/ford/06.jpg",
+         "m": "/media/proyectos/ford/06-m.jpg",
+         "w": 2600,
+         "h": 1129,
+         "alt": "office abierto con mirador"
+        },
+        "texto": "The office kitchen, more lounge than canteen, and the garden with benches for a breath of air. This is where the conversations nobody schedules take place"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
    "slug": "danza",
    "orden": 15,
    "territorio": "EDUCATION",

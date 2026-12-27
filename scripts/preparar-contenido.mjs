@@ -63,12 +63,22 @@ function leerFicha(file) {
   const { data, content } = matter(fs.readFileSync(file, "utf8"));
   const partes = content.replace(/\r/g, "").split(/^##\s+/m);
   const entradilla = partes.shift().trim();
-  const caso = {}, bloques = [];
+  const caso = {}, bloques = [], pasos = [];
   for (const p of partes) {
     const [titulo, ...resto] = p.split("\n");
     const texto = resto.join("\n").trim();
     const clave = CASO[titulo.trim().toLowerCase()];
     if (clave) { if (!pendiente(texto)) caso[clave] = sinPuntos(texto); }
+    // Apartado con subapartados «### NOMBRE · Título» + «foto: 03» → pasos ilustrados (p. ej. los cuatro tiempos de Ford)
+    else if (/^###\s+/m.test(texto)) {
+      const [intro, ...subs] = texto.split(/^###\s+/m);
+      pasos.push({ titulo: titulo.trim(), intro: sinPuntos(intro.trim()), items: subs.map((q) => {
+        const [cab, ...cuerpo] = q.split("\n");
+        const [nombre, ...tit] = cab.split("·");
+        const t = cuerpo.join("\n");
+        return { nombre: nombre.trim(), titulo: tit.join("·").trim(), foto: Number((t.match(/^foto:\s*(\d+)/im) || [])[1]) || 0, texto: sinPuntos(t.replace(/^foto:.*$/im, "").trim()) };
+      }) });
+    }
     else if (texto) bloques.push({ titulo: titulo.trim(), texto: sinPuntos(texto) });
   }
   const si = (v) => /^(si|sí|true|1)$/i.test(String(v ?? "").trim());
@@ -76,7 +86,7 @@ function leerFicha(file) {
   return {
     titulo: s(data.titulo), lugar: s(data.lugar), anyo: s(data.anyo), estado: s(data.estado) || "Construido",
     tipo: s(data.tipo), superficie: s(data.superficie), cliente: s(data.cliente), lema: pendiente(s(data.lema)) ? "" : sinPunto(s(data.lema)),
-    destacado: si(data.destacado), entradilla: pendiente(entradilla) ? "" : sinPuntos(entradilla), caso, bloques,
+    destacado: si(data.destacado), entradilla: pendiente(entradilla) ? "" : sinPuntos(entradilla), caso, bloques, ...(pasos.length ? { pasos } : {}),
   };
 }
 
@@ -92,7 +102,7 @@ async function main() {
       const m = carpeta.match(/^(\d+)[-_ ]+(.+)$/);
       const orden = m ? Number(m[1]) : 999;
       const slug = (m ? m[2] : carpeta).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-");
-      const fotos = [], galeria = [], croquis = [], antes = [];
+      const fotos = [], galeria = [], croquis = [], antes = [], porNumero = {};
       let nv = 0, nx = 0;
       for (const f of visibles(dir).filter((f) => IMG.test(f) || VID.test(f))) {
         const alt = f.replace(IMG, "").replace(VID, "").replace(/^\d+[-_ ]*/, "").replace(/[-_]+/g, " ").trim();
@@ -107,7 +117,7 @@ async function main() {
           const n = String(fotos.length + 1).padStart(2, "0");
           const dim = await imagen(path.join(dir, f), path.join(MEDIA, "proyectos", slug, n));
           const foto = { tipo: "foto", src: `/media/proyectos/${slug}/${n}.jpg`, m: `/media/proyectos/${slug}/${n}-m.jpg`, ...dim, alt };
-          fotos.push(foto); galeria.push(foto);
+          fotos.push(foto); galeria.push(foto); porNumero[parseInt(f, 10)] = foto;
         } else {
           nv += 1;
           const src = `/media/proyectos/${slug}/video-${nv}.mp4`;
@@ -116,7 +126,9 @@ async function main() {
         }
       }
       const en = fs.existsSync(path.join(dir, "ficha.en.md")) ? leerFicha(path.join(dir, "ficha.en.md")) : null;
-      proyectos.push({ slug, orden, territorio, ...leerFicha(path.join(dir, "ficha.md")), fotos, galeria, croquis, antes, en });
+      const ficha = leerFicha(path.join(dir, "ficha.md"));
+      for (const x of [ficha, en]) for (const g of x?.pasos || []) for (const it of g.items) it.foto = porNumero[it.foto] || null;
+      proyectos.push({ slug, orden, territorio, ...ficha, fotos, galeria, croquis, antes, en });
     }
   }
   proyectos.sort((a, b) => a.orden - b.orden);

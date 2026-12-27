@@ -57,6 +57,9 @@ No hay que tocar código: al subir los cambios a GitHub, la web se regenera sola
    Después, apartados que empiezan por "## ":
       ## Para quién      ## El reto      ## Qué cambió     <- el "caso" del proyecto
       ## CUALQUIER OTRO TÍTULO                             <- bloques de texto libres
+   PASOS ILUSTRADOS (como «Un día en cuatro tiempos» de Ford): dentro de un apartado «## », cada paso
+   empieza por «### NOMBRE · Título», en la línea siguiente «foto: 03» (el número de la foto de la carpeta)
+   y debajo su texto. Esas fotos salen ahí y no se repiten en la galería.
    Lo que ponga [DATO PENDIENTE] no se publica.
 
 
