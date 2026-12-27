@@ -4,8 +4,10 @@ export default function Document(props) {
   return (
     <Html lang={pagina === "/en" || pagina.startsWith("/en/") ? "en" : "es"}>
       <Head>
-        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        {/* Pestaña: la Λ con HUMΛN IΛ debajo. Al cambiar el icono, cambiar también el número de ?v= para que el navegador no guarde el antiguo */}
+        <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
+        <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
         <link rel="preload" href="/fonts/fira-sans-latin-300-normal.woff2" as="font" type="font/woff2" crossOrigin="" />
         <link rel="preload" href="/fonts/fira-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossOrigin="" />
         <link rel="preload" href="/fonts/AECOSans-Regular.woff2" as="font" type="font/woff2" crossOrigin="" />
