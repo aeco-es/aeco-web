@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import Head from "next/head";
 import { useRouter } from "next/router";
 import LoadingScreen from "@/components/loadingScreen/loadingScreen";
 import styles from "./carousel.module.css";
@@ -171,7 +172,8 @@ export default function ProyectoQR() {
     };
   }, [whiteOpacity]);
 
-  if (loading) return <LoadingScreen />;
+  const cabeza = <Head><title>{`Pantalla · ${slug || ""}`}</title><meta name="robots" content="noindex" /></Head>;
+  if (loading) return <>{cabeza}<LoadingScreen /></>;
   if (!images || images.length === 0) return <div>No hay imágenes disponibles</div>;
   if (!nSelected) return <div>No hay imágenes disponibles</div>;
   if (!qrSrc) return <div>QR no encontrado en /public/qrs</div>;

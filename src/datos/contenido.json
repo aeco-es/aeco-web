@@ -214,6 +214,7 @@
      "alt": "antes"
     }
    ],
+   "cabeceraClara": true,
    "en": {
     "titulo": "Civic and Administrative Centre, South District",
     "lugar": "Bétera (Valencia)",
@@ -523,6 +524,7 @@
     }
    ],
    "antes": [],
+   "cabeceraClara": true,
    "en": {
     "titulo": "Guadalaviar School",
     "lugar": "Valencia",
@@ -1171,6 +1173,7 @@
      "alt": "antes"
     }
    ],
+   "cabeceraClara": true,
    "en": {
     "titulo": "Vilaragut 4 Work-Store · Λ E C O headquarters",
     "lugar": "Valencia",
@@ -1490,6 +1493,7 @@
     }
    ],
    "antes": [],
+   "cabeceraClara": true,
    "en": {
     "titulo": "Aranco · factory and coolworking offices",
     "lugar": "Massamagrell (Valencia)",
@@ -1520,8 +1524,7 @@
       "texto": "A canteen, a multipurpose room and terraces complete the programme: places to be together for those who spend their working day here"
      }
     ]
-   },
-   "cabeceraClara": true
+   }
   },
   {
    "slug": "sepides",
@@ -1607,6 +1610,7 @@
    ],
    "croquis": [],
    "antes": [],
+   "cabeceraClara": true,
    "en": {
     "titulo": "Campos Velázquez Building",
     "lugar": "Madrid",
@@ -1620,8 +1624,7 @@
     "entradilla": "The comprehensive refurbishment of the building on Calle Velázquez, the former Iberia headquarters within the Campos Velázquez complex. Λ E C O designed and managed the shell-and-core works: structural reinforcement, a new envelope and open-plan floors ready for future uses. The building was later fitted out as the home of IE University's Institute of Technology",
     "caso": {},
     "bloques": []
-   },
-   "cabeceraClara": true
+   }
   },
   {
    "slug": "avt",
@@ -1753,6 +1756,7 @@
    ],
    "croquis": [],
    "antes": [],
+   "cabeceraClara": true,
    "en": {
     "titulo": "Turisme Comunitat Valenciana headquarters",
     "lugar": "Valencia",
@@ -1771,8 +1775,7 @@
       "texto": "Open floors, meeting rooms and shared spaces designed for collaborative, technology-driven administrative work"
      }
     ]
-   },
-   "cabeceraClara": true
+   }
   },
   {
    "slug": "ccpaiporta",
@@ -1983,6 +1986,7 @@
    ],
    "croquis": [],
    "antes": [],
+   "cabeceraClara": true,
    "en": {
     "titulo": "Cultural centre, library and adult school",
     "lugar": "Paiporta (Valencia)",
@@ -2009,8 +2013,7 @@
       "texto": "The adult school within the complex offers courses and workshops for the town's older residents"
      }
     ]
-   },
-   "cabeceraClara": true
+   }
   },
   {
    "slug": "sevasa",
@@ -2130,6 +2133,7 @@
    ],
    "croquis": [],
    "antes": [],
+   "cabeceraClara": true,
    "en": {
     "titulo": "SEVASA services building",
     "lugar": "Port of Valencia",
@@ -2579,6 +2583,24 @@
      "alt": "antes interior"
     }
    ],
+   "despues": [
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/07.jpg",
+     "m": "/media/proyectos/ford/07-m.jpg",
+     "w": 2600,
+     "h": 1446,
+     "alt": "fachada conservada con el jardín detrás"
+    },
+    {
+     "tipo": "foto",
+     "src": "/media/proyectos/ford/02.jpg",
+     "m": "/media/proyectos/ford/02-m.jpg",
+     "w": 2600,
+     "h": 1237,
+     "alt": "puestos de trabajo junto al jardín interior"
+    }
+   ],
    "en": {
     "titulo": "Ford main offices · Building 5",
     "lugar": "Almussafes (Valencia)",
@@ -2677,25 +2699,7 @@
       ]
      }
     ]
-   },
-   "despues": [
-    {
-     "tipo": "foto",
-     "src": "/media/proyectos/ford/07.jpg",
-     "m": "/media/proyectos/ford/07-m.jpg",
-     "w": 2600,
-     "h": 1446,
-     "alt": "fachada conservada con el jardín detrás"
-    },
-    {
-     "tipo": "foto",
-     "src": "/media/proyectos/ford/02.jpg",
-     "m": "/media/proyectos/ford/02-m.jpg",
-     "w": 2600,
-     "h": 1237,
-     "alt": "puestos de trabajo junto al jardín interior"
-    }
-   ]
+   }
   },
   {
    "slug": "danza",
@@ -3125,6 +3129,7 @@
      "alt": "antes"
     }
    ],
+   "cabeceraClara": true,
    "en": {
     "titulo": "Sagunto Adventist Campus · primary school extension",
     "lugar": "Sagunto (Valencia)",

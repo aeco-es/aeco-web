@@ -7,6 +7,7 @@ tipo: "Adecuación integral"
 superficie: "1.485 m²"
 cliente: "Colegio Guadalaviar"
 destacado: si   # si = sale en la portada de la web
+cabecera: blanca   # logotipo y menú en blanco sobre la primera foto (o negra)
 lema: "PASILLOS QUE SE CONVIERTEN EN AULA"
 ---
 

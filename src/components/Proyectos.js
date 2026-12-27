@@ -12,7 +12,7 @@ export function Tarjeta({ p: p0, prioridad = false }) {
   return (
     <Link href={`/proyectos/${p.slug}/`} className="tarjeta" data-t={p.territorio} data-e={grupoEstado(p)}>
       <div className="tarjeta__img">
-        {f && <img src={f.m} srcSet={`${f.m} 1400w, ${f.src} 2000w`} sizes="(max-width: 760px) 100vw, 50vw" alt={f.alt || p.titulo} width={f.w} height={f.h} loading={prioridad ? "eager" : "lazy"} decoding="async" />}
+        {f && <img src={f.m} srcSet={`${f.m} 1400w, ${f.src} 2000w`} sizes="(max-width: 760px) 100vw, 50vw" alt={f.alt || ""} width={f.w} height={f.h} loading={prioridad ? "eager" : "lazy"} decoding="async" />}
         <div className="tarjeta__capa" style={{ "--c": T.territorios[p.territorio]?.color }}>
           <PalabraTerritorio territorio={p.territorio} anim="dibuja" className="tarjeta__terr" />
           <h3 className="tarjeta__titulo">{p.titulo}</h3>
@@ -38,7 +38,8 @@ export function Frase({ inicio = 0 }) {
   const f = (frases[n] || "").toUpperCase();
   return (
     <div className="frase" aria-live="off">
-      <p className="frase__texto" key={n} aria-label={f}>
+      <p className="frase__texto" key={n}>
+        <span className="oculto">{f}</span>
         {f.split(" ").map((w, j, ws) => {
           const base = ws.slice(0, j).join(" ").length + (j ? 1 : 0);
           return <Fragment key={j}><span className="frase__palabra" aria-hidden="true">{[...w].map((c, k) => <span key={k} style={{ "--i": base + k }}>{c}</span>)}</span>{j < ws.length - 1 ? " " : ""}</Fragment>;

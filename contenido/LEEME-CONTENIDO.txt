@@ -54,6 +54,7 @@ No hay que tocar código: al subir los cambios a GitHub, la web se regenera sola
       titulo, lugar, anyo, estado (Construido · En obra · En desarrollo · Proyecto),
       tipo, superficie, cliente, destacado (si = sale en la portada), lema (frase en mayúsculas).
       despues: "07, 02" (opcional) = fotos que salen en «Lo que mejora», por su número.
+      cabecera: blanca (opcional) = logotipo y menú en blanco sobre la primera foto; si falta, se decide solo.
    Debajo, la entradilla (párrafo principal).
    Después, apartados que empiezan por "## ":
       ## Para quién      ## El reto      ## Qué cambió     <- el "caso" del proyecto

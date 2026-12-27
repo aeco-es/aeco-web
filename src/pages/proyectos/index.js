@@ -39,21 +39,22 @@ export default function Proyectos() {
       </section>
 
       <section className="bloque">
+        <h2 className="oculto">{U.filtrar}</h2>
         <div className="filtros" role="group" aria-label={U.filtrar}>
-          <div className="filtros__grupo">
-            <button data-ft="" className={!t ? "activo" : ""} onClick={() => cambiar("", estado)}>{U.todos}</button>
+          <div className="filtros__grupo" role="group" aria-label={U.grupoTerritorio}>
+            <button data-ft="" aria-pressed={!t} className={!t ? "activo" : ""} onClick={() => cambiar("", estado)}>{U.todos}</button>
             {TERRITORIOS.map((x) => (
-              <button key={x} data-ft={x} className={t === x ? "activo" : ""} onClick={() => cambiar(x, estado)}>
+              <button key={x} data-ft={x} aria-pressed={t === x} className={t === x ? "activo" : ""} onClick={() => cambiar(x, estado)}>
                 <Cuadro t={x} /> {x}
               </button>
             ))}
           </div>
-          <div className="filtros__grupo">
-            <button data-fe="" className={!estado ? "activo" : ""} onClick={() => cambiar(t, "")}>{U.todos}</button>
-            {ESTADOS.map((e) => <button key={e} data-fe={e} className={estado === e ? "activo" : ""} onClick={() => cambiar(t, e)}>{etiquetas[e]}</button>)}
+          <div className="filtros__grupo" role="group" aria-label={U.grupoEstado}>
+            <button data-fe="" aria-pressed={!estado} className={!estado ? "activo" : ""} onClick={() => cambiar(t, "")}>{U.todos}</button>
+            {ESTADOS.map((e) => <button key={e} data-fe={e} aria-pressed={estado === e} className={estado === e ? "activo" : ""} onClick={() => cambiar(t, e)}>{etiquetas[e]}</button>)}
             <span className="filtros__sep" />
-            <button data-fv="imagenes" className={vista === "imagenes" ? "activo" : ""} onClick={() => setVista("imagenes")}>{U.imagenes}</button>
-            <button data-fv="indice" className={vista === "indice" ? "activo" : ""} onClick={() => setVista("indice")}>{U.indice}</button>
+            <button data-fv="imagenes" aria-pressed={vista === "imagenes"} className={vista === "imagenes" ? "activo" : ""} onClick={() => setVista("imagenes")}>{U.imagenes}</button>
+            <button data-fv="indice" aria-pressed={vista === "indice"} className={vista === "indice" ? "activo" : ""} onClick={() => setVista("indice")}>{U.indice}</button>
           </div>
         </div>
         {t && <p className="filtros__para">{T.territorios[t].paraQuien} · {T.territorios[t].ambito}</p>}

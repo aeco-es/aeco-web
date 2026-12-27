@@ -15,7 +15,7 @@ export const T_EN = juntar(limpiar(mezclar(textosEs, textosEn)));
 export const UI = juntar({
   es: {
     menu: { proyectos: "Proyectos", humanIa: "HUMAN IA", estudio: "Estudio", contacto: "Contacto" },
-    saltar: "Saltar al contenido", abrirMenu: "Abrir menú", cerrarMenu: "Cerrar menú", inicio: "Λ E C O, inicio",
+    tituloPortada: "Λ E C O · Estudio de arquitectura en Valencia · Human Interaction Architecture", h1Portada: "Λ E C O, estudio de arquitectura en Valencia", principal: "Principal", secciones: "Secciones", comoTrabajamos: "Cómo trabajamos", saltar: "Saltar al contenido", abrirMenu: "Abrir menú", cerrarMenu: "Cerrar menú", inicio: "Λ E C O, inicio",
     direccion: "Dirección", contacto: "Contacto", trabaja: "Trabaja con nosotros", siguenos: "Síguenos", aviso: "Aviso legal y privacidad",
     descripcion: "Estudio de arquitectura en Valencia. Proyectos a medida de las personas que los usan: centros educativos, espacios de trabajo, equipamientos públicos y espacios de cuidado.",
     idioma: "Idioma", secciones: "Secciones", principal: "Principal", otraLengua: "English", otraCorta: "EN", estaCorta: "ES",
@@ -27,7 +27,7 @@ export const UI = juntar({
     // proyectos
     proyectosEntradilla: "No buscamos una imagen reconocible, sino la mejor respuesta para quien usa cada espacio",
     proyectosDesc: "Proyectos de Λ E C O: centros educativos, espacios de trabajo, equipamientos públicos y espacios de cuidado",
-    filtrar: "Filtrar proyectos", todos: "Todos", construidos: "Construidos", enCurso: "En curso", propuestas: "Concursos y propuestas", imagenes: "Imágenes", indice: "Índice", sinResultados: "No hay proyectos con este filtro",
+    filtrar: "Filtrar proyectos", grupoTerritorio: "Por territorio", grupoEstado: "Por estado y vista", todos: "Todos", construidos: "Construidos", enCurso: "En curso", propuestas: "Concursos y propuestas", imagenes: "Imágenes", indice: "Índice", sinResultados: "No hay proyectos con este filtro",
     // ficha
     paraQuien: "Para quién", reto: "El reto", queCambio: "Qué cambió", anyo: "Año", superficie: "Superficie", lugar: "Lugar", estado: "Estado", intervencion: "Intervención", cliente: "Cliente",
     croquis: "CROQUIS", croquisTexto: "Todo empieza a mano: la idea dibujada antes de ser proyecto",
@@ -51,7 +51,7 @@ export const UI = juntar({
   },
   en: {
     menu: { proyectos: "Projects", humanIa: "HUMAN IA", estudio: "Studio", contacto: "Contact" },
-    saltar: "Skip to content", abrirMenu: "Open menu", cerrarMenu: "Close menu", inicio: "Λ E C O, home",
+    tituloPortada: "Λ E C O · Architecture studio in Valencia, Spain · Human Interaction Architecture", h1Portada: "Λ E C O, architecture studio in Valencia, Spain", principal: "Main", secciones: "Sections", comoTrabajamos: "How we work", saltar: "Skip to content", abrirMenu: "Open menu", cerrarMenu: "Close menu", inicio: "Λ E C O, home",
     direccion: "Address", contacto: "Contact", trabaja: "Work with us", siguenos: "Follow us", aviso: "Legal notice and privacy",
     descripcion: "Architecture studio in Valencia, Spain. Projects tailored to the people who use them: schools, workplaces, public buildings and care facilities.",
     idioma: "Language", secciones: "Sections", principal: "Main", otraLengua: "Español", otraCorta: "ES", estaCorta: "EN",
@@ -61,7 +61,7 @@ export const UI = juntar({
     llamada: "Tell us who uses your space and what they need. We will reply with an initial assessment", cuentanos: "Tell us about your project",
     proyectosEntradilla: "We are not after a recognisable signature, but the best answer for the people who use each space",
     proyectosDesc: "Projects by Λ E C O: schools, workplaces, public buildings and care facilities",
-    filtrar: "Filter projects", todos: "All", construidos: "Built", enCurso: "Ongoing", propuestas: "Competitions and proposals", imagenes: "Images", indice: "Index", sinResultados: "No projects match this filter",
+    filtrar: "Filter projects", grupoTerritorio: "By territory", grupoEstado: "By status and view", todos: "All", construidos: "Built", enCurso: "Ongoing", propuestas: "Competitions and proposals", imagenes: "Images", indice: "Index", sinResultados: "No projects match this filter",
     paraQuien: "Who it is for", reto: "The challenge", queCambio: "What changed", anyo: "Year", superficie: "Area", lugar: "Location", estado: "Status", intervencion: "Scope", cliente: "Client",
     croquis: "SKETCH", croquisTexto: "Everything starts by hand: the idea is drawn before it becomes a project",
     antesDespues: "BEFORE AND AFTER", antes: "Before", despues: "What improves", masEn: "More in", todosProyectos: "All projects", siguiente: "Next", masProyectos: "More projects",
@@ -89,6 +89,8 @@ export function useI18n() {
 }
 
 // Proyecto en el idioma de la página (si falta la traducción, se usa el español)
+// Textos alternativos en inglés: apartado «alt» de textos-web.en.json; si falta la traducción se usa el título, nunca el español
+const altEn = (f) => (f ? { ...f, alt: (textosEn.alt || {})[f.alt] || "" } : f);
 const CAMPOS = ["titulo", "lugar", "estado", "tipo", "superficie", "cliente", "lema", "entradilla"];
 export const enIdioma = (p, lang) => {
   if (lang !== "en" || !p.en) return { ...p, estadoEs: p.estado };
@@ -96,6 +98,8 @@ export const enIdioma = (p, lang) => {
   for (const k of CAMPOS) if (p.en[k]) r[k] = p.en[k];
   r.caso = { ...p.caso, ...Object.fromEntries(Object.entries(p.en.caso || {}).filter(([, v]) => v)) };
   if (p.en.bloques?.length) r.bloques = p.en.bloques;
-  if (p.en.pasos?.length) r.pasos = p.en.pasos;
+  if (p.en.pasos?.length) r.pasos = p.en.pasos.map((g) => ({ ...g, items: g.items.map((it) => ({ ...it, foto: altEn(it.foto) })) }));
+  r.fotos = p.fotos.map(altEn); r.galeria = p.galeria.map(altEn);
+  if (p.despues) r.despues = p.despues.map(altEn);
   return r;
 };

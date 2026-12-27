@@ -7,6 +7,7 @@ tipo: "Obra nueva"
 superficie: "3.307 m²"
 cliente: "Ayuntamiento de Bétera"
 destacado: si   # si = sale en la portada de la web
+cabecera: blanca   # logotipo y menú en blanco sobre la primera foto (o negra)
 lema: "DE «NO LUGAR» A PUNTO DE ENCUENTRO"
 ---
 

@@ -3,7 +3,7 @@ import Layout from "@/components/Layout";
 import { Logotipo, DescriptorLargo, FirmaTerritorio } from "@/components/Marca";
 import { Tarjeta, Frase, conFrases } from "@/components/Proyectos";
 import { TituloXL, Aparece } from "@/components/Animado";
-import { TERRITORIOS, proyectos, inicio, fotosEstudio } from "@/lib/datos";
+import { TERRITORIOS, proyectos, inicio, fotosEstudio, T as T_ES } from "@/lib/datos";
 import { useI18n, enIdioma } from "@/lib/i18n";
 
 // Mosaico a dos columnas: si queda una casilla suelta, la completa otra frase
@@ -31,8 +31,17 @@ export default function Inicio() {
   const pase = inicio.pase || [];
   const [d1, d2, d3] = T.inicio.declaracion;
 
+  const c = T_ES.contacto;
+  const datos = {
+    "@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://www.aeco.es/#estudio",
+    name: "Λ E C O", alternateName: ["AECO", "A E C O", "AECO estudio"], legalName: c.razonSocial, vatID: `ES${c.cif}`,
+    url: "https://www.aeco.es/", image: "https://www.aeco.es" + inicio.poster, logo: "https://www.aeco.es/apple-touch-icon.png",
+    description: U.descripcion, telephone: c.telefono, hasMap: c.mapa, sameAs: [c.instagram, c.linkedin],
+    address: { "@type": "PostalAddress", streetAddress: "C/ Vilaragut, 4", postalCode: "46002", addressLocality: "Valencia", addressCountry: "ES" },
+  };
+
   return (
-    <Layout sobreImagen imagen={inicio.poster}>
+    <Layout sobreImagen imagen={inicio.poster} datos={datos}>
       <section className="portada">
         <div className="pase portada__media" aria-hidden="true">
           {pase.map((x, i) => (
@@ -47,6 +56,7 @@ export default function Inicio() {
         </div>
         <div className="portada__texto">
           <h1 className="portada__firma">
+            <span className="oculto">{U.h1Portada}</span>
             <Logotipo anim="dibuja" className="portada__logo" />
             <DescriptorLargo anim="aparece" className="portada__descriptor" />
             {T.inicio.titular && <span className="portada__titular">{T.inicio.titular}</span>}
@@ -63,6 +73,7 @@ export default function Inicio() {
         <p className="declaracion__fuerte declaracion__centro">{d2}</p>
         <p className="declaracion__fuerte">{d3}</p>
         <p>{T.inicio.intro}</p>
+        <h2 className="oculto">{U.comoTrabajamos}</h2>
         <div className="declaracion__porque">
           {T.inicio.porque.map((x, i) => (
             <div key={x.titulo}>

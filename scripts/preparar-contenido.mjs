@@ -43,13 +43,17 @@ async function imagen(src, destSinExt) {
   return { w: o ? meta.height : meta.width, h: o ? meta.width : meta.height };
 }
 
-// ¿La franja de arriba de la imagen es oscura? Entonces el logotipo y el menú van en blanco sobre ella
+// ¿Cabecera en blanco? Se mira la foto donde caen el idioma, el logotipo y el menú (ventana de 1440 × 810):
+// si es oscura en dos de los tres sitios, van en blanco. En la ficha se puede forzar con  cabecera: blanca  o  negra
 async function arribaOscura(file) {
   try {
-    const m = await sharp(file).metadata();
-    const { data } = await sharp(file).extract({ left: 0, top: 0, width: m.width, height: Math.max(1, Math.round(m.height * 0.14)) }).greyscale().resize(60, 8, { fit: "fill" }).raw().toBuffer({ resolveWithObject: true });
-    const v = [...data]; const media = v.reduce((a, b) => a + b, 0) / v.length;
-    return media < 118;
+    const { data, info } = await sharp(file).resize(1440, 810, { fit: "cover" }).greyscale().raw().toBuffer({ resolveWithObject: true });
+    const oscura = ([x0, x1]) => {
+      const v = [];
+      for (let y = 18; y < 56; y++) for (let x = x0; x < x1; x++) v.push(data[(y * info.width + x) * info.channels]);
+      return v.sort((a, b) => a - b)[Math.floor(v.length * 0.2)] < 115;
+    };
+    return [[65, 130], [650, 790], [1345, 1375]].filter(oscura).length >= 2;
   } catch { return false; }
 }
 
@@ -101,7 +105,7 @@ function leerFicha(file) {
   return {
     titulo: s(data.titulo), lugar: s(data.lugar), anyo: s(data.anyo), estado: s(data.estado) || "Construido",
     tipo: s(data.tipo), superficie: s(data.superficie), cliente: s(data.cliente), lema: pendiente(s(data.lema)) ? "" : sinPunto(s(data.lema)),
-    despuesNum: (s(data.despues).match(/\d+/g) || []).map(Number), destacado: si(data.destacado), entradilla: pendiente(entradilla) ? "" : sinPuntos(entradilla), caso, bloques, ...(pasos.length ? { pasos } : {}),
+    cabecera: s(data.cabecera).toLowerCase(), despuesNum: (s(data.despues).match(/\d+/g) || []).map(Number), destacado: si(data.destacado), entradilla: pendiente(entradilla) ? "" : sinPuntos(entradilla), caso, bloques, ...(pasos.length ? { pasos } : {}),
   };
 }
 
@@ -143,8 +147,8 @@ async function main() {
       const en = fs.existsSync(path.join(dir, "ficha.en.md")) ? leerFicha(path.join(dir, "ficha.en.md")) : null;
       const ficha = leerFicha(path.join(dir, "ficha.md"));
       for (const x of [ficha, en]) for (const g of x?.pasos || []) for (const it of g.items) it.foto = porNumero[it.foto] || null;
-      const { despuesNum, ...datos } = ficha;
-      if (en) delete en.despuesNum;
+      const { despuesNum, cabecera, ...datos } = ficha;
+      if (en) { delete en.despuesNum; delete en.cabecera; }
       const despues = despuesNum.map((n) => porNumero[n]).filter(Boolean);
       const primera = galeria[0];
       let clara = false;
@@ -153,6 +157,7 @@ async function main() {
         const cuadro = path.join(MEDIA, "proyectos", slug, "_cuadro.jpg");
         try { execFileSync("ffmpeg", ["-v", "error", "-y", "-i", path.join(RAIZ, "public", primera.src), "-frames:v", "1", cuadro]); clara = await arribaOscura(cuadro); fs.rmSync(cuadro, { force: true }); } catch {}
       }
+      if (cabecera) clara = cabecera === "blanca";
       proyectos.push({ slug, orden, territorio, ...datos, fotos, galeria, croquis, antes, ...(despues.length ? { despues } : {}), ...(clara ? { cabeceraClara: true } : {}), en });
     }
   }

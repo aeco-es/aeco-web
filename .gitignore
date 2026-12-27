@@ -50,3 +50,7 @@ next-env.d.ts
 /contenido/**/*.tif
 /contenido/**/*.mp4
 /contenido/**/*.mov
+
+# Generados en cada compilación por next.config.mjs
+/public/sitemap.xml
+/public/robots.txt

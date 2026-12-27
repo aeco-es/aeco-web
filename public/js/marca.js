@@ -2,7 +2,7 @@
 (function () {
   var d = document.documentElement;
   var quieto = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (!quieto) d.classList.add("anim");
+  if (!quieto && !window.aecoTarde) d.classList.add("anim"); // si llegó tarde, la página ya se está viendo: no se vuelve a ocultar
 
   function observar() {
     var els = document.querySelectorAll("[data-anim]:not(.visto)");
@@ -17,6 +17,7 @@
     document.querySelectorAll(".pase:not([data-listo])").forEach(function (p) {
       var it = [].slice.call(p.querySelectorAll(".pase__item"));
       if (!it.length) return;
+      if (quieto) { p.querySelectorAll("video").forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); }); return; }
       p.setAttribute("data-listo", "1");
       var i = 0, t;
       function mostrar(n) {
@@ -40,6 +41,7 @@
 
   function bucles() {
     document.querySelectorAll("video.video-fijo").forEach(function (v) {
+      if (quieto) { v.removeAttribute("autoplay"); v.pause(); return; }
       v.muted = true; v.loop = true; v.controls = false;
       v.addEventListener("pause", function () { if (!v.ended && document.visibilityState === "visible") { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } });
       var pr = v.play(); if (pr && pr.catch) pr.catch(function () {});

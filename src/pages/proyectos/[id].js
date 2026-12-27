@@ -25,7 +25,7 @@ function Foto({ f, titulo, prioridad, className = "" }) {
   }
   return (
     <figure className={`foto ${f.h > f.w ? "foto--vertical" : f.w > f.h * 4 ? "foto--panoramica" : ""} ${className}`}>
-      <img src={f.src} srcSet={`${f.m} 1400w, ${f.src} 2000w`} sizes="(max-width: 900px) 100vw, 80vw" alt={(lang === "es" && f.alt) || titulo} width={f.w} height={f.h} loading={prioridad ? "eager" : "lazy"} decoding="async" />
+      <img src={f.src} srcSet={`${f.m} 1400w, ${f.src} 2000w`} sizes="(max-width: 900px) 100vw, 80vw" alt={f.alt || titulo} width={f.w} height={f.h} loading={prioridad ? "eager" : "lazy"} decoding="async" />
     </figure>
   );
 }
@@ -57,11 +57,18 @@ export default function Proyecto({ slug }) {
   const grandes = [[U.anyo, p.anyo || fechaCorta(p, lang)], [U.superficie, p.superficie]].filter(([, v]) => v);
   const otros = [[U.lugar, p.lugar], [U.estado, p.estado], [U.intervencion, p.tipo], [U.cliente, p.cliente]].filter(([, v]) => v);
 
+  const SITIO = "https://www.aeco.es" + (lang === "en" ? "/en" : "");
+  const datos = {
+    "@context": "https://schema.org", "@type": "BreadcrumbList",
+    itemListElement: [[U.menu.proyectos, "/proyectos/"], [`${p.territorio} · ${x.paraQuien}`, `/territorios/${x.slug}/`], [p.titulo, `/proyectos/${slug}/`]]
+      .map(([name, r], n) => ({ "@type": "ListItem", position: n + 1, name, item: SITIO + r })),
+  };
+
   return (
-    <Layout titulo={p.titulo} descripcion={resumen(p.entradilla)} imagen={portada?.src} sobreImagen={p.cabeceraClara ? "ficha" : false}>
+    <Layout titulo={p.titulo} descripcion={resumen(p.entradilla)} imagen={portada?.src} sobreImagen={p.cabeceraClara ? "ficha" : false} datos={datos}>
       <article className="ficha" style={{ "--c": x.color }}>
         {primero && (
-          <div className="ficha__portada">
+          <div className={`ficha__portada ${p.cabeceraClara ? "ficha__portada--velo" : ""}`}>
             {primero.tipo === "video" ? (
               <video className="video-fijo" src={primero.src} autoPlay muted loop playsInline preload="auto" disablePictureInPicture controlsList="nodownload nofullscreen noremoteplayback" tabIndex={-1} aria-hidden="true" />
             ) : (
@@ -128,7 +135,7 @@ export default function Proyecto({ slug }) {
               <Aparece className="ad__col ad__col--despues" style={{ "--i": 1 }}>
                 <h3 className="etiqueta">{U.despues}</h3>
                 {p.caso.queCambio && <p className="ad__texto">{p.caso.queCambio}</p>}
-                {despues.length > 0 && <div className={`ad__fotos ad__fotos--1 ${despues.length > 1 ? "ad__fotos--pila" : ""}`}>{despues.map((f) => <img key={f.src} src={f.m} srcSet={`${f.m} 1400w, ${f.src} 2000w`} sizes="(max-width: 900px) 100vw, 50vw" alt={(lang === "es" && f.alt) || p.titulo} width={f.w} height={f.h} loading="lazy" decoding="async" />)}</div>}
+                {despues.length > 0 && <div className={`ad__fotos ad__fotos--1 ${despues.length > 1 ? "ad__fotos--pila" : ""}`}>{despues.map((f) => <img key={f.src} src={f.m} srcSet={`${f.m} 1400w, ${f.src} 2000w`} sizes="(max-width: 900px) 100vw, 50vw" alt={f.alt || p.titulo} width={f.w} height={f.h} loading="lazy" decoding="async" />)}</div>}
               </Aparece>
             </div>
           </section>
@@ -141,7 +148,7 @@ export default function Proyecto({ slug }) {
             <ol className="pasos__lista">
               {g.items.map((it, n) => (
                 <Aparece key={it.nombre} as="li" className="paso" style={{ "--i": n % 2 }}>
-                  {it.foto && <img src={it.foto.m} srcSet={`${it.foto.m} 1400w, ${it.foto.src} 2000w`} sizes="(max-width: 760px) 100vw, 50vw" alt={it.titulo || it.nombre} width={it.foto.w} height={it.foto.h} loading="lazy" decoding="async" />}
+                  {it.foto && <img src={it.foto.m} srcSet={`${it.foto.m} 1400w, ${it.foto.src} 2000w`} sizes="(max-width: 760px) 100vw, 50vw" alt={it.foto.alt || it.titulo || it.nombre} width={it.foto.w} height={it.foto.h} loading="lazy" decoding="async" />}
                   <div className="paso__texto">
                     <p className="paso__num" aria-hidden="true">{n + 1}</p>
                     <div>

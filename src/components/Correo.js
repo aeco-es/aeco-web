@@ -106,14 +106,22 @@ export function VentanaCorreo({ email, asunto = "", cuerpo = "", onCerrar }) {
   const l = enlaces(email, asunto, cuerpo);
   const textoCopia = conMensaje ? `${x.para}: ${email}\n${asunto ? `${x.asunto}: ${asunto}\n` : ""}\n${cuerpo}` : email;
 
+  const caja = useRef(null);
+  const [antes] = useState(() => document.activeElement); // al cerrar, el foco vuelve a quien abrió la ventana
   const cerrar = useRef(onCerrar); cerrar.current = onCerrar;
   useEffect(() => { if (persona) primero.current?.focus(); }, [persona]);
   useEffect(() => {
-    const esc = (e) => e.key === "Escape" && cerrar.current();
+    const esc = (e) => {
+      if (e.key === "Escape") return cerrar.current();
+      if (e.key !== "Tab" || !caja.current) return;
+      const f = [...caja.current.querySelectorAll("a[href], button, input, textarea")];
+      const [a, z] = [f[0], f[f.length - 1]], fuera = !caja.current.contains(document.activeElement);
+      if (e.shiftKey ? document.activeElement === a || fuera : document.activeElement === z || fuera) { e.preventDefault(); (e.shiftKey ? z : a).focus(); }
+    };
     document.addEventListener("keydown", esc);
     const prev = document.body.style.overflow; document.body.style.overflow = "hidden";
-    return () => { document.removeEventListener("keydown", esc); document.body.style.overflow = prev; };
-  }, []);
+    return () => { document.removeEventListener("keydown", esc); document.body.style.overflow = prev; antes?.focus?.(); };
+  }, [antes]);
 
   const opcion = (k, href, nueva) => (
     <a className="correo__opcion" href={href} {...(nueva ? { target: "_blank", rel: "noopener noreferrer" } : {})} ref={k === "programa" ? primero : undefined}>
@@ -123,7 +131,7 @@ export function VentanaCorreo({ email, asunto = "", cuerpo = "", onCerrar }) {
 
   return (
     <div className="correo" role="dialog" aria-modal="true" aria-labelledby="correo-tit" onClick={(e) => e.target === e.currentTarget && onCerrar()}>
-      <div className="correo__caja">
+      <div className="correo__caja" ref={caja}>
         <button className="correo__cerrar" type="button" onClick={onCerrar} aria-label={x.cerrar}>×</button>
         {!persona ? <Comprobacion x={x} onOk={() => setPersona(true)} /> : <>
         <p className="etiqueta" id="correo-tit">{conMensaje ? x.tuMensaje : x.escribir} {email}</p>
@@ -154,7 +162,7 @@ export function Correo({ email, asunto, children, className }) {
   const [abierto, setAbierto] = useState(false);
   return (
     <>
-      <a className={className} href="#correo" role="button" onClick={(e) => { e.preventDefault(); setAbierto(true); }}>{children || <Direccion email={email} />}</a>
+      <button type="button" className={`correo-enlace ${className || ""}`} aria-haspopup="dialog" onClick={() => setAbierto(true)}>{children || <Direccion email={email} />}</button>
       {abierto && <VentanaCorreo email={email} asunto={asunto} onCerrar={() => setAbierto(false)} />}
     </>
   );
